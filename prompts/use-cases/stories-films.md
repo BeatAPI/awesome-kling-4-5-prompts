@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — Stories & Films
 
-[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)
+[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
 
 ## 1. Tabby Cat Ramen Stall on a Rainy Night
 

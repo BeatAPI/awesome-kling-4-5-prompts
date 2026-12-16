@@ -120,7 +120,7 @@ const [readme, catalogSource] = await Promise.all([
 ]);
 
 for (const requiredLink of [
-  './prompts/README.md',
+  'https://beatapi.io/kling-4-5-prompts',
   'https://beatapi.io/kling-4.5-api',
 ]) {
   if (!readme.includes(requiredLink)) {
@@ -170,7 +170,7 @@ for (const uc of useCases) {
   const ucEntries = entries.filter((e) => uc.categories.includes(e.category));
   const body = `# Kling 4.5 Preview prompts — ${uc.label}
 
-[← Back to README](../../README.md) · [All ${entries.length} examples](../README.md) · [Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)
+[← Back to README](../../README.md) · [All ${entries.length} examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
 
 ${ucEntries.map((entry, idx) => renderEntry(entry, idx, '##', '../..')).join('\n\n')}
 `;
@@ -224,7 +224,7 @@ await writeFile(
   catalogIndexFile,
   `# All ${entries.length} Kling 4.5 Preview Prompts
 
-[← Back to README](../README.md) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api) · [What is Kling 4.5 Preview](https://beatapi.io/blog/what-is-kling-4-5-preview)
+[← Back to README](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api)
 
 **Browse by use case:** ${useCaseLinks}
 
@@ -246,7 +246,7 @@ const galleryMarkdown = [
   '',
   ...featuredEntries.map((entry, idx) => renderEntry(entry, idx, '###', '.')),
   '',
-  `**Want more?** Browse all ${entries.length} playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or try Kling 4.5 Preview via the [BeatAPI API](https://beatapi.io/kling-4.5-api).`,
+  `**Want more?** Browse all ${entries.length} playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or open the [live BeatAPI gallery](https://beatapi.io/kling-4-5-prompts).`,
 ].join('\n');
 
 const startIdx = readme.indexOf(startMarker);
@@ -277,7 +277,7 @@ await writeFile(
 
 由 [BeatAPI](https://beatapi.io) 维护的 **Kling 4.5 Preview** 开源视频提示词目录。全部案例均来自 Kling 4.5 Preview 官方提前体验（Early Access）与 2026-12-14 正式发布后的纯 Kling 4.5 Preview 创作者原帖，保留原作者完整提示词（中/英/日原词）与原片音轨 WebM 视频，不含 Kling 4.0 / 3.0 或多模型分屏视频。
 
-**[浏览全部提示词索引](./prompts/README.md)** ·
+**[打开 Kling 4.5 提示词画廊](https://beatapi.io/zh/kling-4-5-prompts)** ·
 **[通过 API 调用 Kling 4.5](https://beatapi.io/zh/kling-4.5-api)** ·
 **[English README](./README.md)** ·
 **[提交 Prompt](https://github.com/BeatAPI/awesome-kling-4-5-prompts/issues/new?template=prompt.yml)**

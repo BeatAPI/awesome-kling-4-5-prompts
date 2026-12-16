@@ -6,7 +6,7 @@
 
 Source-backed **Kling 4.5 Preview** video prompts with playable WebM examples (preserving each source clip's audio track) and original creator attribution, curated by [BeatAPI](https://beatapi.io).
 
-**[Browse the full prompt index](./prompts/README.md)** ·
+**[Browse the live prompt gallery](https://beatapi.io/kling-4-5-prompts)** ·
 **[Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)** ·
 **[中文说明](./README.zh-CN.md)** ·
 **[Contribute a prompt](https://github.com/BeatAPI/awesome-kling-4-5-prompts/issues/new?template=prompt.yml)**
@@ -2475,7 +2475,7 @@ KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landma
 
 ---
 
-**Want more?** Browse all 53 playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) ([Page 1](./prompts/pages/page-1.md) · [Page 2](./prompts/pages/page-2.md) · [Page 3](./prompts/pages/page-3.md)) or try Kling 4.5 Preview via the [BeatAPI API](https://beatapi.io/kling-4.5-api).
+**Want more?** Browse all 53 playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) ([Page 1](./prompts/pages/page-1.md) · [Page 2](./prompts/pages/page-2.md) · [Page 3](./prompts/pages/page-3.md)) or open the [live BeatAPI gallery](https://beatapi.io/kling-4-5-prompts).
 
 <!-- GENERATED_VIDEO_GALLERY_END -->
 

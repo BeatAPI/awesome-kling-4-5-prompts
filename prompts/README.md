@@ -1,6 +1,6 @@
 # All 53 Kling 4.5 Preview Prompts
 
-[← Back to README](../README.md) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api) · [What is Kling 4.5 Preview](https://beatapi.io/blog/what-is-kling-4-5-preview)
+[← Back to README](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api)
 
 **Browse by use case:** [Stories & Films](./use-cases/stories-films.md) · [Action & Fantasy](./use-cases/action-fantasy.md) · [Ads & Products](./use-cases/ads-products.md) · [Music & Performance](./use-cases/music-performance.md) · [Vlog & Social](./use-cases/vlog-social.md)
 
