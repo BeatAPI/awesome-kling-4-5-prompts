@@ -2,11 +2,13 @@
   "slug": "floating-stone-arena-drum-duel",
   "title": {
     "en": "Floating Stone Arena — Oriental Fantasy Duel",
-    "zh": "浮空云垫石板擂台东方幻想手绘竞技"
+    "zh": "浮空云垫石板擂台东方幻想手绘竞技",
+    "zh-TW": "浮空雲墊石板擂台東方幻想手繪競技"
   },
   "description": {
     "en": "45-second wordless oriental fantasy hand-drawn animation in stone-white and vermilion on a cloud-cushioned floating duel arena.",
-    "zh": "45 秒石白与朱砂撞色东方幻想手绘动画，浮空石板擂台下铺满云垫，打擂与击鼓反转充满脑洞。"
+    "zh": "45 秒石白与朱砂撞色东方幻想手绘动画，浮空石板擂台下铺满云垫，打擂与击鼓反转充满脑洞。",
+    "zh-TW": "45 秒石白與硃砂撞色東方幻想手繪動畫，浮空石板擂台下鋪滿雲墊，打擂與擊鼓反轉充滿創意。"
   },
   "category": "fantasy",
   "workflowMode": "image-to-video",

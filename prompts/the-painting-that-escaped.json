@@ -2,11 +2,13 @@
   "slug": "the-painting-that-escaped",
   "title": {
     "en": "The Painting That Escaped",
-    "zh": "《逃出画框的油画》45 秒无声奇幻短片"
+    "zh": "《逃出画框的油画》45 秒无声奇幻短片",
+    "zh-TW": "《逃出畫框的油畫》45 秒無聲奇幻短片"
   },
   "description": {
     "en": "45-second wordless fantasy short transitioning seamlessly from an oil painting on a gallery wall into living reality.",
-    "zh": "45 秒无对白奇幻短片：从画廊里的古典油画一步步走入真实世界，全程单次连贯生成。"
+    "zh": "45 秒无对白奇幻短片：从画廊里的古典油画一步步走入真实世界，全程单次连贯生成。",
+    "zh-TW": "45 秒無對白奇幻短片：從畫廊裡的古典油畫一步步走入真實世界，全程單次連貫生成。"
   },
   "category": "fantasy",
   "workflowMode": "image-to-video",

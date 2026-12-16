@@ -2,11 +2,13 @@
   "slug": "sensitibu-japanese-hiphop-rap-mv",
   "title": {
     "en": "Sensitibu — 45s Japanese Hip-Hop Rap MV",
-    "zh": "日语校园说唱组合 45 秒 Hip-Hop MV"
+    "zh": "日语校园说唱组合 45 秒 Hip-Hop MV",
+    "zh-TW": "日語校園饒舌組合 45 秒 Hip-Hop MV"
   },
   "description": {
     "en": "45-second energetic Japanese hip-hop music video featuring a male MC, female MC, and DJ trading verses, dance moves, and turntable scratches.",
-    "zh": "45 秒高能日语说唱音乐录影带，男女 MC 轮番饶舌对唱、利落齐舞与 DJ 搓碟原生音频同步生成。"
+    "zh": "45 秒高能日语说唱音乐录影带，男女 MC 轮番饶舌对唱、利落齐舞与 DJ 搓碟原生音频同步生成。",
+    "zh-TW": "45 秒日語饒舌音樂錄影帶，男女 MC 輪番饒舌對唱、俐落齊舞與 DJ 搓碟音軌同步呈現。"
   },
   "category": "music-video",
   "workflowMode": "image-to-video",

@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — fantasy
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. The Painting That Escaped
 
@@ -39,52 +39,11 @@ Audio: subtle gallery footfalls, cloth and creaking wood, breeze in grass, crisp
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132648498818638126) · 45s · 16:9 · fantasy
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132648498818638126) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
 
-## 2. Ukiyo-e Ronin vs. Nine-Tailed Fox
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/video-97168fef3835608d.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/poster-7547a85cad1c947f.webp" alt="Ukiyo-e Ronin vs. Nine-Tailed Fox video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。...</summary>
-
-~~~~text
-45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。
-
-始终是原画的浮世绘锦绘，细劲的墨线有刀刻的顿挫，靛青夜色，朱砂桥栏，象牙白狐毛，浅金月亮，纸纤维和云母细金粉。浪花像一簇簇弯曲的白爪，近处看得见每根线。日本剧场动画高密度原画，极端透视，大开大合的动作剪影，快到极点才有一两张手绘拖影，下一张落点清楚，衣袖和发梢迟一拍甩过来。前景栏柱疾掠，中景人物锐利，远处月亮几乎不动。只跟随这一位成年黑发高马尾浪人，靛蓝白鹤纹羽织，米白袴，一线银光。唯一对手是戴金色狐面的成年九尾狐妖，红花白衣，九条白色朱尖长尾，尾尖生蓝焰。地点始终是神社前跨水的朱漆拱桥。空中一轮圆月，桥下有月亮的倒影。
-
-0至3秒。首帧左下浪人向右上腾起，右上狐妖同时俯冲，第一瞬间金面迅速逼近，红花大袖盖过镜头。切桥侧，两道身影在满月前闪电交叉，银色弧光撞开扇面般的狐火，蓝焰骤然向两边溅开。浪人的后摆拍在镜头前，木板一声闷响。
-
-3至10秒。机位几乎贴着桥板倒退，浪人落地滑出数尺，木屑飞过三根桥柱。朱尖白尾一道接一道紧追着他砸下，他侧身疾掠，翻越朱栏，回旋跃上桥心。切桥外大远景，随他转身一道青碧水弧横扫，满屏白尾散成红色纸符。一张纸符飘到水上，却被吸进月亮的倒影，整圈水纹猛地向内收缩，水月复圆，九尾从月中轰然再起！
-
-10至16秒。狐妖乘着白尾贴桥追来。桥外平行高速跟拍全身，浪人踏着朱栏一路疾奔，栏柱在身后逐根炸开。切浪人背后，镜头紧贴白鹤纹，随他从两道交织的白尾间穿出，上方金色狐面迎面压下。突然刹住，白袴和长发继续甩向前。
-
-16至24秒。垂直顶拍，朱桥像一道红线，九条白尾盘成巨大漩涡，依次合拢。靛蓝身影在缝隙里连续两次折返，画出一个尖锐的之字，第二道碧浪拔地成环，白尾顷刻散尽。切侧面，两拍之内水月第二次复圆，九尾从桥下翻上来，一股巨浪将浪人整个推离栏杆！跟着他直落桥下，金面一闪映在水月正中。
-
-24至32秒。极低侧面，浪人触水，借势一路飞掠，连续水花在身后次第炸开。切正面深远全景，朱桥上空白尾隆起成遮天的巨狐轮廓，两点金瞳睁开，蓝焰自尾尖一路燎来，整座桥陷进它的影子。镜头飞快后退，浪人迎着巨影冲去，水里的倒影同时逼近。白浪就要盖过他。
-
-32至36秒。切浪人的眼睛。他的目光突然从上方移到脚下。风声一下抽空。发梢上一滴水坠下。切水面极近景，清清楚楚看见金色狐面悬在圆月倒影里。世界安静，只剩水滴落在金面眉间，发出一声极近的嗒。
-
-36至41秒。水滴接触的一刹那，爆发全片最快的一闪。贴水侧面全身，浪人化作靛蓝长笔触瞬间越过月影。两张凌厉黑白手绘冲击帧，黑纸上一道斜白线，白纸上狐面黑影出现一道裂纹。立即回彩色顶拍，水月分成两个错开的金色半圆。静一瞬，两面巨大的碧蓝水墙才向左右轰然掀起。沿这道开口仰看，天上的月亮依然完整，九尾蓝焰从根到梢齐齐熄灭，红花白衣化作万点飞花，一只雪白的灵狐从金色面具里脱出，轻盈升向右上方月光。
-
-41至45秒。金面翻转着落在朱桥木板上，近景，清脆弹一下。镜头随涌来的水浪迅速拉开，浪人从桥外跃回桥心，青金水弧自左下卷过夜空，围住满月，白狐在右上。飞起的浪花、红梅和衣角仍在运动中，正好抵达尾帧的构图，直接结束。
-
-只有与画面紧密同步的现场音效，空间开阔。风切、纸符振翅、木板受力、潮水倒吸、布料猎猎，滴水后短促锐响，迟到半拍的巨浪轰鸣，最后听清面具碰木与水花散落。无配乐，无说话，无歌唱，无字幕和题字。不出现鲜血、伤口、额外人物。避免写实三维感、幻灯推拉、图像溶变、重复慢动作、大团炫光遮挡人物。
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/video-97168fef3835608d.webm)
-
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132761462506663976) · 45s · 9:16 · fantasy
-
----
-
-## 3. Theatrical Dark Fantasy Anime Sequence
+## 2. Theatrical Dark Fantasy Anime Sequence
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/poster-301ab06ae5468b35.webp" alt="Theatrical Dark Fantasy Anime Sequence video preview" width="700" />
@@ -270,13 +229,15 @@ The finished result must feel like a scene from a professionally directed, high-
 
 </details>
 
+> **API length note:** Verbatim creator prompt (5,589 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm)
 
-**Source:** [@rushh_sol](https://x.com/rushh_sol/status/2132959956580356171) · 29s · 3:2 · fantasy
+**Source:** [@rushh_sol](https://x.com/rushh_sol/status/2132959956580356171) · 29s · 3:2 · text-to-video · fantasy
 
 ---
 
-## 4. Chinese Mythology — Jiang Ziya Final Battle
+## 3. Chinese Mythology — Jiang Ziya Final Battle
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/video-9dc06bd35487d4d6.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/poster-93a692486ffd1931.webp" alt="Chinese Mythology — Jiang Ziya Final Battle video preview" width="700" />
@@ -316,11 +277,11 @@ The finished result must feel like a scene from a professionally directed, high-
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/video-9dc06bd35487d4d6.webm)
 
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · 42s · 9:16 · fantasy
+**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · 42s · 9:16 · image-to-video (reference image) · fantasy
 
 ---
 
-## 5. Nami Prism Fujita — The Sunlight Weaver
+## 4. Nami Prism Fujita — The Sunlight Weaver
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/poster-6afaeb1f094eb8af.webp" alt="Nami Prism Fujita — The Sunlight Weaver video preview" width="700" />
@@ -351,13 +312,15 @@ SOUND BED, whole piece: roaring coastal train wheels on steel, rushing sea wind,
 
 </details>
 
+> **API length note:** Verbatim creator prompt (6,319 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm)
 
-**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132996372869833148) · 45s · 16:9 · fantasy
+**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132996372869833148) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
 
-## 6. The Liquid Memory Aqueducts of Zaghouan
+## 5. The Liquid Memory Aqueducts of Zaghouan
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/poster-72764663c19fdb4b.webp" alt="The Liquid Memory Aqueducts of Zaghouan video preview" width="700" />
@@ -382,11 +345,11 @@ title: The Liquid Memory Aqueducts of Zaghouan
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm)
 
-**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132813926173753416) · 45s · 21:9 · fantasy
+**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132813926173753416) · 45s · 21:9 · text-to-video · fantasy
 
 ---
 
-## 7. Fire Seeds — Painterly Forest Anime Duel
+## 6. Fire Seeds — Painterly Forest Anime Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds — Painterly Forest Anime Duel video preview" width="700" />
@@ -418,11 +381,11 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm)
 
-**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · 45s · 16:9 · fantasy
+**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
 
-## 8. Floating Stone Arena — Oriental Fantasy Duel
+## 7. Floating Stone Arena — Oriental Fantasy Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/video-933835aedc94dbbf.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/poster-6b8afc072ad5a4b7.webp" alt="Floating Stone Arena — Oriental Fantasy Duel video preview" width="700" />
@@ -449,6 +412,6 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/video-933835aedc94dbbf.webm)
 
-**Source:** [@Adam38363368936](https://x.com/Adam38363368936/status/2132860033197322737) · 45s · 16:9 · fantasy
+**Source:** [@Adam38363368936](https://x.com/Adam38363368936/status/2132860033197322737) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---

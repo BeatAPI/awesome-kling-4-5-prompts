@@ -2,11 +2,13 @@
   "slug": "rainy-night-tabby-cat-ramen-stall",
   "title": {
     "en": "Tabby Cat Ramen Stall on a Rainy Night",
-    "zh": "雨夜虎斑猫拉面摊与黄雨衣小狗"
+    "zh": "雨夜虎斑猫拉面摊与黄雨衣小狗",
+    "zh-TW": "雨夜虎斑貓拉麵攤與黃雨衣小狗"
   },
   "description": {
     "en": "45-second animated short expanded from a single sentence: a tabby cat serves steaming ramen to a tired dog in a yellow raincoat.",
-    "zh": "仅靠一句话提示词一次生成 45 秒温情动画：雨夜里虎斑猫为穿黄雨衣的疲惫小狗端上热气腾腾的拉面。"
+    "zh": "仅靠一句话提示词一次生成 45 秒温情动画：雨夜里虎斑猫为穿黄雨衣的疲惫小狗端上热气腾腾的拉面。",
+    "zh-TW": "僅靠一句話提示詞一次生成 45 秒溫情動畫：雨夜裡虎斑貓為穿黃雨衣的疲憊小狗端上熱氣騰騰的拉麵。"
   },
   "category": "animation",
   "workflowMode": "text-generation",

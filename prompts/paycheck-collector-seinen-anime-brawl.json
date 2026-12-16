@@ -2,11 +2,13 @@
   "slug": "paycheck-collector-seinen-anime-brawl",
   "title": {
     "en": "She Came for Her Paycheck — Seinen Brawl",
-    "zh": "讨薪少女硬刚全场的青年向 45 秒格斗番"
+    "zh": "讨薪少女硬刚全场的青年向 45 秒格斗番",
+    "zh-TW": "討薪少女硬剛全場的青年向 45 秒格鬥番"
   },
   "description": {
     "en": "45-second grounded seinen TV anime fight sequence combining crisp character linework, realistic proportions, and blue lightning impact.",
-    "zh": "45 秒写实比例青年向 TV 动画格斗戏，利落线稿、紧凑近身博弈与压轴雷光反杀极具追番质感。"
+    "zh": "45 秒写实比例青年向 TV 动画格斗戏，利落线稿、紧凑近身博弈与压轴雷光反杀极具追番质感。",
+    "zh-TW": "45 秒寫實比例青年向 TV 動畫格鬥戲，俐落線稿、緊湊近身博弈與壓軸雷光反殺充滿追番質感。"
   },
   "category": "cinematic-action",
   "workflowMode": "image-to-video",

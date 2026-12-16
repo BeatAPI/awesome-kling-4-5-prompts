@@ -2,11 +2,13 @@
   "slug": "ink-wash-wuxia-fog-hill-style-fight",
   "title": {
     "en": "Ink-Wash Wuxia Martial Arts Fight",
-    "zh": "《雾山五行》风格泼墨武侠 45 秒高燃打斗"
+    "zh": "《雾山五行》风格泼墨武侠 45 秒高燃打斗",
+    "zh-TW": "《霧山五行》風格潑墨武俠 45 秒高燃打鬥"
   },
   "description": {
     "en": "45-second 2D hand-drawn Chinese ink-wash martial arts battle featuring bold dry-brush trails, ink-splatter impact frames, and weapon clashes.",
-    "zh": "45 秒纯二维手绘中国传统水墨武侠动画，粗犷浓墨毛笔轮廓、枯笔飞白拖尾与高燃黑白水墨冲击帧。"
+    "zh": "45 秒纯二维手绘中国传统水墨武侠动画，粗犷浓墨毛笔轮廓、枯笔飞白拖尾与高燃黑白水墨冲击帧。",
+    "zh-TW": "45 秒純二維手繪中國傳統水墨武俠動畫，粗獷濃墨毛筆輪廓、枯筆飛白拖尾與黑白水墨衝擊幀。"
   },
   "category": "cinematic-action",
   "workflowMode": "image-to-video",

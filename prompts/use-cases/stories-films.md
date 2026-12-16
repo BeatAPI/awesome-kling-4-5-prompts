@@ -1,164 +1,8 @@
 # Kling 4.5 Preview prompts — Stories & Films
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
+[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)
 
-## 1. Momo Lights the Christmas Town
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/momo-christmas-lights-winter-story/video-6f88beea220d7b8a.webm">
-  <img src="../../assets/readme-previews/momo-christmas-lights-winter-story.webp" alt="Momo Lights the Christmas Town video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。 【絵と時間】...</summary>
-
-~~~~text
-冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。
-
-【絵と時間】
-輪郭線をほぼ使わず、大きな不揃いの色面を重ねる。乾いた平筆の掠れ、角の欠け、頬の丸い一刷毛。冬の光が当たる面は絵具を置かず紙の乳白を残す。雪の坂に青鼠の三角屋根が重なる小さな街。低い石壁、色違いの板戸、黒い街灯。同じ街が部屋の窓から見え、路地の先の並木が石畳の広場へ続く。遠景は粉雪の白に溶ける。橙の室内、桃色の夕暮れ、薄紫、群青の夜へ段階的に移る。夜にも雪の反射と灯りの芯に同じ紙の白。光を全体にぼかさない。
-24fpsの作画設計。基本は三コマ打ち、同じ絵を3フレーム保持して次の新しい絵へ飛ぶ。1秒につき基本8枚の異なる絵を見せる。ゆっくりした動きは絵と絵の間隔を狭く、速い動きは大きく飛ばす。加速や素早い身振りでは2フレームごとに絵を替える。飛び出しと点灯の瞬間だけ毎フレーム描き替える。新しい絵ごとにシルエット、髪の束、布の陰、白く抜く形、筆跡の位置まで描き直す。微細なパカつきは残し、明度全体は安定。一枚絵のパーツを引き伸ばす動き、貼り付いた質感、滑らかな中割り補間、残像ぼかし、写実CGを避ける。
-
-【登場人物】
-モモ＝開始画右の小人。淡い桃髪を後ろで一つに結び、珊瑚色の肌、丸い頬、太い黒の半目。くすみ青のセーターと青緑の縞パンツ。外ではその上に藍の短いコート、白縁の朱赤い帽子、焦茶の短靴。ふさの根と耳は隠さない。無精だが手つきは正確。
-エルフはモモ一人だけ。二頭身で大人の膝丈、耳は開始画どおり上の縁だけが短く尖り、先端と耳たぶは柔らかく丸い。帽子の下にも同じ小さな珊瑚色の耳を見せる。翼なしで飛ぶ。人間は丸耳で地面に立つ。深緑のコートを着た父は七頭身。水色のニット帽と黄色いミトンの子は四頭身でモモの倍以上の背丈。父子は同じ服のまま。
-
-【反復する形】
-本に挟める赤い二つ折りカードが一枚。立体絵本と同じ簡単な紙の仕掛け。開くと折り目を支点に紙のサンタが起き、畳むと平らになる。紙の白い切り口を残す。カードの外に本物のサンタは現れない。挟んだら本は閉じたまま。モモは返事をしない。
-魔法はページをめくる癖と同じ手首の返し。人差し指を下げる、下からすくう、返した手を止める。その後で一粒だけ光が離れる。空を飛ぶ間は両足が地面を離れ、止まっても宙に留まる。子どもの真似だけ光は出ない。
-飛行は近景ほど速く流れ、遠い屋根はほぼ残す。急加速とカメラの振りだけ、細い乾いた平筆を何本か素早く引く。先細りと掠れの位置を絵ごとに描き直し、顔の輪郭は読ませる。線は画面の縁に短く現れ、減速で断ち切る。近くの瓦や柱の形そのものを一瞬だけ乾いた筆の細い流線に描き替え、次の絵で長さや掠れを変える。
-
-【撮影と作画】
-全14カット。CUTの頭でだけ画を切り替える。一つのカット内はすべて地続きの芝居。固定カメラの区間は構図を保つ。区間は冒頭からの通算秒。時刻の横の「3フレームごと」などは新しい絵に切り替える間隔。各動作は指定区間の中で演じる。動きを止めた部分は同じ絵を保つ。効果の時刻は同じ画に筆線や光を重ねる短い時間。時刻も指示も画面には出さない。左右は画面基準。
-飛び出しは左手前。次は背後から奥へ追い、空中ブレーキで右へ振る。右下に飛んだ一粒の光を追って右へ並走し、並木で正面奥へ進む。室内の窓に見えた雪の街を通って、同じ広場にたどり着く。
-
-[ 0–3秒 ] CUT 01　窓辺の読書
-〈0–0.458秒・3フレームごと〉横からの全身。モモは頭を右、足を左にして寝そべり、左を向く。開始画から動かさない。白い冬の昼下がり。橙の窓枠、霞む水色の家、手前にカップと本。右のソファでモモが赤茶の本を胸の上に開いている。黒い半目と長い横の構図を保つ。
-〈0.458–1.625秒・3フレームごと〉カメラ固定。手首と半目を同時に見せる。人差し指で頁の角を下からすくい、手首を軽く返す。紙の裏の白が一瞬頬を照らす。頁の音に窓の方から鈴が重なる。後の魔法の原型。
-〈1.625–2.167秒・2フレームごと〉窓から胸元まで一画面に収める。左上の窓の隙間から小さな朱赤の二つ折りカードが風に乗って入り、ひとひら返って右下へ。モモは目だけで追う。
-　効果 1.708–2.083秒　紙の後ろに左上へ尾を引く桃色の細い掠れ。
-〈2.167–3秒〉カメラ固定。カードは本の上端をかすめ、胸と見開きの手前の縁の間に平たく落ちる。青い胸元が少し沈む。胸元が沈んだところでカードと体が静止し、赤い表紙の四隅を見せる。
-
-[ 3–6.25秒 ] CUT 02　頭頂越しのお願い
-〈3–3.542秒・2フレームごと〉寝たままの頭頂越しに、わずかに見下ろす。枕側から足元を見る。手前右下に寝たままの桃髪の頭頂だけを大きく入れる。中央やや左に開いた本。その手前の赤いカードが自ら開く。内側は無地の乳白。画面右には実際の窓と冬の街が見える。
-〈3.542–4.417秒・3フレームごと〉頭頂と窓を残して固定。折り目を支点に、赤い帽子と白ひげの厚紙のサンタがモモの方へ起きる。根元に白い折り足。サンタの周りは無地。
-　効果 3.583–3.792秒　折り足に小さな赤茶の影。
-〈4.417–5.417秒・3フレームごと〉指の先と実景の窓を同じ画に置く。紙のサンタは顔を画面右に振り、片腕を水平に伸ばす。指先の延長に窓の外の青い三角屋根が並ぶ。指を止める。街の絵をカードに描かない。
-〈5.417–6.25秒・3フレームごと〉画角を保つ。腕を戻し、手前のモモに向き直る。両手を合わせて深く一礼。赤帽の先が下がったところを見せる。
-
-[ 6.25–10.417秒 ] CUT 03　本越しの無反応
-〈6.25–7.417秒・3フレームごと〉本の側から顔への切り返し。枕の高さを保つ。足元から枕側を見る。左手前に本とカード、その上に紙のサンタの背中と赤帽。中央やや右奥に寝転ぶモモの顔がほぼ正面から斜めに見える。両目を残す。ため息一つ、枕へ沈む。
-〈7.417–8.167秒・2フレームごと〉左前の本と右奥の顔を保つ。モモが指の腹で紙のサンタの背を押す。折り目でぱたりと平らになり、カードを二つに閉じる。奥の顔は無表情。
-〈8.167–8.833秒・3フレームごと〉本の縁が手に隠れない。畳んだカードを読みかけの頁に挟む。本の白い小口から、朱赤のカードの角が小さな三角に一つだけのぞく。
-〈8.833–9.417秒・2フレームごと〉左手前に表紙。カメラ固定。返事もせず両表紙を閉じる。紙の角は同じ位置からのぞく。本と顔を重ねない。ぱたん、という低い音。
-〈9.417–10.417秒〉左手前の本と右奥の両目を同時に見せ、目の芝居は止める。中からくぐもったサンタの鼻声。本が胸の上で二度、小さく持ち上がって戻る。挟まった赤い紙の角も一緒に揺れる。モモは振り向かず半目のまま無反応。
-　効果 9.5–10.208秒　表紙の縁に短い震え線を二度。
-
-[ 10.417–16.083秒 ] CUT 04　窓の外
-〈10.417–11.042秒〉開いた窓の外から室内を見返す。最初は人物のいない静止画。外から家に正対して右へ約30度、窓台の高さ。窓の面をやや左に向け、窓は画面右、左手前を空ける。奥に橙のソファの背、窓縁の内側に朱赤の帽子。モモは下縁に隠れる。鼻声が風の音に消える。
-〈11.042–12.167秒・3フレームごと〉窓枠を固定。起きる動きと袖を通す動きが重なる。本は下に残す。外を向いて起き上がりながら藍のコートに腕を通す。桃髪、半目、肩の順にのぞき、顔の横の袖口から指が出る。一つののろい伸び。
-〈12.167–12.917秒・2フレームごと〉窓の外から固定。帽子を取る両手を入れる。窓縁の朱赤い帽子を両手でずぼっとかぶる。白い縁が両目を覆い鼻先で止まる。先端だけが遅れる。
-〈12.917–13.542秒〉同じ画で一拍。前が見えない。両手と顔は動かさず、帽子の先だけが遅れて一度垂れ、そのまま一拍。窓の外は夕桃色。
-〈13.542–14.333秒・3フレームごと〉目の高さで固定。右の人差し指で縁を押し上げる。いつもの半目が現れ、桃髪の隙間から先が少し尖った小さな耳がのぞく。視線だけ左手前へ。
-〈14.333–15.5秒〉帽子から手を離す。窓枠を動かさない。すぐその場で深く沈む。足は窓枠の下に隠れ、下縁の上には半目と赤帽だけ。左手前へ身を傾けて、深く縮んだ姿勢で一瞬静止してから飛ぶ。
-〈15.5–15.875秒〉カメラはまだ窓に残す。右奥から左手前へ飛び、遠近で急に大きくなる。窓台に乗る中間姿勢を挟まず、沈んだ位置から一気に外へ。蹴り出す瞬間だけ毎フレーム描き替える。空中で初めて短靴が見え、赤帽がレンズの左脇で大きくなる。
-　効果 15.583–15.833秒　赤帽の尾を右へ引く朱の掠れた一筆。
-〈15.875–16.083秒・2フレームごと〉レンズの左を通過した後に遅れて急パン。左端へ抜けたモモを追って左へ一振り。窓枠とカーテンが右へ飛び、白い空が全画面を覆う瞬間に切る。
-　効果 15.875–16.083秒　朱と乳白の細い筆線が画面の上下を右へ走る。
-
-[ 16.083–19.25秒 ] CUT 05　背後から追走
-〈16.083–17.125秒・2フレームごと〉三人称の背面追走。左への抜けを奥行き方向の突進につなぐ。モモを下中央にとどめ、近い屋根が迫る速さで前進を見せる。白から雪屋根の上へ。手前下中央に腹ばいで飛ぶモモの背、赤帽と手前に伸びる両靴。背後の少し上から同速で追う。進行はほぼ正面、消失点だけ少し左。屋根すれすれを飛び、瓦の継ぎ目が奥から手前へ開く。
-　効果 16.167–17.042秒　屋根の青白い放射状の筆線が消失点から左右の下隅へ。
-〈17.125–17.75秒・2フレームごと〉前進しながら背後でレンズを下に振る。屋根の縁を越えたモモが、向かい合う二棟の間の細い路地へ斜め下に飛び込む。両側に外壁と張り出した軒。頭上へ軒が抜け、足下に雪の石畳。モモの背を見失わない。
-　効果 17.125–17.667秒　左右の壁に沿い薄紫と青灰の掠れが手前へ放射。
-〈17.75–18.625秒・2フレームごと〉背中を追うまま、道が開いた瞬間に低い位置からあおる。路地の出口で視界が広がる。石畳の大通りを正面やや左奥へ進みながら上昇。右手の街灯を先に追い越し、次の灯りは左下へ。奥の屋根は淡い紫に霞む。
-　効果 17.792–18.542秒　近い街灯の琥珀と雪の白が両端を斜め下へ走る筆線。
-〈18.625–19.25秒・2フレームごと〉かかとを出す反動で上体を反らす。カメラの向きが変わる間もモモを見失わない。軒の高さ。両かかとを進行方向へ突き出し、膝を曲げ、両腕を開いて急停止。カメラは慣性でモモの左脇を追い越しつつ右へ振り、背中から横顔まで回り込む。モモを画面左に残し、右奥に扉の列。右の家並みへ目と右手を向ける。
-　効果 18.625–19.042秒　右パンで背景だけに左へ払う筆線。停止で断つ。
-
-[ 19.25–23.833秒 ] CUT 06　四軒から並木へ
-〈19.25–20.083秒〉軒の高さから手越しに見下ろす。通りから並木の先までカットを割らずに進む。モモの視線に寄せた軽い俯瞰へ切る。画面左手前に藍の袖と右手を大きく入れる。人差し指を低く下げて一度止める。その先の右奥に一軒目の木の玄関。暗い家々がさらに右へ続く。指から並木の先まで一続き。
-〈20.083–20.458秒・2フレームごと〉手の位置は画面左に固定。指先だけ右上へすくう。手首だけ返して指先を上げ、ぴたり。返しの最後に金の一粒が指先に生まれる。右の一軒目を隠さない。
-　効果 20.333–20.458秒　左の指先に乳白と金の点。
-〈20.458–20.833秒・2フレームごと〉右下へ降りながら、画面の主役を指先から粒へ渡す。金の粒が右下へ飛び出す。レンズも粒と一緒に右奥へ降り、一軒目の玄関へ急接近。手が左外へ消えたあとは、広場の大モミに着くまでモモは映らない。
-　効果 20.458–20.833秒　金の粒の後ろに細い弧、枠の掠れは左上へ。
-〈20.833–21.208秒・2フレームごと〉扉の高さまで寄り、そのまま右へ並走。ここから四軒は9フレームずつ等間隔。青い扉の中央。金の点を緑の葉と朱の蝶結びがくるりと囲む。リースは扉に残り、カメラが右へ走ると戸口ごと左へ去る。
-　効果 20.833–21.125秒　輪の白い照りと左へ流れる戸枠の筆線。
-〈21.208–21.583秒・2フレームごと〉粒を追う速さを保つ。二軒目の赤茶の板戸。粒がかすめて緑の輪が弾む。白い石柱が手前を左へ速く、奥の屋根はゆっくり流れる。
-　効果 21.208–21.5秒　石柱の縁を左へ払う乳白の筆線。
-〈21.583–21.958秒・2フレームごと〉粒は右三分の一に保つ。三軒目の深緑の扉にもリースが付く。金の粒は画面右寄りを先行。カメラは一軒ごとに止めない。
-　効果 21.583–21.875秒　赤い結び目の跳ねと左向きの短い掠れ。
-〈21.958–22.333秒・2フレームごと〉右へ走りながらレンズを少し上に振る。最後の白い扉に四つ目。朱のリボンが跳ね、その先の少し離れた街路樹へ粒が飛び移る。次はもう家がない。
-　効果 22–22.333秒　リボンの朱を一筆、金の粒が右上へ弧を引く。
-〈22.333–22.833秒・3フレームごと〉一番手前の枝から、並木道の奥へ視線を渡す。最初の裸木の枝先に琥珀の小さな電球が順々に点く。右へ走ってきたカメラは道のカーブに沿って滑らかに正面へ向き、並木の中へ入る。
-　効果 22.333–22.792秒　枝先の白抜きの点、左右に開く青い放射筆線。
-〈22.833–23.833秒・3フレームごと〉道の中心を前進。両側の近い枝が左右へ大きく開く。並木の両側をイルミネーションが手前から奥へ走る。近い枝が両端へ抜け、先に石畳の広場。飾りのない大モミを中央に捉える。ここまで光だけを追う。
-　効果 22.833–23.583秒　手前の枝先だけに金と群青の短い放射筆線、広場で消す。
-
-[ 23.833–25.583秒 ] CUT 07　螺旋上昇
-〈23.833–24.708秒・2フレームごと〉低い位置から上へ振り始める。幹を画面中央に保つ。大モミの根元に切る。ここで初めて赤帽のモモが左から再登場。手前を左から右に横切り、右の枝の裏へ入り、左からまた現れる。小さな身体が幹を螺旋状に巻きながら上昇。赤いリボンと金の鈴が軌道に残る。
-　効果 23.917–24.667秒　赤帽の後ろに左下へ抜ける朱と白の掠れた筆線。
-〈24.708–25.583秒・2フレームごと〉同じ向きでもう一周。梢の手前まで勢いを保つ。手前では毎回左から右へ。モモより一拍遅れて電飾が螺旋を描いて点く。カメラは幹を軸に上へ振り、先端で減速。モモが梢の左側に着いて止まる。空は群青。
-　効果 24.708–25.333秒　両端の枝を下へ払う青緑の筆線、上で短く消す。
-
-[ 25.583–28.958秒 ] CUT 08　梢と星
-〈25.583–26.458秒・3フレームごと〉梢のアップに切る。左に右向きで既に浮いているモモ。中央やや右に大モミの細い梢。画面手前下から、光を放たない淡いクリーム色の厚紙の五芒星がすうっと浮き、遠ざかって少し小さくなる。最上枝の真上、わずかに隙間を残して止まる。
-　効果 25.667–26.208秒　手前の星の下縁に淡い紙の掠れ、発光はまだない。
-〈26.458–27.208秒〉モモの手と星と梢を同じ画で固定。モモは左で体の位置を保ち、右腕だけを星へ伸ばす。人差し指を水平に向けたところで手も止まる。右に無点灯の星、すぐ下に梢。星の位置と大きさを止める。音楽も止まる。
-〈27.208–27.667秒・2フレームごと〉指の付け根と未点灯の星が見えるまま。カメラを動かさず手首だけ返す。本の頁を返すあの手つきで指先だけをすくい上げる。梢の真上の星がふわりと最上枝に収まる。返しを終えた指先から光が一つ飛ぶ。
-　効果 27.458–27.667秒　細い金の点が右へ渡り星の中心に触れる。
-〈27.667–28.958秒〉星を軸にする。光が触れた瞬間だけ毎フレーム描き替える。星の芯が紙の白になり、五つの角へ明かりが満ちる。カメラが引き始めるときは2フレームごとに絵を替え、減速したら3フレームごとに戻す。光る梢の左でモモは片手を上げたまま。雪を載せた枝に琥珀の照り返し。
-　効果 27.667–27.917秒　芯を白抜き、角の先に短い放射状の金の筆線。
-
-[ 28.958–30.25秒 ] CUT 09　父子の背中
-〈28.958–29.833秒・3フレームごと〉父子を含む広い絵から、さらにゆっくり後退。広場の引きへ切る。中央奥に星を頂く大ツリー。手前左に背の高い父、右に水色ニット帽の子、さらに右端に小さな鉢。二人の後ろ姿を紺のシルエットと細い金の縁で見せる。子が両手をぱっと上げ、父も片腕を上げて喜ぶ。星を画面中央上に保ってゆっくり引く。
-〈29.833–30.25秒・2フレームごと〉後退を続ける。上げた手から視線を右へ送る。子は上げた右ミトンをモモと同じ形にし、すぐ右にある鉢植えへくるりと頭と肩を向ける。父の背中も画面左に残す。顔は見せない。
-
-[ 30.25–34.583秒 ] CUT 10　つかない？
-〈30.25–31.375秒・3フレームごと〉父子の正面側に切り替わり、鉢と子の左右が入れ替わる。子の目の高さで寄り、顔を右、鉢を左下に固定。父子の前へ切り返す。左下に素焼き鉢と三段の枝の小さなモミ。右にはしゃがんだ子の左向きの顔。木は立った子の膝丈。左の暗い梢を見つめる。父の顔は画面外。子の目と梢を同じ画に残す。
-〈31.375–32.25秒・3フレームごと〉同じ高さ。子の顔から左の梢までを見せる。子は右から左へ黄色い右ミトンを差し出し、梢の少し下で手首を下げる。期待に口が小さく開く。顔と梢の間にミトンひとつ分の隙間。
-〈32.25–32.875秒・2フレームごと〉ミトンを左上へすくう。顔と手と木の三つを残す。左の木へ向けたままモモのように手首をくいっと上げる。枝には触れない。目を見開き、手を止める。
-〈32.875–33.458秒〉画角固定。梢もミトンも動かさず、点くはずの時間を空ける。何も飛ばない。星も効果音もない。右の子は期待の表情のまま、左の暗い梢をじっと見る。
-〈33.458–34.583秒・3フレームごと〉暗いままの梢を残し、右の子の反応を待つ。一度まばたき、片眉が上がる。小さく首を傾げ、ミトンの先が少し下がる。口をすぼめる。左の暗い枝先まで一枚の画に入れ続ける。
-
-[ 34.583–37.292秒 ] CUT 11　右へ振り向く
-〈34.583–35秒・3フレームごと〉空を背景に短く左へ追う。低い空に切る。画面左へ帰りかけるモモの全身。背景の大部分は群青、下端に大モミの枝先と家の軒が少しだけ見える。足元は宙。
-　効果 34.625–34.875秒　帽子の後ろに右へ流れる極細の白い掠れ。
-〈35–35.917秒・3フレームごと〉追走を止め、振り向く先の右を空ける。耳が動く。身体の勢いは左へ残し、肩越しに画面右下を振り向く。さっきのミトンを見つけ、低い空で静止。モモは画面左。
-〈35.917–36.542秒〉浮いたままの横顔と手を入れる。胸も右へ向ける。枝の陰から子に気づかれないように、右腕を右下の鉢へ向ける。手首を一度下げ、その構えで一瞬動きを止める。
-〈36.542–37.292秒・2フレームごと〉指の返しを見届けて右下へ振る。左のモモが指をくいっと上に返す。金の一粒だけが右下へ弧を描く。カメラは遅れて右下へ追い、モモは左外に残る。
-　効果 36.792–37.292秒　粒の背後へ金の掠れ、振りで背景に左上へ抜ける筆線。
-
-[ 37.292–41.292秒 ] CUT 12　父子の笑顔
-〈37.292–37.792秒・3フレームごと〉子の目の高さで寄った先ほどの画より広く、視点を高くする。光の進行は右下のままつなぐ。モモの高さから少し見下ろす。左の鉢の底と雪面、中央の子の両手、右端の深緑の袖までを入れる。左上から金の粒が右下へ入り、左の梢に小さな五芒星がふわっと灯る。子の頬と毛糸が白く縁取られる。
-　効果 37.292–37.792秒　小さな星の芯が乳白に、雪に金の一刷毛。
-〈37.792–38.542秒〉左の星と中央の目を同じ俯瞰で保つ。中央の子の肩がびくっと上がる。目が丸くなり口をわずかに開いたまま、左の星を見て動きが止まる。まだ笑わない。
-〈38.542–39.417秒・3フレームごと〉鉢と星を左に残す。視線の移りを追って手元だけに切らない。子の視線だけが星から自分の右ミトンへ落ちる。手首をゆっくり裏返し、掌を不思議そうに見る。父の袖は右側。
-〈39.417–40.292秒・3フレームごと〉父へ目が上がるのを合図に右へ画角を広げながら引く。子が右上の父を見上げ、ぱっと笑顔になる。左手で父の深緑の袖を引き、右手は左の星を指す。ここでカメラが引き、右の父の顔が入る。
-　効果 39.583–39.833秒　引き際に袖の縁だけ短い緑の掠れ。
-〈40.292–41.292秒・3フレームごと〉左に小さな星、中央に子、右に父を置く。父は膝を折って子の高さまで顔を下ろす。左の鉢をちらりと見て、子と目を合わせて笑い返す。子の笑顔も残す。二人の笑い声を次の画へつなぐ。
-
-[ 41.292–43.292秒 ] CUT 13　口角と帰り道
-〈41.292–41.792秒〉右手前を向くモモの顔のアップ。カメラ固定。父子の笑い声でモモの顔へ切る。顔は中央やや左、右手前を向く斜め正面。目線は右下。赤帽の白い縁と桃髪、丸い頬、閉じた口まで大きく入れる。いつもの半目のまま、口元も動かさずに一拍受ける。
-〈41.792–42.542秒・3フレームごと〉寄りを保つ。口角以外の顔は前の絵をそのまま使う。閉じた口の見えている端だけがほんの少し上がる。目の形、まぶた、瞳、眉、頬、頭、帽子は前の絵を保つ。目で笑わない。父子には見せない小さな喜び。
-〈42.542–43.292秒・3フレームごと〉向き直るのに合わせ少しだけ左へ送る。小さな笑みを残したまま視線を左奥へ。顔、肩、背の順に帰る方向へ向き直る。赤帽の先だけが遅れて右へ振れる。左奥へ身体を傾け飛び始めるところで切る。飛び去り切らない。
-　効果 43–43.208秒　赤帽の先だけ右へ朱の短い掠れ。
-
-[ 43.292–45秒 ] CUT 14　ふたつの星
-〈43.292–45秒〉広場全体のロング。固定。動くのは粉雪だけ。広場の全景へ。中央奥に巨大なモミの木の全身と頂の大きな星。左手前には素焼き鉢の小さなモミと小さな星。すぐ右で父と子が寄り添う。星を重ねず両方くっきり。並木の電飾と、リースのある家々の軒の小さな灯りが広場を囲む。雪面に細長い金の反射。群青の空、遠景の白い霞。二音の鈴と降る雪で終わる。
-
-【音】
-台詞、歌詞、ナレーション、字幕、ロゴ、読める文字なし。閉じた本から漏れるサンタの低い鼻声は言葉として聞き取れない。紙の擦れと小さな鈴から始まり、夜の街で木琴と弦の短いワルツ。四軒のリースに一音ずつ。大きな星の直前に静寂。大きな星に澄んだ和音。子の空振りは無音。小さな星には同じ和音のいちばん高い音を一つだけ、そっと鳴らす。子の笑いに父の低く柔らかな笑い声が重なり、モモの横顔まで残る。最後は鈴の二音。音を消しても指の動きと目線で因果がわかる。
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/momo-christmas-lights-winter-story/video-6f88beea220d7b8a.webm)
-
-**Source:** [@craftcapitallab](https://x.com/craftcapitallab/status/2132943787391615367) · 45s · 1:1 · animation
-
----
-
-## 2. Tabby Cat Ramen Stall on a Rainy Night
+## 1. Tabby Cat Ramen Stall on a Rainy Night
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/video-d03dbe2f0c53ec05.webm">
   <img src="../../assets/readme-previews/rainy-night-tabby-cat-ramen-stall.webp" alt="Tabby Cat Ramen Stall on a Rainy Night video preview" width="700" />
@@ -175,11 +19,11 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/video-d03dbe2f0c53ec05.webm)
 
-**Source:** [@minchoi](https://x.com/minchoi/status/2132517559983276157) · 45s · 16:9 · animation
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517559983276157) · 45s · 16:9 · text-to-video · animation
 
 ---
 
-## 3. The Last Summoning — Cosmic Horror
+## 2. The Last Summoning — Cosmic Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp" alt="The Last Summoning — Cosmic Horror video preview" width="700" />
@@ -483,35 +327,15 @@ The entire sequence is built around a progressive transfer of power. The necroma
 
 </details>
 
+> **API length note:** Verbatim creator prompt (13,318 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm)
 
-**Source:** [@techhalla](https://x.com/techhalla/status/2132687098834829537) · 45s · 16:9 · horror
+**Source:** [@techhalla](https://x.com/techhalla/status/2132687098834829537) · 45s · 16:9 · image-to-video (reference image) · horror
 
 ---
 
-## 4. Rooftop Superpower Dialogue Scene
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/poster-5fe1e5ac0fdaa528.webp" alt="Rooftop Superpower Dialogue Scene video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and...</summary>
-
-~~~~text
-A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and says they will come when needed. The girl hovers up into the air and sees a large explosion in the city, she apologies and flies off. Epic action sequence, cutting every second to when she lands to see a group of enemies attacking a building.
-The fight is desperate, she is losing, she sees s flash of blue energy as her friend appears from the sky and defeatrs the enemies.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm)
-
-**Source:** [@jerrod_lew](https://x.com/jerrod_lew/status/2131492523864683001) · 33s · 16:9 · dialogue
-
----
-
-## 5. North Yorkshire Lifeboat Station One-Take
+## 3. North Yorkshire Lifeboat Station One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video preview" width="700" />
@@ -546,11 +370,11 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm)
 
-**Source:** [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · 45s · 16:9 · cinematic story
+**Source:** [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
 
-## 6. Gothic Bedroom Hand & Book Monologue
+## 4. Gothic Bedroom Hand & Book Monologue
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/poster-65590bfe7112c9d5.webp" alt="Gothic Bedroom Hand &amp; Book Monologue video preview" width="700" />
@@ -579,11 +403,11 @@ Suddenly, a knock at the door breaks the silence. Startled, she turns sharply to
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm)
 
-**Source:** [@misslaidlaw](https://x.com/misslaidlaw/status/2132597644942102734) · 20s · 16:9 · horror
+**Source:** [@misslaidlaw](https://x.com/misslaidlaw/status/2132597644942102734) · 20s · 16:9 · image-to-video (reference image) · horror
 
 ---
 
-## 7. Enduring Love & Memory — 45s Short Film
+## 5. Enduring Love & Memory — 45s Short Film
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory — 45s Short Film video preview" width="700" />
@@ -865,13 +689,15 @@ The second spoon should communicate that sometimes the kindest thing a person ca
 
 </details>
 
+> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638236510142650) · 45s · 16:9 · cinematic story
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638236510142650) · 45s · 16:9 · image-to-video (reference image) · cinematic story
 
 ---
 
-## 8. The Last Human — Sci-Fi Horror
+## 6. The Last Human — Sci-Fi Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human — Sci-Fi Horror video preview" width="700" />
@@ -898,11 +724,11 @@ Only the six specified lines, each once, correct speaker and accurate lip sync. 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132657103387156487) · 45s · 16:9 · horror
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132657103387156487) · 45s · 16:9 · image-to-video (reference image) · horror
 
 ---
 
-## 9. Rainy Evening Family Dinner Drama
+## 7. Rainy Evening Family Dinner Drama
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/poster-c1e561761f816672.webp" alt="Rainy Evening Family Dinner Drama video preview" width="700" />
@@ -946,19 +772,17 @@ LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a li
 [Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.
 
 [Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.
-
-2/2
 ~~~~
 
 </details>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm)
 
-**Source:** [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · 45s · 16:9 · dialogue
+**Source:** [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · 45s · 16:9 · text-to-video · dialogue
 
 ---
 
-## 10. The Golden Lane — 24-Shot Bowling Story
+## 8. The Golden Lane — 24-Shot Bowling Story
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane — 24-Shot Bowling Story video preview" width="700" />
@@ -1013,13 +837,15 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 </details>
 
+> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm)
 
-**Source:** [@kojomojoworld](https://x.com/kojomojoworld/status/2132827680605192511) · 45s · 16:9 · cinematic story
+**Source:** [@kojomojoworld](https://x.com/kojomojoworld/status/2132827680605192511) · 45s · 16:9 · image-to-video (reference image) · cinematic story
 
 ---
 
-## 11. Final Second — Hand-Drawn Basketball Climax
+## 9. Final Second — Hand-Drawn Basketball Climax
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/video-42cd1afd13cb1834.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/poster-b6a0d2416693c5fb.webp" alt="Final Second — Hand-Drawn Basketball Climax video preview" width="700" />
@@ -1050,54 +876,17 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 39–42秒。切回主角举着右手落定，身后替补席一整排人几乎同时跳起，他愣半拍，猛地握拳仰天怒吼，队友从画面两侧冲来抱住他，镜头快速拉开，沸腾的全场收尾。让庆祝完整落在结尾。
 
 声音随运动同步：球鞋吱声、呼吸、砰砰运球、铁圈震响。第一回合扣篮时一阵短欢呼；第二回合最后出手前声音突然抽空，离手后终场蜂鸣，穿网清脆一响随后整场爆发。不要对白、解说、旁白或歌词。精准手球接触与自然重力，篮球不能穿透球员与篮板。只画球衣号码，不出现标题、字幕、额外文字、画外记分图层或水印。无真人感、无三维塑料感、无漫画分屏，避免重复回放。
-使用V7 生成一版出来
 ~~~~
 
 </details>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/video-42cd1afd13cb1834.webm)
 
-**Source:** [@berryxia](https://x.com/berryxia/status/2132706147828384061) · 42s · 16:9 · animation
+**Source:** [@berryxia](https://x.com/berryxia/status/2132706147828384061) · 42s · 16:9 · text-to-video · animation
 
 ---
 
-## 12. Manga Illustrations to 45s Anime Fight
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/video-1f8b0f3373c37448.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/poster-63bd20501b4ca704.webp" alt="Manga Illustrations to 45s Anime Fight video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 01 — Manga generation prompt Create a cinematic Japanese action manga sequence featuring a duel between a water mage and a light mage in an ancient flooded Japanese temple...</summary>
-
-~~~~text
-01 — Manga generation prompt
-Create a cinematic Japanese action manga sequence featuring a duel between a water mage and a light mage in an ancient flooded Japanese temple courtyard. An enormous engraved bronze bell hangs above the water, perfectly reflected beneath it.
-The water mage is a young woman with a sharp black bob, sleeveless black martial arts uniform and bandaged forearms. The light mage is a young man with messy white hair, an open white high-collared coat and black fingerless gloves.
-Compose three vertical manga panels separated by diagonal black borders. Use dramatic camera angles, extreme facial close-ups, expressive anatomy, intricate hand-drawn ink strokes, crosshatching, screentone shading, explosive speed lines and cinematic composition. Pure black and white. No text or speech bubbles. 16:9.
-
-02 — Anime animation prompt
-Transform the manga reference into a cinematic, full-color Japanese action anime with expressive frame-by-frame animation, dynamic camera movements, detailed cel shading, dramatic lighting and physically convincing water effects.
-Maintain identical characters throughout. Deep indigo nighttime atmosphere, warm temple lanterns, reflective rainwater and brilliant golden light magic.
-00–09s: Both mages face each other beneath the enormous bell. The white-haired mage adjusts his gloves and smirks. The water mage calmly raises her eyes.
-09–18s: Golden energy concentrates between his fingertips. He launches forward at incredible speed, splitting the flooded courtyard into two enormous walls of water.
-18–27s: The water mage rotates her wrist. A colossal dragon formed entirely from water emerges behind her. The light mage bursts through its jaws in an explosion of suspended droplets.
-27–36s: Extreme slow motion. His fingertips approach the bronze bell without touching it. He smiles confidently. She looks down and smiles.
-36–45s: She gently touches the bell's reflection in the water. A circular ripple expands. Match cut to the real bell vibrating before he can reach it. He falls to his knees in disbelief. She raises one wet finger and smiles.
-Cinematic sound effects, rain, electricity, rushing water and one deep temple bell. No dialogue, music, subtitles or text.
-Settings: Kling 4.5 Preview · 1080p · 16:9 · 45 seconds.
-The original video was generated in five nine-second sequences and edited together. This is the consolidated prompt.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/video-1f8b0f3373c37448.webm)
-
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638873675354459) · 45s · 9:16 · animation
-
----
-
-## 13. She Found Out His Secret — 35mm Thriller
+## 10. She Found Out His Secret — 35mm Thriller
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret — 35mm Thriller video preview" width="700" />
@@ -1147,11 +936,11 @@ No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm)
 
-**Source:** [@Primee32](https://x.com/Primee32/status/2132943060371992705) · 20s · 16:9 · cinematic story
+**Source:** [@Primee32](https://x.com/Primee32/status/2132943060371992705) · 20s · 16:9 · text-to-video · cinematic story
 
 ---
 
-## 14. Endless Train Doors — 45s Continuous Shot
+## 11. Endless Train Doors — 45s Continuous Shot
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors — 45s Continuous Shot video preview" width="700" />
@@ -1196,13 +985,15 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 </details>
 
+> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)
 
-**Source:** [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · 45s · 16:9 · cinematic story
+**Source:** [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
 
-## 15. The Christmas Delivery — Blue Hour One-Take
+## 12. The Christmas Delivery — Blue Hour One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery — Blue Hour One-Take video preview" width="700" />
@@ -1232,11 +1023,11 @@ KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landma
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm)
 
-**Source:** [@minchoi](https://x.com/minchoi/status/2132517565880492430) · 45s · 16:9 · cinematic story
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517565880492430) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
 
-## 16. Red Hoodie Skater — Stylized 3D Anime
+## 13. Red Hoodie Skater — Stylized 3D Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/video-8197b24d93937771.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp" alt="Red Hoodie Skater — Stylized 3D Anime video preview" width="700" />
@@ -1273,11 +1064,11 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/video-8197b24d93937771.webm)
 
-**Source:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132907645254426916) · 45s · 16:9 · animation
+**Source:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132907645254426916) · 45s · 16:9 · text-to-video · animation
 
 ---
 
-## 17. Arthurian Medieval Britain Historical Epic
+## 14. Arthurian Medieval Britain Historical Epic
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video preview" width="700" />
@@ -1335,13 +1126,15 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 
 </details>
 
+> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm)
 
-**Source:** [@DavidmComfort](https://x.com/DavidmComfort/status/2133018829064446414) · 15s · 21:9 · cinematic story
+**Source:** [@DavidmComfort](https://x.com/DavidmComfort/status/2133018829064446414) · 15s · 21:9 · text-to-video · cinematic story
 
 ---
 
-## 18. Yuasa-Style Fisheye Orc Black Market Fight
+## 15. Yuasa-Style Fisheye Orc Black Market Fight
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/video-547c71dfa6ea56e2.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/poster-f881d26bff97475d.webp" alt="Yuasa-Style Fisheye Orc Black Market Fight video preview" width="700" />
@@ -1393,11 +1186,11 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/video-547c71dfa6ea56e2.webm)
 
-**Source:** [@seriousq2046](https://x.com/seriousq2046/status/2132813762876891459) · 45s · 16:9 · animation
+**Source:** [@seriousq2046](https://x.com/seriousq2046/status/2132813762876891459) · 45s · 16:9 · image-to-video (reference image) · animation
 
 ---
 
-## 19. Decisive College Volleyball Rally Anime
+## 16. Decisive College Volleyball Rally Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video preview" width="700" />
@@ -1422,11 +1215,11 @@ Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm)
 
-**Source:** [@moelabs_dev](https://x.com/moelabs_dev/status/2133033394015506567) · 10s · 16:9 · animation
+**Source:** [@moelabs_dev](https://x.com/moelabs_dev/status/2133033394015506567) · 10s · 16:9 · text-to-video · animation
 
 ---
 
-## 20. TV Anime High-Speed Action Clash
+## 17. TV Anime High-Speed Action Clash
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/video-44a77a05953bccef.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/poster-2a1e3b77a8be9ae3.webp" alt="TV Anime High-Speed Action Clash video preview" width="700" />
@@ -1443,6 +1236,6 @@ High-energy 2D anime fight scene, modern Japanese action anime style with sharp 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/video-44a77a05953bccef.webm)
 
-**Source:** [@joumasafumi](https://x.com/joumasafumi/status/2132992021942215154) · 3s · 16:9 · animation
+**Source:** [@joumasafumi](https://x.com/joumasafumi/status/2132992021942215154) · 3s · 16:9 · text-to-video · animation
 
 ---

@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — Action & Fantasy
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
+[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)
 
 ## 1. Destroyed Futuristic City Sci-Fi Action
 
@@ -40,164 +40,14 @@ AUDIO: Epic sci-fi orchestral music, mechanical locking sounds, hydraulic moveme
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm)
 
-**Source:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935) · 45s · 16:9 · cinematic action
+**Source:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 2. Ink-Wash Wuxia Martial Arts Fight
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/ink-wash-wuxia-fog-hill-style-fight/video-34aafd865d16bb6e.webm">
-  <img src="../../assets/readme-previews/ink-wash-wuxia-fog-hill-style-fight.webp" alt="Ink-Wash Wuxia Martial Arts Fight video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 【核心风格与画风死锁】...</summary>
-
-~~~~text
-【核心风格与画风死锁】
-45秒，16:9横屏，1080P，顶尖纯二维手绘中国传统水墨武侠动画风格（强参考《雾山五行》顶级手绘作画美学）。全片严格保持粗犷凌厉的浓墨毛笔轮廓线、剧烈运动时的枯笔飞白拖尾、宣纸水墨晕染底纹与极具爆发力的泼墨泼彩质感，动作充满极致的二维手绘作画张力、适度夸张形变与高燃黑白水墨冲击帧。绝对禁止转为3D立体建模、现代写实CG或光滑圆润的日漫赛璐璐质感。无对白、无字幕、无水印。
-
-【大场面战场与双主角锁定】
-战场：云雾缭绕、万丈深渊之上的险峻水墨雾山群峰。苍茫青灰色的水墨远山、翻涌的浓白留白云海、崎岖陡峭的焦墨巨岩绝壁与盘虬古松构成极其开阔的宏大空间。
-角色全程高度锁定、色彩反差鲜明：
-1. 火行枪客：身材修长矫健的武者，披散狂野黑发，身穿被灼烧得微残的素白配暗红纹武服，颈间系一条随风狂舞的鲜红长布巾，手持一杆燃烧着朱砂赤红烈焰的长柄铁枪，周身缠绕滚烫火星与赤红泼墨焰气。
-2. 墨雷妖将：身形高大魁梧的妖化强敌，黑发怒张，身穿残破漆黑玄甲与猎猎翻飞的焦墨残袍，双臂缠绕不断炸裂的青白色狂暴雷电与浓郁漆黑妖雾，手持一对锯齿状重型墨铁短刀。
-
-【45秒高频快打与大招连发调度】
-0-9秒【绝壁高频近身快打】：
-贴地低角度极速跟拍与疾速甩镜。雾山断崖古松林间，火行枪客与墨雷妖将展开令人目不暇接的超高频近身搏杀！长枪刺扫挑劈与双刀狂斩密如疾雨，每一次金属硬碰都爆出刺目的赤红火星、青白电弧与四溅的黑墨点。两人身影快到化作红、黑两道粗犷的枯笔飞白残影在岩壁与树干间折返碰撞，凌厉的拳风枪气瞬间将周围数棵合抱粗的水墨古松拦腰斩断，松针木屑与碎石漫天炸飞。
-
-9-18秒【地形崩毁·第一波技能对拆】：
-高频对拼中，墨雷妖将猛然借力后跃至高岩，双刀裹挟浓黑墨煞与刺目青白雷光狠狠劈入山体——一道百米长的漆黑雷电裂谷顺着绝壁轰然炸裂推进，整片崖壁巨石如浪涛般向上掀翻崩塌。火行枪客不退反进，单手极速旋枪画圆，瞬间爆发第一记大招【烈焰火轮横扫】：一轮炽烈如泼彩朱砂的巨型赤红火焰刀芒旋转斩出，硬生生将袭来的黑雷劈成两半，狂暴的火浪顺势削飞半座山崖，成吨水墨巨岩冒着浓烟轰隆坠入无底云海深渊。
-
-18-28秒【云海空战·大招升空对轰】：
-镜头随二人猛然冲出绝壁、拉入万丈高空的翻滚云海之上，采用极具失重感的高速环绕跟拍。两人在半空疾速缠斗追击，红焰与黑雷在灰白天空划出纵横交错的狂草墨痕。墨雷妖将在半空暴喝蓄力，周身翻涌的浓黑墨云化作一只遮天蔽日的【百米墨雷巨兽魔爪】，裹挟滚滚惊雷从乌云穹顶悍然压下，空间气压将下方云海压出巨大凹坑。火行枪客凌空急停，双眸燃起赤金火光，长枪直指苍穹瞬间引爆大招【火行莲华·赤龙破云】：无数燃烧的朱砂火瓣炸裂成通天彻地的赤红火焰火柱，化作一条狂舞的泼墨赤焰火龙逆天直上，狠狠撞碎墨雷巨爪——撞击刹那画面爆发极具冲击力的纯黑白水墨剪影冲击帧，环形火雷气浪将方圆数里的云海瞬间震散清空！
-
-28-38秒【山巅死斗·终极绝杀劈峰】：
-恐怖冲击波将二人同时震落在一座孤耸于群峰之巅的巨大山脊上，落地瞬间脚下山石呈蛛网状剧烈龟裂。墨雷妖将周身黑墨彻底狂暴化作巨大狰狞的雷电墨翼，双刀交叉向前轰出一道吞天噬地的漆黑青雷毁灭光柱，所过之处山石气化。火行枪客左脚重踏山岩震起漫天碎石与赤红焦纹，将长枪横拉至身后极致蓄力，整座山谷的火星与赤焰疯狂倒卷汇聚于枪尖，凝成一柄百米长的炽白金红烈焰巨枪虚影。镜头猛然拉至展现整片雾山群峰的史诗级大远景：火行枪客化作一道划破天际的赤红枯笔飞白流光，顶着毁灭黑雷逆流而上、正面洞穿光柱，一枪贯穿防御，在群山之巅引爆遮天蔽日的朱砂烈焰与泼墨蘑菇云——整座高耸山峰被硬生生从中间劈开崩塌，烈焰如瀑布般倾泻入深渊！
-
-38-45秒【余烬墨散·武侠留白定格】：
-刺目的白红水墨闪光缓缓退去，化作漫天飞舞的焦黑墨灰与灼热赤红火星。镜头缓慢升高拉远：原本险峻的主峰已化作断壁残垣，切口边缘仍透着滚烫的熔岩赤红，滚滚白雾云海正重新涌入破碎的山谷。火行枪客独自伫立在一块孤悬于深渊边缘的残破尖岩上，残破白衣与鲜红长布巾在狂风中猎猎翻飞，长枪重重插在脚边龟裂焦黑的岩石里，枪尖残留几缕将熄的赤红火苗，画面最终定格为一幅极具苍凉力量感的东方水墨武侠长卷。
-
-【作画节奏与国风音效要求】
-严守快慢极度反差的武侠动作节奏：高频快打干脆利落、大招蓄力短暂停顿、撞击瞬间爆发黑白水墨冲击帧与全屏泼墨张力。原生声音极度燃爆且富有东方韵味：急促暴烈的中国大鼓、激昂凌厉的唢呐与电吉他/琵琶国风燃曲配乐，叠加密如骤雨的金铁长枪碰撞声、空气爆鸣、呼啸烈焰轰鸣、刺耳青雷炸响、百米山体崩裂坍塌的沉重低频巨响，以及结尾万籁俱寂时山风吹拂衣袂与火星噼啪轻响，声画完美踩点。
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/ink-wash-wuxia-fog-hill-style-fight/video-34aafd865d16bb6e.webm)
-
-**Source:** [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) · 45s · 16:9 · cinematic action
-
----
-
-## 3. Neon Tokyo Muscle Car Night Chase
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/neon-tokyo-vintage-muscle-car-chase/video-403e624132b21fd4.webm">
-  <img src="../../assets/readme-previews/neon-tokyo-vintage-muscle-car-chase.webp" alt="Neon Tokyo Muscle Car Night Chase video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — A single unbroken shot: a red vintage muscle car races through neon-lit Tokyo streets at night, chased by police cars, drifting around corners as the camera swoops from street...</summary>
-
-~~~~text
-A single unbroken shot: a red vintage muscle car races through neon-lit Tokyo streets at night, chased by police cars, drifting around corners as the camera swoops from street level up to the rooftops and back down beside the driver.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/neon-tokyo-vintage-muscle-car-chase/video-403e624132b21fd4.webm)
-
-**Source:** [@twetsfyp](https://x.com/twetsfyp/status/2132895167401390476) · 45s · 16:9 · cinematic action
-
----
-
-## 4. The Painting That Escaped
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm">
-  <img src="../../assets/readme-previews/the-painting-that-escaped.webp" alt="The Painting That Escaped video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal...</summary>
-
-~~~~text
-THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal pose for centuries finally gets to choose how she is seen. A dry comedy that ends with a candid human laugh.
-
-Keep the SAME adult woman's facial structure, dark hair in a low bun with loose curls, deep ultramarine gown, ivory cuffs and one scarlet ribbon tied at her wrist exactly as shown. The red ribbon moves with her and is the visual thread through each change in medium. One protagonist only. She travels consistently from screen left to right. Each new world has its own specific animation technique. Show her crossing a tangible picture frame each time. Maintain clear coherent movement with anticipation, weight and contact. No dissolves or generic swirling magic.
-
-0–4 seconds. Start on the exact framed oil portrait supplied. Within the first second her pupils dart right then left. She exhales, drops her stiff shoulders, rolls her neck and gives a tiny exasperated eye roll. Old paint and fine varnish cracks travel with her expressions. The painted landscape stays still.
-
-4–9 seconds. Insert on her ribboned hand. She reaches OUT over the real gold frame. Her hand casts a shadow across the carving. Side angle as she leans out, grabs the upright gold frame immediately to her right and pulls herself across the narrow gap into the neighboring landscape. The scarlet ribbon trails last. Wide view of two paintings hanging close on one wall, the first portrait now an empty painted background.
-
-9–16 seconds. Cut inside the second canvas to a sunlit impressionist riverside meadow, honey light, lilac shadows, thick luminous broken brushstrokes on moving grass. She lands with bent knees and catches her balance. Lateral tracking shot as she gathers her skirt and runs to the right. With each footfall daubs of colored paint spray like pollen. She laughs silently at the sensation of wind in her hair. Her wrist ribbon whips across lens.
-
-16–23 seconds. Match cut on the ribbon as she vaults over a gold frame into a cubist city. Strong flat planes of ochre, cobalt, charcoal and folded newsprint textures with no lettering. Her figure becomes a carefully designed moving cubist collage, angular fragments articulating together as ONE readable woman. Profile tracking shot. A staircase folds upright like an accordion beneath her running feet. She jumps from the final step through a rectangular opening.
-
-23–30 seconds. Hard cut to a surreal oil-painted sea. She lands lightly on the black and white tiles of a tiny floating gallery floor. A huge empty gilded frame stands alone on the water like a door, framing a bright modern street photograph. Wide still shot with enormous clouds and flat cobalt horizon. A breeze carries her red ribbon ends toward the photograph. Cut close. She hesitates, then reaches out with the ribbon hand.
-
-30–36 seconds. Macro side view. As her hand passes through the photographic plane, a precise moving boundary turns canvas weave and dried blue pigment into natural human skin, woven cotton and real scarlet silk, following the fingers up the arm. Camera follows as she steps through. The transition completes on her face. Cut to full photoreal live action, natural daylight, real fabric weight, pores and stray hairs. No remaining illustration in the world or on her body.
-
-36–41 seconds. Handheld 50mm live action on a bustling modern street in late afternoon. Same woman in the blue period dress. She sees a street photographer's camera at the edge of frame. Instinctively she straightens and folds her hands exactly like her original formal portrait. Hold a beat. Her eyes flick down at her posed hands. A dawning, amused realization.
-
-41–45 seconds. She deliberately drops the pose, spins away and breaks into a spontaneous, completely unguarded laugh looking back over her shoulder. Her ribbon arcs across the sunlight. One shutter click freezes this candid photograph at 44 seconds. Hold her laughing face until the end. No end titles.
-
-Audio: subtle gallery footfalls, cloth and creaking wood, breeze in grass, crisp paper folds, distant ocean, real street ambience and a single camera click. No speech, narration, lyrics or music. No printed text, lettering, speech bubbles, captions, logos, watermarks or split screens.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm)
-
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132648498818638126) · 45s · 16:9 · fantasy
-
----
-
-## 5. Ukiyo-e Ronin vs. Nine-Tailed Fox
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/video-97168fef3835608d.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/poster-7547a85cad1c947f.webp" alt="Ukiyo-e Ronin vs. Nine-Tailed Fox video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。...</summary>
-
-~~~~text
-45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。
-
-始终是原画的浮世绘锦绘，细劲的墨线有刀刻的顿挫，靛青夜色，朱砂桥栏，象牙白狐毛，浅金月亮，纸纤维和云母细金粉。浪花像一簇簇弯曲的白爪，近处看得见每根线。日本剧场动画高密度原画，极端透视，大开大合的动作剪影，快到极点才有一两张手绘拖影，下一张落点清楚，衣袖和发梢迟一拍甩过来。前景栏柱疾掠，中景人物锐利，远处月亮几乎不动。只跟随这一位成年黑发高马尾浪人，靛蓝白鹤纹羽织，米白袴，一线银光。唯一对手是戴金色狐面的成年九尾狐妖，红花白衣，九条白色朱尖长尾，尾尖生蓝焰。地点始终是神社前跨水的朱漆拱桥。空中一轮圆月，桥下有月亮的倒影。
-
-0至3秒。首帧左下浪人向右上腾起，右上狐妖同时俯冲，第一瞬间金面迅速逼近，红花大袖盖过镜头。切桥侧，两道身影在满月前闪电交叉，银色弧光撞开扇面般的狐火，蓝焰骤然向两边溅开。浪人的后摆拍在镜头前，木板一声闷响。
-
-3至10秒。机位几乎贴着桥板倒退，浪人落地滑出数尺，木屑飞过三根桥柱。朱尖白尾一道接一道紧追着他砸下，他侧身疾掠，翻越朱栏，回旋跃上桥心。切桥外大远景，随他转身一道青碧水弧横扫，满屏白尾散成红色纸符。一张纸符飘到水上，却被吸进月亮的倒影，整圈水纹猛地向内收缩，水月复圆，九尾从月中轰然再起！
-
-10至16秒。狐妖乘着白尾贴桥追来。桥外平行高速跟拍全身，浪人踏着朱栏一路疾奔，栏柱在身后逐根炸开。切浪人背后，镜头紧贴白鹤纹，随他从两道交织的白尾间穿出，上方金色狐面迎面压下。突然刹住，白袴和长发继续甩向前。
-
-16至24秒。垂直顶拍，朱桥像一道红线，九条白尾盘成巨大漩涡，依次合拢。靛蓝身影在缝隙里连续两次折返，画出一个尖锐的之字，第二道碧浪拔地成环，白尾顷刻散尽。切侧面，两拍之内水月第二次复圆，九尾从桥下翻上来，一股巨浪将浪人整个推离栏杆！跟着他直落桥下，金面一闪映在水月正中。
-
-24至32秒。极低侧面，浪人触水，借势一路飞掠，连续水花在身后次第炸开。切正面深远全景，朱桥上空白尾隆起成遮天的巨狐轮廓，两点金瞳睁开，蓝焰自尾尖一路燎来，整座桥陷进它的影子。镜头飞快后退，浪人迎着巨影冲去，水里的倒影同时逼近。白浪就要盖过他。
-
-32至36秒。切浪人的眼睛。他的目光突然从上方移到脚下。风声一下抽空。发梢上一滴水坠下。切水面极近景，清清楚楚看见金色狐面悬在圆月倒影里。世界安静，只剩水滴落在金面眉间，发出一声极近的嗒。
-
-36至41秒。水滴接触的一刹那，爆发全片最快的一闪。贴水侧面全身，浪人化作靛蓝长笔触瞬间越过月影。两张凌厉黑白手绘冲击帧，黑纸上一道斜白线，白纸上狐面黑影出现一道裂纹。立即回彩色顶拍，水月分成两个错开的金色半圆。静一瞬，两面巨大的碧蓝水墙才向左右轰然掀起。沿这道开口仰看，天上的月亮依然完整，九尾蓝焰从根到梢齐齐熄灭，红花白衣化作万点飞花，一只雪白的灵狐从金色面具里脱出，轻盈升向右上方月光。
-
-41至45秒。金面翻转着落在朱桥木板上，近景，清脆弹一下。镜头随涌来的水浪迅速拉开，浪人从桥外跃回桥心，青金水弧自左下卷过夜空，围住满月，白狐在右上。飞起的浪花、红梅和衣角仍在运动中，正好抵达尾帧的构图，直接结束。
-
-只有与画面紧密同步的现场音效，空间开阔。风切、纸符振翅、木板受力、潮水倒吸、布料猎猎，滴水后短促锐响，迟到半拍的巨浪轰鸣，最后听清面具碰木与水花散落。无配乐，无说话，无歌唱，无字幕和题字。不出现鲜血、伤口、额外人物。避免写实三维感、幻灯推拉、图像溶变、重复慢动作、大团炫光遮挡人物。
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/video-97168fef3835608d.webm)
-
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132761462506663976) · 45s · 9:16 · fantasy
-
----
-
-## 6. Crimson Thunder — 2D Anime Fight
+## 2. Crimson Thunder — 2D Anime Fight
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/poster-cc23acb92974b767.webp" alt="Crimson Thunder — 2D Anime Fight video preview" width="700" />
+  <img src="../../assets/readme-previews/crimson-thunder-theatrical-anime-fight.webp" alt="Crimson Thunder — 2D Anime Fight video preview" width="700" />
 </a>
 
 <details>
@@ -247,11 +97,120 @@ Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cin
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm)
 
-**Source:** [@Artedeingenio](https://x.com/Artedeingenio/status/2132758545770680358) · 45s · 16:9 · cinematic action
+**Source:** [@Artedeingenio](https://x.com/Artedeingenio/status/2132758545770680358) · 45s · 16:9 · text-to-video · cinematic action
 
 ---
 
-## 7. Rainy Stone Bridge Wuxia Duel
+## 3. Ink-Wash Wuxia Martial Arts Fight
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/ink-wash-wuxia-fog-hill-style-fight/video-34aafd865d16bb6e.webm">
+  <img src="../../assets/readme-previews/ink-wash-wuxia-fog-hill-style-fight.webp" alt="Ink-Wash Wuxia Martial Arts Fight video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — 【核心风格与画风死锁】...</summary>
+
+~~~~text
+【核心风格与画风死锁】
+45秒，16:9横屏，1080P，顶尖纯二维手绘中国传统水墨武侠动画风格（强参考《雾山五行》顶级手绘作画美学）。全片严格保持粗犷凌厉的浓墨毛笔轮廓线、剧烈运动时的枯笔飞白拖尾、宣纸水墨晕染底纹与极具爆发力的泼墨泼彩质感，动作充满极致的二维手绘作画张力、适度夸张形变与高燃黑白水墨冲击帧。绝对禁止转为3D立体建模、现代写实CG或光滑圆润的日漫赛璐璐质感。无对白、无字幕、无水印。
+
+【大场面战场与双主角锁定】
+战场：云雾缭绕、万丈深渊之上的险峻水墨雾山群峰。苍茫青灰色的水墨远山、翻涌的浓白留白云海、崎岖陡峭的焦墨巨岩绝壁与盘虬古松构成极其开阔的宏大空间。
+角色全程高度锁定、色彩反差鲜明：
+1. 火行枪客：身材修长矫健的武者，披散狂野黑发，身穿被灼烧得微残的素白配暗红纹武服，颈间系一条随风狂舞的鲜红长布巾，手持一杆燃烧着朱砂赤红烈焰的长柄铁枪，周身缠绕滚烫火星与赤红泼墨焰气。
+2. 墨雷妖将：身形高大魁梧的妖化强敌，黑发怒张，身穿残破漆黑玄甲与猎猎翻飞的焦墨残袍，双臂缠绕不断炸裂的青白色狂暴雷电与浓郁漆黑妖雾，手持一对锯齿状重型墨铁短刀。
+
+【45秒高频快打与大招连发调度】
+0-9秒【绝壁高频近身快打】：
+贴地低角度极速跟拍与疾速甩镜。雾山断崖古松林间，火行枪客与墨雷妖将展开令人目不暇接的超高频近身搏杀！长枪刺扫挑劈与双刀狂斩密如疾雨，每一次金属硬碰都爆出刺目的赤红火星、青白电弧与四溅的黑墨点。两人身影快到化作红、黑两道粗犷的枯笔飞白残影在岩壁与树干间折返碰撞，凌厉的拳风枪气瞬间将周围数棵合抱粗的水墨古松拦腰斩断，松针木屑与碎石漫天炸飞。
+
+9-18秒【地形崩毁·第一波技能对拆】：
+高频对拼中，墨雷妖将猛然借力后跃至高岩，双刀裹挟浓黑墨煞与刺目青白雷光狠狠劈入山体——一道百米长的漆黑雷电裂谷顺着绝壁轰然炸裂推进，整片崖壁巨石如浪涛般向上掀翻崩塌。火行枪客不退反进，单手极速旋枪画圆，瞬间爆发第一记大招【烈焰火轮横扫】：一轮炽烈如泼彩朱砂的巨型赤红火焰刀芒旋转斩出，硬生生将袭来的黑雷劈成两半，狂暴的火浪顺势削飞半座山崖，成吨水墨巨岩冒着浓烟轰隆坠入无底云海深渊。
+
+18-28秒【云海空战·大招升空对轰】：
+镜头随二人猛然冲出绝壁、拉入万丈高空的翻滚云海之上，采用极具失重感的高速环绕跟拍。两人在半空疾速缠斗追击，红焰与黑雷在灰白天空划出纵横交错的狂草墨痕。墨雷妖将在半空暴喝蓄力，周身翻涌的浓黑墨云化作一只遮天蔽日的【百米墨雷巨兽魔爪】，裹挟滚滚惊雷从乌云穹顶悍然压下，空间气压将下方云海压出巨大凹坑。火行枪客凌空急停，双眸燃起赤金火光，长枪直指苍穹瞬间引爆大招【火行莲华·赤龙破云】：无数燃烧的朱砂火瓣炸裂成通天彻地的赤红火焰火柱，化作一条狂舞的泼墨赤焰火龙逆天直上，狠狠撞碎墨雷巨爪——撞击刹那画面爆发极具冲击力的纯黑白水墨剪影冲击帧，环形火雷气浪将方圆数里的云海瞬间震散清空！
+
+28-38秒【山巅死斗·终极绝杀劈峰】：
+恐怖冲击波将二人同时震落在一座孤耸于群峰之巅的巨大山脊上，落地瞬间脚下山石呈蛛网状剧烈龟裂。墨雷妖将周身黑墨彻底狂暴化作巨大狰狞的雷电墨翼，双刀交叉向前轰出一道吞天噬地的漆黑青雷毁灭光柱，所过之处山石气化。火行枪客左脚重踏山岩震起漫天碎石与赤红焦纹，将长枪横拉至身后极致蓄力，整座山谷的火星与赤焰疯狂倒卷汇聚于枪尖，凝成一柄百米长的炽白金红烈焰巨枪虚影。镜头猛然拉至展现整片雾山群峰的史诗级大远景：火行枪客化作一道划破天际的赤红枯笔飞白流光，顶着毁灭黑雷逆流而上、正面洞穿光柱，一枪贯穿防御，在群山之巅引爆遮天蔽日的朱砂烈焰与泼墨蘑菇云——整座高耸山峰被硬生生从中间劈开崩塌，烈焰如瀑布般倾泻入深渊！
+
+38-45秒【余烬墨散·武侠留白定格】：
+刺目的白红水墨闪光缓缓退去，化作漫天飞舞的焦黑墨灰与灼热赤红火星。镜头缓慢升高拉远：原本险峻的主峰已化作断壁残垣，切口边缘仍透着滚烫的熔岩赤红，滚滚白雾云海正重新涌入破碎的山谷。火行枪客独自伫立在一块孤悬于深渊边缘的残破尖岩上，残破白衣与鲜红长布巾在狂风中猎猎翻飞，长枪重重插在脚边龟裂焦黑的岩石里，枪尖残留几缕将熄的赤红火苗，画面最终定格为一幅极具苍凉力量感的东方水墨武侠长卷。
+
+【作画节奏与国风音效要求】
+严守快慢极度反差的武侠动作节奏：高频快打干脆利落、大招蓄力短暂停顿、撞击瞬间爆发黑白水墨冲击帧与全屏泼墨张力。原生声音极度燃爆且富有东方韵味：急促暴烈的中国大鼓、激昂凌厉的唢呐与电吉他/琵琶国风燃曲配乐，叠加密如骤雨的金铁长枪碰撞声、空气爆鸣、呼啸烈焰轰鸣、刺耳青雷炸响、百米山体崩裂坍塌的沉重低频巨响，以及结尾万籁俱寂时山风吹拂衣袂与火星噼啪轻响，声画完美踩点。
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/ink-wash-wuxia-fog-hill-style-fight/video-34aafd865d16bb6e.webm)
+
+**Source:** [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) · 45s · 16:9 · image-to-video (reference image) · cinematic action
+
+---
+
+## 4. Neon Tokyo Muscle Car Night Chase
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/neon-tokyo-vintage-muscle-car-chase/video-403e624132b21fd4.webm">
+  <img src="../../assets/readme-previews/neon-tokyo-vintage-muscle-car-chase.webp" alt="Neon Tokyo Muscle Car Night Chase video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — A single unbroken shot: a red vintage muscle car races through neon-lit Tokyo streets at night, chased by police cars, drifting around corners as the camera swoops from street...</summary>
+
+~~~~text
+A single unbroken shot: a red vintage muscle car races through neon-lit Tokyo streets at night, chased by police cars, drifting around corners as the camera swoops from street level up to the rooftops and back down beside the driver.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/neon-tokyo-vintage-muscle-car-chase/video-403e624132b21fd4.webm)
+
+**Source:** [@twetsfyp](https://x.com/twetsfyp/status/2132895167401390476) · 45s · 16:9 · text-to-video · cinematic action
+
+---
+
+## 5. The Painting That Escaped
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm">
+  <img src="../../assets/readme-previews/the-painting-that-escaped.webp" alt="The Painting That Escaped video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal...</summary>
+
+~~~~text
+THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal pose for centuries finally gets to choose how she is seen. A dry comedy that ends with a candid human laugh.
+
+Keep the SAME adult woman's facial structure, dark hair in a low bun with loose curls, deep ultramarine gown, ivory cuffs and one scarlet ribbon tied at her wrist exactly as shown. The red ribbon moves with her and is the visual thread through each change in medium. One protagonist only. She travels consistently from screen left to right. Each new world has its own specific animation technique. Show her crossing a tangible picture frame each time. Maintain clear coherent movement with anticipation, weight and contact. No dissolves or generic swirling magic.
+
+0–4 seconds. Start on the exact framed oil portrait supplied. Within the first second her pupils dart right then left. She exhales, drops her stiff shoulders, rolls her neck and gives a tiny exasperated eye roll. Old paint and fine varnish cracks travel with her expressions. The painted landscape stays still.
+
+4–9 seconds. Insert on her ribboned hand. She reaches OUT over the real gold frame. Her hand casts a shadow across the carving. Side angle as she leans out, grabs the upright gold frame immediately to her right and pulls herself across the narrow gap into the neighboring landscape. The scarlet ribbon trails last. Wide view of two paintings hanging close on one wall, the first portrait now an empty painted background.
+
+9–16 seconds. Cut inside the second canvas to a sunlit impressionist riverside meadow, honey light, lilac shadows, thick luminous broken brushstrokes on moving grass. She lands with bent knees and catches her balance. Lateral tracking shot as she gathers her skirt and runs to the right. With each footfall daubs of colored paint spray like pollen. She laughs silently at the sensation of wind in her hair. Her wrist ribbon whips across lens.
+
+16–23 seconds. Match cut on the ribbon as she vaults over a gold frame into a cubist city. Strong flat planes of ochre, cobalt, charcoal and folded newsprint textures with no lettering. Her figure becomes a carefully designed moving cubist collage, angular fragments articulating together as ONE readable woman. Profile tracking shot. A staircase folds upright like an accordion beneath her running feet. She jumps from the final step through a rectangular opening.
+
+23–30 seconds. Hard cut to a surreal oil-painted sea. She lands lightly on the black and white tiles of a tiny floating gallery floor. A huge empty gilded frame stands alone on the water like a door, framing a bright modern street photograph. Wide still shot with enormous clouds and flat cobalt horizon. A breeze carries her red ribbon ends toward the photograph. Cut close. She hesitates, then reaches out with the ribbon hand.
+
+30–36 seconds. Macro side view. As her hand passes through the photographic plane, a precise moving boundary turns canvas weave and dried blue pigment into natural human skin, woven cotton and real scarlet silk, following the fingers up the arm. Camera follows as she steps through. The transition completes on her face. Cut to full photoreal live action, natural daylight, real fabric weight, pores and stray hairs. No remaining illustration in the world or on her body.
+
+36–41 seconds. Handheld 50mm live action on a bustling modern street in late afternoon. Same woman in the blue period dress. She sees a street photographer's camera at the edge of frame. Instinctively she straightens and folds her hands exactly like her original formal portrait. Hold a beat. Her eyes flick down at her posed hands. A dawning, amused realization.
+
+41–45 seconds. She deliberately drops the pose, spins away and breaks into a spontaneous, completely unguarded laugh looking back over her shoulder. Her ribbon arcs across the sunlight. One shutter click freezes this candid photograph at 44 seconds. Hold her laughing face until the end. No end titles.
+
+Audio: subtle gallery footfalls, cloth and creaking wood, breeze in grass, crisp paper folds, distant ocean, real street ambience and a single camera click. No speech, narration, lyrics or music. No printed text, lettering, speech bubbles, captions, logos, watermarks or split screens.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm)
+
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132648498818638126) · 45s · 16:9 · image-to-video (reference image) · fantasy
+
+---
+
+## 6. Rainy Stone Bridge Wuxia Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-stone-bridge-wuxia-duel/video-84e925caa7b24b1e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-stone-bridge-wuxia-duel/poster-d4b06e788f3fa76c.webp" alt="Rainy Stone Bridge Wuxia Duel video preview" width="700" />
@@ -288,11 +247,11 @@ Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cin
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-stone-bridge-wuxia-duel/video-84e925caa7b24b1e.webm)
 
-**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132689606764003782) · 30s · 16:9 · cinematic action
+**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132689606764003782) · 30s · 16:9 · text-to-video · cinematic action
 
 ---
 
-## 8. Cel-Shaded 2D Aerial Anime Combat
+## 7. Cel-Shaded 2D Aerial Anime Combat
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/poster-1f29d663f3ebdba2.webp" alt="Cel-Shaded 2D Aerial Anime Combat video preview" width="700" />
@@ -335,11 +294,11 @@ Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cin
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm)
 
-**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132850668272808276) · 45s · 16:9 · cinematic action
+**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132850668272808276) · 45s · 16:9 · text-to-video · cinematic action
 
 ---
 
-## 9. Theatrical Dark Fantasy Anime Sequence
+## 8. Theatrical Dark Fantasy Anime Sequence
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/poster-301ab06ae5468b35.webp" alt="Theatrical Dark Fantasy Anime Sequence video preview" width="700" />
@@ -525,13 +484,15 @@ The finished result must feel like a scene from a professionally directed, high-
 
 </details>
 
+> **API length note:** Verbatim creator prompt (5,589 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm)
 
-**Source:** [@rushh_sol](https://x.com/rushh_sol/status/2132959956580356171) · 29s · 3:2 · fantasy
+**Source:** [@rushh_sol](https://x.com/rushh_sol/status/2132959956580356171) · 29s · 3:2 · text-to-video · fantasy
 
 ---
 
-## 10. Vertical MMA Octagon Sports Anime
+## 9. Vertical MMA Octagon Sports Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/vertical-mma-octagon-sports-anime/video-409df0df77fafceb.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/vertical-mma-octagon-sports-anime/poster-d984ae7a7d00991e.webp" alt="Vertical MMA Octagon Sports Anime video preview" width="700" />
@@ -578,69 +539,11 @@ The finished result must feel like a scene from a professionally directed, high-
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/vertical-mma-octagon-sports-anime/video-409df0df77fafceb.webm)
 
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · 45s · 9:16 · cinematic action
+**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · 45s · 9:16 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 11. Chongqing Near-Future Action Chase
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/video-120b40e320de662f.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/poster-63447b476eb94833.webp" alt="Chongqing Near-Future Action Chase video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — High-octane near-future action chase in Chongqing, 45 seconds, 16:9, 24 fps, photoreal cinematic look. START FRAME • The start frame is the exact opening image of the video. Begin...</summary>
-
-~~~~text
-High-octane near-future action chase in Chongqing, 45 seconds, 16:9, 24 fps, photoreal cinematic look.
-START FRAME
-• The start frame is the exact opening image of the video. Begin precisely on it: same framing, same pose, same light.
-• It defines the protagonist (face, hair, build, dark worn jacket, grey shirt, dark trousers, boots) and the world: Chongqing's dense vertical city with stacked towers, steel footbridges, scaffolding, stairways, crowded street-food stalls, wet ground, warm hazy golden backlight cutting through smoke and dust. Keep his identity and this light, palette and texture throughout.
-WORLD
-• Same Chongqing as the start frame, set only a few years from now. It is essentially the real city: worn concrete, rusty railings, tangled cables, laundry, steam from food stalls, a few warm neon signs like in the start frame. The future shows only through rare, discreet details: a small delivery drone passing between buildings, a thin LED strip on a stall, a compact holographic menu floating above one food counter.
-• The streets, alleys and market are packed with people: vendors, shoppers, delivery riders, kids, elderly locals. The crowd reacts to every action: screaming, scattering, ducking behind stalls, filming on phones.
-THE ASSAILANTS (six, each visually distinct, with realistic, understated augmentations)
-• Assailant 1: a matte steel-and-carbon prosthetic right arm, partly hidden under a rolled-up sleeve, heavier than a normal arm.
-• Assailant 2: wiry and fast, a small red optical lens replacing one eye, reinforced leg braces for powerful jumps.
-• Assailants 3 and 4: twins in plain dark streetwear, thin faint lines of light under the skin of their forearms and jaw, barely visible.
-• Assailant 5: a short retractable metal blade sliding out of a compact housing on his forearm.
-• Assailant 6: the biggest, matte metal plating at the back of his neck under his collar, with a small port glowing faintly.
-SHOTS
-• [0–4 s] From the start frame: low-angle handheld shot, the protagonist sprinting down the alley toward camera, panting, eyes wide. The camera runs backward in front of him, shaking hard. Behind him, the crowd is shoved aside as the six assailants burst through.
-• [4–8 s] Snap pan as he cuts into the crowded market. He vaults over a fruit stall; crates, oranges and plastic stools fly. Camera tilted low at ground level as fruit rolls past the lens. People scream and scatter.
-• [8–13 s] FIGHT 1. Assailant 1 corners him between two stalls and swings the prosthetic fist; the protagonist ducks and the fist smashes a stall table in half in a burst of splinters. He answers with an elbow to the jaw, a knee to the ribs and a low sweep, slamming him down onto a stack of plastic stools. Assailant 1 stays down.
-• [13–17 s] He sprints into a narrow alley hung with laundry and steam. Assailant 2 drops from the scaffolding above and lands a flying kick to his chest. The protagonist crashes into a metal shutter with a heavy clang. Top-down angle from the scaffolding, then a crash-in to his face: split lip, gasping.
-• [17–22 s] FIGHT 2. Fast exchange of martial-arts strikes, blocks and kicks. He takes a hard punch to the face, staggers, then rips a loose steel pipe from the scaffolding, blocks a kick with it and spins into a heel kick that sends Assailant 2 through a hanging tarp. Down.
-• [22–29 s] FIGHT 3 AND 4, THE TWO-ON-ONE ALLEY. In a very narrow alley, Assailant 3 blocks the front and Assailant 4 the back. He is trapped between them. He yanks down a rack of drying laundry onto Assailant 3, blinding him, then runs up the wall and kicks off it into Assailant 4. As both charge at once, he drops flat at the last instant: Assailant 3's punch lands full in Assailant 4's face. He springs up and smashes their heads together. The faint lines under their skin flicker out as they collapse on top of each other. Camera tight and claustrophobic, the walls brushing the lens.
-• [29–35 s] FIGHT 5. Back out in the crowded market street. Assailant 5 slides out his forearm blade and slashes. The protagonist grabs a large steel wok from a food stall and uses it as a shield: sparks fly off the metal on each strike. He bashes the wok into Assailant 5's head with a loud gong, then shoulder-charges him through a tower of stacked crates. Down.
-• [35–41 s] FIGHT 6. Assailant 6 grabs him by the throat from behind and lifts him off the ground, then slams him onto the hood of a parked delivery tricycle. The protagonist, choking, gropes for a dangling live electrical cable above the stall and jams it into the port at the back of Assailant 6's neck. A burst of electric sparks; the giant convulses and crashes to the ground like a falling tree.
-• [41–45 s] Low-angle handheld shot circling slowly around the protagonist as he stands in the middle of the market, chest heaving, bruised, wiping his split lip with the back of his hand. The crowd stares from behind the stalls in silence. All six assailants lie scattered on the ground. He turns and limps away into the golden haze.
-CAMERA
-• Shoulder-mounted handheld throughout, very aggressive and very shaky: snap pans, crash zooms, the camera running with the action and getting hit by debris.
-• Bold, dynamic angles: ground-level shots with objects flying past the lens, steep low angles under the punches, top-down shots from scaffolding, dutch tilts, tight shots through foreground crowds and stall frames.
-• Despite the shake, each key strike and each assailant's fall stays readable in frame. Fast cuts between angles, no slow motion.
-AUDIO
-• No music.
-• Heavy, physical sound design: bone-crunching punches and kicks, the dull metallic thud of the prosthetic arm, a faint mechanical whir from the augmentations, electric crackle and sparks, wood splintering, crates collapsing, the wok gong.
-• The protagonist's ragged breathing and grunts; the assailants' snarls.
-• Dense city ambience: crowd screams, vendors shouting in unintelligible Mandarin, scooter horns, a delivery drone passing once, water dripping, steam hissing, footsteps splashing on wet ground.
-CONSTRAINTS
-• Keep the protagonist's face and outfit consistent with the start frame in every shot; keep each assailant's augmentation consistent from his first appearance to his fall.
-• Stay close to the real Chongqing look of the start frame: warm golden haze, concrete and rust. Do not turn it into heavy cyberpunk: no neon overload, no giant holograms, no blue-purple sci-fi palette, no glowing chrome bodies.
-• No gore, no blood spray, no severed limbs: impact is shown through sparks, debris and a split lip only.
-• No readable text, logos, subtitles or watermarks anywhere; signs show only abstract shapes. No garbled characters.
-• No music, no slow motion, no morphing bodies, no extra limbs, no warping hands during the fights.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/video-120b40e320de662f.webm)
-
-**Source:** [@steftranquillin](https://x.com/steftranquillin/status/2131425184020099537) · 45s · 16:9 · cinematic action
-
----
-
-## 12. Chinese Mythology — Jiang Ziya Final Battle
+## 10. Chinese Mythology — Jiang Ziya Final Battle
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/video-9dc06bd35487d4d6.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/poster-93a692486ffd1931.webp" alt="Chinese Mythology — Jiang Ziya Final Battle video preview" width="700" />
@@ -680,11 +583,11 @@ CONSTRAINTS
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/video-9dc06bd35487d4d6.webm)
 
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · 42s · 9:16 · fantasy
+**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · 42s · 9:16 · image-to-video (reference image) · fantasy
 
 ---
 
-## 13. Nami Prism Fujita — The Sunlight Weaver
+## 11. Nami Prism Fujita — The Sunlight Weaver
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/poster-6afaeb1f094eb8af.webp" alt="Nami Prism Fujita — The Sunlight Weaver video preview" width="700" />
@@ -715,1070 +618,15 @@ SOUND BED, whole piece: roaring coastal train wheels on steel, rushing sea wind,
 
 </details>
 
+> **API length note:** Verbatim creator prompt (6,319 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm)
 
-**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132996372869833148) · 45s · 16:9 · fantasy
+**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132996372869833148) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
 
-## 14. Tianmen Mountain Kaiju Disaster Trailer
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/video-32f0b0f876cfe3d6.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/poster-e61bebbf4b6ac473.webp" alt="Tianmen Mountain Kaiju Disaster Trailer video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 创作一部总时长56秒、16:9横屏、24fps、1920×1080的原创写实重工业科幻灾难动作电影预告片《天门·觉醒》 中国张家界天门山国家森林公园，天门洞景区，一场突如其来的巨大怪兽灾难 一只身披黑色岩石甲壳、头部长有巨大弯角、面部拥有冰蓝色发光复眼的泰坦级巨兽，从暴雨与浓雾笼罩的天门洞中出现，向下方游客广场逼近 普通游客惊恐奔逃...</summary>
-
-~~~~text
-创作一部总时长56秒、16:9横屏、24fps、1920×1080的原创写实重工业科幻灾难动作电影预告片《天门·觉醒》
-
-中国张家界天门山国家森林公园，天门洞景区，一场突如其来的巨大怪兽灾难
-
-一只身披黑色岩石甲壳、头部长有巨大弯角、面部拥有冰蓝色发光复眼的泰坦级巨兽，从暴雨与浓雾笼罩的天门洞中出现，向下方游客广场逼近
-
-普通游客惊恐奔逃
-
-两架大型重型运输直升机从山谷云层中穿出，吊运一台80米高的黑色重型人形机甲抵达现场机甲脱离吊索，从空中急速坠落，在游客撤离之后重重降落于天门洞前方广场
-
-两名人类驾驶员通过双人神经同步驾驶舱操控巨型机甲，与岩石怪兽展开极其沉重、暴力、真实而具有物理冲击力的近身搏斗
-
-机甲一度受到怪兽猛烈反击，被击退至悬崖边缘，随后重新稳住身体，利用怪兽的冲锋惯性完成反摔最终机甲右臂展开蓝白色能量结构，释放强烈的科幻能量光束，击倒巨型怪兽
-
-战斗结束，黑色机甲独自伫立在暴雨与云雾笼罩的天门洞前
-
-整部影片采用真实人类目击视角、院线电影摄影、多机位动态动作摄影、高空航拍、驾驶舱内部摄影与巨型机械结构特写交叉剪辑
-
-强调真实世界中人类、建筑、自然山体与巨型机械、生物之间极其悬殊的物理尺度
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【01｜统一世界观与环境设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-全片发生在同一座真实的中国张家界天门山天门洞景区
-
-严格参考图2的天门洞正面结构与图3的高空地形结构
-
-一座极其巨大、高耸、垂直的自然石灰岩山体矗立在翻滚的云海之上，山体中央存在一个高而狭长、顶部不规则的天然贯穿式巨大石拱洞
-
-天门洞不是人工建筑，不是城市大门，不是规则圆形拱门
-
-巨大的天然岩石拱洞顶部与两侧保留不规则的岩层断面、自然侵蚀结构、深色潮湿岩石、绿色植被与岩石缝隙
-
-999级陡峭石质天梯从天门洞底部一直延伸至下方的游客广场
-
-天梯中间有浅色石质扶手，两侧存在中国传统景区亭子、灰色石质栏杆、步行道路、密集的森林植被
-
-山体一侧存在从岩壁高处流淌下来的细长瀑布
-
-山谷外围是层层叠叠的中国南方山地地貌、峭壁、峡谷与流动云海
-
-全片保持同一天气、同一时间
-
-白天，阴天，极度阴沉的天空，厚重的积雨云，持续的暴雨，山体周围存在层层叠叠的低空白色浓雾
-
-地面石板完全湿润，存在大量浅层积水，石阶上雨水持续向下流动
-
-雨水在机甲金属外壳上形成真实的连续水流，在怪兽巨大岩石甲片之间形成细小瀑布
-
-远景山体受到空气透视影响逐渐消失于苍白云雾中
-
-近景具有真实、密集但不遮挡主体的雨滴，部分雨水附着在摄影镜头表面
-
-巨大角色的运动能够真实扰动周围雨水、云层、树木、碎石与积水
-
-全程禁止突然改变天气，禁止出现晴朗蓝天、日落、夜晚或其他城市环境
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【02｜巨型机甲外观锁定】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-严格按照参考图1中黑色工业重型机甲的造型生成
-
-全片始终只有一台黑色人形巨型机甲
-
-高度80米，具有极其沉重、宽厚、坚固的工业机械外观
-
-整体轮廓为宽阔方形肩部、相对紧凑的机械头部、强壮厚重的上半身、窄腰结构、粗壮机械前臂以及修长而具有稳定承重感的机械双腿
-
-身体由大量深黑色、石墨黑色、深枪灰色的几何硬表面装甲板组成
-
-真实厚重的多层复合金属装甲，表面具有工业磨砂质感、局部湿润反光、轻微使用磨损、金属拼接缝、检修结构、散热开口与装甲板之间的机械层次
-
-肩甲呈现大面积方形几何结构
-
-肩部具有暖橙色矩形信号灯与小型橙色发光区域
-
-机械头部相对身体较小，紧凑坚固，黑色金属面罩，横向单条橙色视觉传感器
-
-胸口中央具有唯一、清晰、向下指向的倒三角形橙色发光能源反应堆
-
-绝对禁止圆形反应堆
-
-肘部、腰部、膝盖与脚踝之间具有深色机械关节、可活动的金属连接结构和真实的工业机械运动层次
-
-外露结构具有明显的工程机械重量感
-
-机械手掌由五根厚重的独立金属手指组成，具有明确的指节结构
-
-机甲不能呈现轻薄的超级英雄紧身装甲外观，不能出现塑料玩具质感，不能出现鲜艳的红蓝配色
-
-全片所有镜头保持完全相同的头部、面罩、肩甲、胸口、手臂和腿部结构
-
-战斗过程中允许出现合理的装甲损伤与表面刮痕，但不能改变机甲身份和主体轮廓
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【03｜岩石怪兽外观锁定】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-严格按照参考图4中的怪兽概念设定进行真实电影生物化
-
-全片只有一只巨型岩石怪兽
-
-高度约85米，身体比机甲更加宽厚，重心略微前倾，具有极其强壮的肩背肌肉与粗壮的岩石前臂
-
-怪兽全身覆盖深炭灰色、玄武岩色、黑曜石色的不规则天然岩石状生物甲壳
-
-岩石不是简单贴在皮肤上的碎石，而是由生物组织自然生长形成的巨大角质甲片
-
-甲片之间存在深色肌肉、湿润皮肤、粗糙褶皱与暗灰紫色软组织
-
-头部两侧具有一对极其巨大的深黑色弯曲巨角
-
-巨角具有不规则岩石纹理和自然磨损边缘
-
-肩部与后背生长大量突出身体轮廓的黑曜石岩刺，形成极具威胁性的背部剪影
-
-面部紧凑凶狠，数颗冰蓝色发光眼睛隐藏在粗糙岩石结构之间
-
-眼睛发出克制、锐利的冷蓝色光线，不产生大面积霓虹光污染
-
-巨大的下颚，真实的怪兽口腔与粗壮牙齿
-
-怪兽呼吸沉重，肩部肌肉伴随呼吸缓慢起伏
-
-咆哮时颈部收紧，胸腔膨胀，头部抬起，大量雨水与口腔水汽向外甩出
-
-怪兽具有真实的生物骨骼、肌肉运动与庞大身体惯性
-
-禁止卡通化，禁止手绘描边，禁止光滑橡胶皮肤，禁止改变怪兽巨角数量、眼睛颜色与肩部岩石结构
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【04｜人类角色与驾驶舱】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-所有普通游客为真实东亚游客，穿着深灰色、黑色、低饱和度蓝色、透明或浅色防水雨衣，撑着各种深色雨伞
-
-游客行为自然，不摆拍
-
-游客面对灾难时表现出短暂迟疑、仰望、震惊、尖叫、转身和逃跑的连续反应
-
-重点人物：
-
-一名约7岁的东亚小女孩，黑色头发，身穿鲜明但不过度饱和的黄色连帽防水雨衣，怀中紧紧抱着一只浅棕色毛绒小熊
-
-她在暴雨中抬头仰望巨大的黑色阴影，神情惊恐，张嘴尖叫
-
-一名成年东亚男性游客，短黑发，穿深灰色防水冲锋衣、黑色长裤
-
-他从女孩身旁迅速弯腰，将女孩连同她怀中的小熊一起抱起，转身狂奔离开危险区域
-
-全程保护女孩安全
-
-驾驶员严格按照参考图6与参考图7的服装和身份设定
-
-两名成年驾驶员穿着黑白相间的分片式重工业外骨骼驾驶服
-
-黑色贴身机械关节层、白色硬质胸甲、肩部装甲、机械手套、重型机械靴与黑色头部防护装备
-
-驾驶员A始终位于左侧，驾驶员B始终位于右侧
-
-驾驶舱严格按照参考图8
-
-巨大的黑暗圆柱形工业机械舱室，两名驾驶员并排站立于独立圆形机械动作捕捉踏板之上
-
-两名驾驶员身后分别连接多轴工业机械支架，前臂与机械操控装置同步联动
-
-顶部充满复杂的机械臂、金属导轨、承重框架、粗重黑色线缆与管道
-
-舱内存在冷白色工作灯、局部暖橙色仪表灯和低亮度状态指示灯
-
-驾驶舱不是干净明亮的太空飞船内饰，而是一个真实、厚重、狭窄、充满机械结构与使用痕迹的工业操作空间
-
-两名驾驶员采用全身体感同步操控方式，迈步、转身、屈膝、挥拳与外部机甲运动保持动作一致
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【05｜巨物绝对物理尺度】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-严格保持人类与巨物之间的绝对比例
-
-机甲高度80米
-怪兽高度85米
-成年游客身高1.7米
-黄色雨衣女孩身高约1.2米
-
-机甲约等于47个正常成年人叠加的高度
-
-机甲单个脚掌长度约14米
-机甲脚背高度约6米
-机甲膝盖距离地面约25米
-
-一名普通游客站在机甲脚边，头顶远低于机械脚踝
-
-一座两层景区建筑只达到机甲脚部附近
-
-巨大的机甲装甲板具有整面建筑外墙的尺寸
-
-机甲与怪兽不能因为镜头变化而突然缩小
-
-在游客的第一人称近距离视角中，机甲与怪兽绝对无法轻松完整地出现在画面内
-
-摄影机优先拍摄巨大的脚掌、小腿、局部前臂、遮挡天空的躯干以及远处隐入雨雾中的头部
-
-只有高空航拍、远距离山谷大全景和极端低角度仰拍才能展示完整巨型角色
-
-通过前景雨伞、游客、石栏杆、树木、亭子、石阶、建筑与巨大角色同框建立稳定尺度
-
-禁止模型玩具感、微缩摄影感和普通人穿着机械服表演的感觉
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【06｜完整56秒分镜与时间控制】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-【镜头01｜00.00–04.13秒】
-游客目击，手机手持第一人称
-
-影片直接从真实普通游客拍摄的横屏手机录像开始
-
-摄影机位于成年人约1.65米的视线高度，使用手机后置广角镜头
-
-前景是撑着雨伞、穿着雨衣的游客背影，湿润的石质广场、灰白色栏杆与被雨水冲刷的石阶
-
-画面中央远处是被大面积浓雾笼罩的张家界天门洞
-
-摄影机略微向上仰拍，存在轻微不规律的手部抖动
-
-游客们原本正常行走
-
-突然，远处山谷传来沉重的低频轰鸣
-
-前方游客纷纷停下脚步，向天门洞方向抬头
-
-拍摄者本能地将手机快速抬高
-
-镜头短暂失焦，自动曝光发生变化
-
-天门洞内部翻滚的浓雾中，一个极其庞大、漆黑、头部长角的生物轮廓逐渐显现
-
-怪兽巨大的身体短暂遮挡洞口的白色天空
-
-前景人类与远处巨兽形成令人窒息的尺度对比
-
-【镜头02｜04.13–05.71秒】
-怪兽面部亮相
-
-硬切至电影级长焦镜头
-
-低角度仰拍怪兽头部与肩部，长焦压缩巨大山体与怪兽之间的距离
-
-巨大的双角划开白色浓雾，肩膀与后背布满黑色岩石骨刺
-
-冰蓝色复眼穿透深色雨幕
-
-怪兽低下头，注视着下方游客
-
-雨水沿巨大角质结构和岩石甲壳边缘不断倾泻
-
-怪兽张开嘴，发出沉重低频咆哮
-
-摄影机轻微向后震动
-
-【镜头03｜05.71–07.00秒】
-怪兽巨足践踏石阶
-
-贴地极低机位超广角
-
-摄影机距离湿润石阶表面约20厘米
-
-前景是雨滴不断击打石板与积水形成的波纹
-
-一只巨大无比的深黑色岩石脚掌从画面顶部迅速压下
-
-脚掌重重踩在石阶上
-
-接触瞬间石阶局部破碎，积水向画面两侧猛烈喷射，大量岩石碎片跳起
-
-摄影机出现一次突然、短促的垂直震动
-
-低频撞击声与画面同步
-
-【镜头04｜07.00–09.21秒】
-游客惊恐逃命
-
-切回普通游客手机第一人称横屏录像
-
-摄影机快速向后移动，构图倾斜，手持抖动明显增加
-
-前方人群突然向摄影机方向奔逃
-
-有人回头仰望，有人放弃雨伞，有人紧紧拉住同行者
-
-黑色雨伞、游客肩膀与雨衣不断从镜头前方掠过，形成短暂遮挡
-
-远处巨大怪兽仍然从天门洞方向逼近
-
-摄影机在奔跑中快速回头拍摄，表现真实的恐惧、失衡与呼吸惯性
-
-保留真实手机自动曝光和短暂对焦失败
-
-不出现手机界面，不出现手机边框
-
-【镜头05｜09.21–11.13秒】
-双直升机运输机甲
-
-突然硬切至高空电影航拍大全景
-
-摄影机位于天门山云层上方，以约60度斜俯拍角度穿过低空流动白云
-
-两架深灰色重型双旋翼运输直升机出现在画面中
-
-严格只有两架直升机
-
-两架直升机一左一右保持编队飞行，通过粗重绷紧的钢索共同悬吊同一台巨大的黑色人形机甲
-
-机甲头部低垂，双臂自然下垂，双脚完全悬空
-
-黑色装甲表面被暴雨冲刷，橙色肩灯在白色云雾中隐约闪烁
-
-下方是极其遥远的天门洞游客广场与密集天梯
-
-游客如同细小的黑色移动颗粒
-
-直升机旋翼扰动云雾，形成真实的下洗气流
-
-摄影机与运输编队保持同方向移动，具有沉重航拍稳定器惯性
-
-【镜头06｜11.13–12.54秒】
-机甲吊钩脱离
-
-硬切至机甲肩部上方的机械近距离特写
-
-画面中可以清楚看见湿润的金属肩甲、粗重钢索、运输挂点和巨大机械吊钩
-
-运输固定结构解除
-
-左右吊钩先后离开机甲肩部挂点
-
-原本绷紧的钢索突然失去张力，快速向上收回
-
-细密雨滴因为机械瞬间运动向外甩出
-
-清晰的两次金属脱扣声
-
-机甲与直升机彻底分离
-
-【镜头07｜12.54–14.04秒】
-钢铁巨人自由下坠
-
-高空俯拍跟随摄影
-
-摄影机位于机甲头顶斜后方，向下俯视
-
-两架直升机留在上方
-
-黑色巨型机甲在重力作用下迅速向广场坠落
-
-摄影机跟随机甲向下运动，机甲肩甲、头部和胸部占据画面主要区域
-
-雨滴在高速运动中形成具有方向性的运动模糊
-
-下方地面快速接近
-
-机甲双腿开始调整为落地缓冲姿态
-
-强调自由落体的速度、重力与极端重量
-
-禁止悬浮滑翔
-
-【镜头08｜14.04–16.71秒】
-黄色雨衣女孩获救
-
-突然切至地面人类尺度摄影
-
-一名穿黄色连帽雨衣的小女孩站在暴雨中的景区广场外围
-
-女孩怀中抱着浅棕色毛绒小熊
-
-她抬头望向天空，巨大的黑色阴影迅速覆盖地面
-
-女孩睁大眼睛，张嘴尖叫
-
-身穿深灰色冲锋衣的成年男性游客从旁边冲入画面，迅速弯腰，用双臂将女孩连同她怀里的小熊一起抱离地面
-
-成年男性将女孩紧紧护在胸前，转身向远离广场中央的方向迅速奔跑
-
-女孩双腿离开地面，身体随成年游客奔跑产生自然惯性
-
-摄影机以人物胸口高度短距离跟随移动
-
-背景人群慌乱撤离，雨水和脚步溅起的水花飞向镜头
-
-【镜头09｜16.71–18.38秒】
-机甲重重落地
-
-极端低角度18mm电影超广角
-
-摄影机靠近广场积水表面
-
-巨大的黑色机械脚掌从画面上方急速落下，遮挡大部分天空
-
-机甲落在已经撤空的广场中央
-
-落地前极短暂降低背景声音
-
-下一瞬间，巨大的金属脚掌重重砸入积水
-
-地面剧烈震动，石板产生裂纹，机甲脚踝和膝部机械关节深度压缩，厚重装甲因惯性产生细微错动
-
-大量积水形成环形高大水墙向四周爆开
-
-巨量白色水雾扑向摄影机，几乎吞没整个画面
-
-摄影机发生一次强烈方向性震动，随后迅速恢复
-
-声音为极低频金属坠地声、岩石破裂声和巨大水浪声
-
-禁止火球爆炸
-
-【镜头10｜18.38–20.29秒】
-机甲抬头
-
-水雾逐渐散开
-
-切至巨型机甲正面低角度近景
-
-摄影机缓慢向上移动，沿着湿润的方形肩甲和胸部装甲来到机甲头部
-
-黑色厚重机甲从落地缓冲姿态中逐渐站稳
-
-胸口倒三角形橙色能源反应堆持续发亮
-
-肩部矩形橙色灯光穿过暴雨
-
-紧凑的机械头部缓慢抬起，横向橙色视觉传感器朝向远处怪兽
-
-装甲缝隙中释放少量白色水汽
-
-摄影机略微推进，强调机甲第一次正式进入战斗状态
-
-【镜头11｜20.29–22.00秒】
-巨物逼近
-
-侧面中远景
-
-机甲与怪兽在天门洞前方形成清晰的对峙关系
-
-怪兽俯下身体，突然向前加速冲锋
-
-巨大的岩石前臂伴随奔跑运动
-
-机甲迈出沉重一步
-
-金属脚掌踏入积水，水浪沿脚掌周围喷出
-
-机甲降低身体重心，腰部开始旋转，右侧肩部向后移动
-
-摄影机低机位快速侧向跟随
-
-战斗即将爆发
-
-【镜头12｜22.00–24.00秒】
-驾驶舱同步挥拳
-
-动作匹配硬切至黑暗的双人同步驾驶舱
-
-35mm中景，两名黑白外骨骼驾驶员并排站立
-
-两人同时向前迈步，压低重心，扭转肩膀与腰部
-
-机械踏板跟随脚部运动，前臂连接的机械支架同步转动
-
-两名驾驶员同时将右拳向后拉开
-
-驾驶员身体突然向前爆发，发出一声短促有力的发力喊声：
-
-“呀！”
-
-两名驾驶员同步挥出右拳
-
-在拳头即将完成动作之前切回外部巨型机甲
-
-【镜头13｜24.00–27.00秒】
-钢铁重拳命中怪兽
-
-外景侧面动作摄影
-
-机甲延续驾驶员上一镜头的出拳方向
-
-机械腰部旋转，肩部装甲向前推进，巨大的黑色金属拳头突然加速
-
-摄影机短距离跟随拳头运动
-
-金属拳头清晰、直接、猛烈地击中岩石怪兽的面部甲壳
-
-碰撞瞬间发生一次极短促的速度变化
-
-拳头与岩石甲壳之间的雨水被瞬间挤压，向四周爆开
-
-怪兽面部岩石甲片局部碎裂，大量深灰色岩石碎块沿受力方向飞出
-
-怪兽头部首先猛烈向侧面偏转，随后颈部、肩膀与上半身因为巨大惯性失去平衡
-
-怪兽脚掌向后滑动，地面被踏碎
-
-机甲拳头完成攻击后与怪兽身体分离
-
-避免拳头停留在怪兽面部，避免持续推搡
-
-强调明确接触点、爆发速度与受力反馈
-
-【镜头14｜27.00–30.00秒】
-怪兽反击
-
-怪兽被重击后迅速重新调整身体重心
-
-它借助上半身的旋转惯性，突然挥动巨大的岩石前臂
-
-摄影机从怪兽侧面快速跟随
-
-岩石前臂重重撞击黑色机甲的肩部与上半身
-
-碰撞瞬间，金属装甲迸发大量真实的橙黄色火花
-
-机甲肩部先向后偏移，随后头部、胸部与整个上半身被猛烈推向后方
-
-机甲双脚失去稳定，机械脚掌在地面滑动，积水向两侧爆开
-
-快速插入游客地面仰拍视角
-
-巨大的黑色金属躯干从人类头顶掠过，短暂遮挡天空，巨大阴影覆盖画面
-
-摄影机出现本能的躲避动作
-
-【镜头15｜30.00–32.00秒】
-机甲撞山
-
-硬切至距离战斗区域较远的山谷固定大全景
-
-清楚展现天门洞、垂直岩壁、怪兽与机甲之间的空间关系
-
-巨型黑色机甲受到反击后向后失衡
-
-背部与肩部重重撞击天门洞旁边的巨大自然岩壁
-
-山体局部崩落
-
-大块岩石从撞击区域脱离，向下滚落，灰白色岩尘与暴雨水雾混合扩散
-
-摄影机在撞击瞬间产生短促的远距离震动
-
-沉重撞击声在整个山谷中形成漫长回响
-
-【镜头16｜32.00–35.00秒】
-驾驶舱震荡
-
-利用机甲撞山的动作直接匹配切入驾驶舱
-
-整个驾驶舱猛烈震动倾斜
-
-两名驾驶员因为惯性同时向后侧失去平衡
-
-连接身体的机械支架随之剧烈运动，顶部线缆晃动，微小金属颗粒掉落
-
-舱内工作灯短暂闪烁
-
-两名驾驶员发出短促的受力喘息声
-
-他们屈膝、踏稳身体，重新控制机械平台
-
-摄影机近距离拍摄两人的动作与机械关节之间的同步运动
-
-表现真实的身体重量与机械反馈
-
-【镜头17｜35.00–38.00秒】
-悬崖绝境
-
-外景悬崖侧面摄影
-
-巨大黑色机甲被迫后退至湿滑的岩石平台边缘
-
-机甲身后是深不可测、被白色云海完全覆盖的山谷
-
-巨大的机械脚掌沿着碎裂的岩石边缘向后滑动
-
-一部分岩石从机甲脚下断裂，坠入下方浓雾
-
-机甲迅速降低身体重心，利用一侧机械手臂抓住或支撑旁边的巨大岩石结构
-
-机械手指收紧，岩石边缘出现裂纹与碎屑
-
-机甲在即将失去平衡时重新稳住身体
-
-怪兽继续向前逼近
-
-【镜头18｜38.00–42.00秒】
-借力反摔
-
-怪兽突然向机甲发动下一次冲撞
-
-机甲没有继续向后退
-
-机甲迅速转动腰部与肩部，侧身避开怪兽主要的冲撞方向
-
-利用自身巨大的机械手臂控制怪兽上半身，双腿稳稳压住地面
-
-机甲借助怪兽向前冲锋的惯性完成大幅度身体旋转
-
-怪兽巨大的岩石身体失去平衡，被反向甩过机甲身体侧面
-
-摄影机从悬崖侧拍切换至高角度俯拍
-
-怪兽庞大的身体翻转，肩膀与背部首先砸向岩石平台
-
-大面积积水、岩石碎片和湿润灰尘爆开
-
-怪兽沿地面沉重滚动，最终撞入岩石碎屑之中
-
-机甲因为反作用力向前迈出一步，重新调整身体平衡
-
-整个反摔过程具有明确的重心转移、惯性与身体重量
-
-【镜头19｜42.00–46.00秒】
-怪兽再次冲锋
-
-短暂降低复杂的战斗声音
-
-快速插入不到一秒的机械握拳特写，机械手指逐渐收紧，雨水从金属指缝之间被挤出
-
-切回倒地的岩石怪兽
-
-巨大的岩石前臂撑住地面
-
-怪兽缓慢抬起头，冰蓝色眼睛重新穿透烟尘与雨雾
-
-岩石碎块从肩部和背部滑落
-
-怪兽突然张开嘴发出愤怒咆哮
-
-身体迅速发力，从地面重新站起
-
-低机位向后移动跟拍怪兽迎面冲锋
-
-怪兽越来越接近摄影机，肩部骨刺与巨大弯角不断扩大，制造强烈压迫感
-
-【镜头20｜46.00–48.00秒】
-右臂能量觉醒
-
-严格以参考图5的右臂能量状态为标准
-
-机甲右臂机械结构特写
-
-深黑色机械装甲沿着原有结构发生分层展开
-
-装甲缝隙之间逐渐亮起极其明亮的蓝白色科幻能量
-
-细密的蓝色电弧沿机械结构表面跳动
-
-能源亮度迅速增强，蓝白色光线照亮黑色装甲表面的雨滴与水流
-
-周围雨水在强烈能量作用下形成白色蒸汽
-
-摄影机紧贴右臂进行短距离动态推进
-
-保持胸口倒三角能源核心为橙色，形成橙色与蓝白色之间的冷暖对比
-
-只有右臂进入特殊能量形态，左臂保持原有黑色机械装甲
-
-【镜头21｜48.00–51.00秒】
-最终反击
-
-切至侧面中远景，同时展现黑色机甲与迎面冲来的巨大岩石怪兽
-
-机甲双腿稳住地面，身体略微向前倾斜
-
-右臂前方爆发出极其明亮的蓝白色科幻能量光束
-
-蓝白色强光穿过暴雨与浓雾，照亮整个天门洞附近的山谷
-
-光束清晰命中怪兽躯干
-
-怪兽胸部首先受到巨大冲击，随后上半身向后倾倒
-
-蓝色电弧沿着岩石甲壳表面扩散
-
-大量岩石碎块、白色水蒸气与雨水从碰撞中心向外喷射
-
-怪兽向前冲锋的动作被突然中断
-
-庞大的身体失去平衡，被强烈的视觉能量冲击向后推离
-
-摄影机保持足够远的距离，清楚展示机甲右臂、蓝色能量与怪兽之间的完整空间关系
-
-禁止双拳环形冲击波
-
-禁止全身突然改变颜色
-
-【镜头22｜51.00–54.00秒】
-巨兽倒下
-
-低机位侧面摄影
-
-巨大的岩石怪兽失去支撑，身体向后沉重倒下
-
-肩背岩石甲片与地面发生第一次碰撞
-
-随后整个身体轰然砸落
-
-地面受到巨大震动，积水和岩石碎屑大面积向四周扩散
-
-庞大的怪兽身体沿地面短距离滑动，最终停止
-
-蓝白色电弧逐渐消失
-
-前景是倒地的岩石怪兽，远处黑色机甲仍然站立
-
-机甲右臂的强烈蓝光逐渐降低
-
-暴雨持续落下
-
-声音逐渐从剧烈撞击恢复为低沉的机械运转声与雨声
-
-【镜头23｜54.00–56.00秒】
-天门守护者
-
-切至极高空山谷大全景
-
-摄影机缓慢向后拉远
-
-画面完整展示巨大天然天门洞、垂直山体、999级石阶、湿润森林、翻滚的云海与被暴雨覆盖的游客广场
-
-黑色巨型机甲静静伫立在天门洞前方的巨大岩石平台上
-
-倒地的怪兽已经失去行动能力
-
-机甲不再进行新的战斗动作
-
-肩部的微弱橙色灯光在灰暗天地之间持续闪烁
-
-云雾缓慢流动，雨水持续冲刷金属表面
-
-摄影机保持沉稳、克制、具有史诗感的大远景构图
-
-雨声与低沉的机械余音渐弱
-
-画面自然淡出
-
-影片结束
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【07｜统一电影摄影语言】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-整体采用照片级写实院线电影摄影
-
-真实大型实景摄影与高质量电影视觉特效融合
-
-ARRI Alexa 35电影摄影机质感，Cooke Anamorphic/i变形宽银幕镜头光学特征，24fps电影运动感，180度快门角度
-
-18mm超广角：
-用于游客贴地仰拍、机甲落地、巨型脚掌与前景人类尺度关系
-
-24mm广角：
-用于天门洞空间建立、高空航拍、两架直升机运输与巨物大全景
-
-35mm电影镜头：
-用于机甲与怪兽近距离交锋、动态跟拍与双人驾驶舱中景
-
-50mm标准镜头：
-用于游客逃离、人物救援与动作衔接
-
-85mm中长焦：
-用于小女孩表情、驾驶员身体反应、机械关节与局部装甲细节
-
-100mm微距：
-用于吊钩脱离、机械手指、金属表面雨水与能源细节
-
-135mm长焦：
-用于怪兽从浓雾中出现、远距离山体空间压缩与巨大角色面部特写
-
-电影摄影机具有真实的物理质量、运动阻尼、惯性与光学特征
-
-摄像机运动克制，允许自然的轻微手持感
-
-禁止无意义的高速360度环绕运镜
-
-禁止摄影机穿过巨型角色身体
-
-禁止全片使用平滑漂浮的游戏摄影机
-
-所有角度变化均通过真实多机位剪辑完成
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【08｜统一电影调色与光影】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-整体采用极具真实感的冷色调重工业科幻灾难电影美学
-
-主色彩为：
-
-深冷钢青色 #42515A
-湿润石板灰 #2C343B
-深邃蓝黑色 #1A1F24
-机械能源橙 #E88C38
-冷蓝电弧色 #53A2D8
-
-低饱和度森林绿色，乳白色阴天天空
-
-山体呈现冷灰色与灰绿色
-
-黑色机甲与黑色岩石怪兽通过不同材质、表面反射、边缘光和颜色层次进行区分
-
-机甲金属装甲具有冷银蓝色边缘高光、真实金属反射和细密表面磨损
-
-怪兽具有粗糙、低反射、深灰紫色天然岩石纹理
-
-湿润岩石表面存在自然水膜反光
-
-天空作为巨大的柔性自然光源
-
-大面积逆光与顶部漫射光勾勒巨型主体轮廓
-
-保留深邃而丰富的暗部细节
-
-柔和的高光滚降，不产生死白过曝
-
-局部暖橙色能源灯与冰蓝色生物眼睛形成视觉焦点
-
-最终能量爆发时，蓝白色光线必须真实照亮附近雨滴、金属装甲、地面、怪兽岩石与山体
-
-丰富的全局光照、环境遮蔽、真实物理材质与大气散射
-
-细腻35mm电影胶片颗粒，轻微变形镜头光晕，自然镜头边缘畸变，真实景深和方向性运动模糊
-
-禁止过度锐化，禁止HDR塑料感，禁止廉价电子游戏画面
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【09｜巨物动作与打击物理设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-所有巨型角色必须具有建筑级重量与真实运动惯性
-
-动作采用非匀速运动
-
-蓄力缓慢、爆发突然、接触短促、受力明确、惯性延续、稳定恢复
-
-每一次攻击至少具有以下连续视觉过程：
-
-第一阶段：
-身体重心调整，肩膀与腰部参与蓄力
-
-第二阶段：
-动作突然加速，攻击部位具有真实方向性的运动模糊
-
-第三阶段：
-明确展示拳头、前臂与受击部位发生实际接触
-
-第四阶段：
-受力部位首先发生明显的偏移，接着带动身体其他部分失去平衡
-
-第五阶段：
-碰撞产生自然的环境反馈，包括水雾、碎石、金属火花、岩石崩落和地面震动
-
-第六阶段：
-巨大的身体继续受到惯性作用，通过额外迈步、调整重心或碰撞障碍物结束动作
-
-攻击必须产生可见的结果
-
-禁止双方长时间原地推搡
-
-禁止角色没有接触便突然飞离
-
-禁止拳头穿过身体
-
-禁止机械手臂与怪兽身体融合
-
-禁止两个角色同时以相同速度缓慢移动
-
-禁止全程慢动作
-
-最强烈的碰撞可以存在非常短暂的速度变化，但必须立即恢复真实运动速度
-
-摄影机震动只发生在落地、重拳命中、撞击岩壁与怪兽倒地等关键瞬间
-
-水雾和碎石不能长时间遮挡主体，必须让观众看清攻击的起因、接触点与结果
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【10｜剪辑与转场设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-保持真实电影预告片的快速剪辑节奏
-
-使用普通游客的第一人称手机录像建立真实感
-
-使用低角度仰拍与高空远景反复强调巨大尺度
-
-使用驾驶舱操控动作与外部机甲动作进行平行动作匹配
-
-游客仰望方向匹配怪兽现身
-
-怪兽巨足践踏匹配游客奔逃
-
-游客奔逃硬切高空直升机运输
-
-肩部挂钩解除匹配机甲自由下坠
-
-小女孩仰望匹配巨大机械脚掌落地
-
-落地水雾匹配机甲正面抬头
-
-驾驶员挥拳匹配机甲挥拳
-
-机甲撞击岩壁匹配驾驶舱剧烈震动
-
-驾驶员重新稳住身体匹配机甲悬崖止滑
-
-机械握拳匹配右臂能量蓄积
-
-蓝白色能量强光匹配怪兽受击倒地
-
-近距离倒地画面切换最终天门山高空大全景
-
-大部分镜头采用干净硬切
-
-保留动作连续性，避免过度花哨的数字特效转场
-
-禁止旋转画面、翻页转场、廉价缩放转场、故障特效与多重曝光
-
-禁止角色通过变形方式转换为其他角色
-
-禁止连续叠化造成的重影
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【11｜电影声音与环境音设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-真实、具有电影空间感的立体声声音设计
-
-以连续的暴雨、山谷风声、远处雷声与环境混响作为全片声音基础
-
-开场保留游客手机录音的临场感
-
-能够听见雨滴撞击雨伞、游客模糊交谈、惊叫、慌乱脚步与急促呼吸
-
-怪兽出现时加入极其低沉、具有巨大胸腔共鸣的生物咆哮，声音在巨大山谷内产生自然长回声
-
-怪兽每一次踏地具有低频冲击、岩石挤压、水花爆开与碎石落地的复合声音
-
-直升机出现时，旋翼轰鸣逐渐接管声音空间
-
-吊钩解除具有两次清晰、短促、沉重的机械脱扣声
-
-机甲下坠过程中空气呼啸迅速增强
-
-落地与重击之前极短暂降低环境声音，制造听觉反差
-
-机甲落地声音由深沉的低频冲击、厚重金属压缩、地面破裂、水墙爆发与山谷混响组成
-
-驾驶舱内部声音与外景明显不同
-
-驾驶舱环境具有空间压缩感、机械伺服运动声、液压装置声、金属支架联动声与驾驶员的呼吸声
-
-约第23秒，驾驶员同步挥拳时出现一声短促的成年男性发力喊叫：
-
-“呀！”
-
-除此以外不增加明确的对白
-
-近身交锋时突出攻击前的空气呼啸声、碰撞瞬间的低频金属重击、岩石碎裂与受击后的余音
-
-机甲撞山后，声音短暂变得沉闷，突出驾驶舱内的冲击与身体喘息
-
-右臂充能阶段逐渐建立高频电弧声与低频机械共振
-
-最终蓝白色能量爆发时，声音迅速扩展，具有强烈的动态冲击和宽阔山谷混响
-
-怪兽倒地时出现最后一次沉重低频撞击
-
-结尾所有激烈声音迅速减弱，只留下持续的雨声、远处机械引擎低鸣与缓慢消散的低沉管弦乐余韵
-
-配乐具有紧迫的低音弦乐、低沉管弦乐与重型打击乐质感，始终服从于现场环境声与清晰的战斗音效，不掩盖关键碰撞
-
-无旁白，无演唱，无歌词
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【12｜严格禁止事项】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-禁止卡通风格
-禁止二次元风格
-禁止手绘概念艺术画面
-禁止廉价3D游戏CG
-禁止塑料玩具质感
-禁止微缩模型摄影感
-禁止摄影棚纯色背景
-禁止展示资产图的排版与文字
-禁止多视图拼图
-禁止机甲主体颜色变化
-禁止圆形胸部反应堆
-禁止新增机甲
-禁止新增怪兽
-禁止怪兽巨角数量变化
-禁止怪兽变成其他物种
-禁止机甲长出额外手臂
-禁止角色身体融合与穿模
-禁止驾驶员人数发生变化
-禁止左右驾驶员交换位置
-禁止机械手指数量异常
-禁止人物比例与巨物比例失真
-禁止两架直升机变成一架或三架
-禁止吊钩没有脱离机甲便突然消失
-禁止机甲悬浮缓慢降落
-禁止巨型角色轻飘飘移动
-禁止缺少重量反馈的格斗
-禁止长时间无意义的原地互相推搡
-禁止全程慢动作
-禁止持续摇晃摄影机
-禁止用爆炸烟雾遮挡所有关键动作
-禁止把右臂能量改为双拳环形能量波
-禁止突然切换到其他城市
-禁止出现额外交通工具与无关角色
-禁止手机拍摄界面
-禁止画面字幕
-禁止品牌标志
-禁止水印
-禁止片名文字
-禁止中文或英文乱码
-禁止画面上下黑边
-
-最终输出一部完整56秒的真实电影级科幻灾难动作预告片
-
-整个故事必须从普通游客目击巨大怪兽开始，以巨型黑色机甲守护天门山的雨中高空远景结束
-
-保持角色、地理空间、天气、光影、材质、物理尺度与故事动作的高度连续性
-
-每一个镜头都应当具有明确的叙事目的、真实的摄影机存在感、强烈的巨物压迫感以及具有可信重量的物理运动
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/video-32f0b0f876cfe3d6.webm)
-
-**Source:** [@Jackywine](https://x.com/Jackywine/status/2133012191196664244) · 14s · 16:9 · cinematic action
-
----
-
-## 15. The Liquid Memory Aqueducts of Zaghouan
+## 12. The Liquid Memory Aqueducts of Zaghouan
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/poster-72764663c19fdb4b.webp" alt="The Liquid Memory Aqueducts of Zaghouan video preview" width="700" />
@@ -1803,11 +651,11 @@ title: The Liquid Memory Aqueducts of Zaghouan
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm)
 
-**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132813926173753416) · 45s · 21:9 · fantasy
+**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132813926173753416) · 45s · 21:9 · text-to-video · fantasy
 
 ---
 
-## 16. Moonlit Rooftop Katana Draw Sakuga
+## 13. Moonlit Rooftop Katana Draw Sakuga
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/moonlit-rooftop-katana-draw-sakuga/video-cb537073c22dc528.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/moonlit-rooftop-katana-draw-sakuga/poster-f4ce40d25ef1813c.webp" alt="Moonlit Rooftop Katana Draw Sakuga video preview" width="700" />
@@ -1829,11 +677,11 @@ title: The Liquid Memory Aqueducts of Zaghouan
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/moonlit-rooftop-katana-draw-sakuga/video-cb537073c22dc528.webm)
 
-**Source:** [@CrazyKaomei](https://x.com/CrazyKaomei/status/2132741513516089743) · 20s · 16:9 · cinematic action
+**Source:** [@CrazyKaomei](https://x.com/CrazyKaomei/status/2132741513516089743) · 20s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 17. Fire Seeds — Painterly Forest Anime Duel
+## 14. Fire Seeds — Painterly Forest Anime Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds — Painterly Forest Anime Duel video preview" width="700" />
@@ -1865,11 +713,11 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm)
 
-**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · 45s · 16:9 · fantasy
+**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
 
-## 18. Anamorphic Handheld Action One-Take
+## 15. Anamorphic Handheld Action One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/video-4dcc3ed8e17dc6b1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/poster-1c1f341b11f4b827.webp" alt="Anamorphic Handheld Action One-Take video preview" width="700" />
@@ -1897,11 +745,11 @@ KEEP OUT: cuts, blood, wounds, knives, guns, readable text, logos, real people o
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/video-4dcc3ed8e17dc6b1.webm)
 
-**Source:** [@minchoi](https://x.com/minchoi/status/2132517562999013593) · 45s · 16:9 · cinematic action
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517562999013593) · 45s · 16:9 · text-to-video · cinematic action
 
 ---
 
-## 19. Master Stops Student's Strongest Strike
+## 16. Master Stops Student's Strongest Strike
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/video-43118120c253b700.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/poster-9d8a5a8d5c3edc1a.webp" alt="Master Stops Student's Strongest Strike video preview" width="700" />
@@ -1918,11 +766,11 @@ High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrou
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/video-43118120c253b700.webm)
 
-**Source:** [@leayaana](https://x.com/leayaana/status/2132965524934128016) · 30s · 16:9 · cinematic action
+**Source:** [@leayaana](https://x.com/leayaana/status/2132965524934128016) · 30s · 16:9 · text-to-video · cinematic action
 
 ---
 
-## 20. She Came for Her Paycheck — Seinen Brawl
+## 17. She Came for Her Paycheck — Seinen Brawl
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/paycheck-collector-seinen-anime-brawl/video-bf49e65053ac86be.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/paycheck-collector-seinen-anime-brawl/poster-6e1ce338bf1b0e38.webp" alt="She Came for Her Paycheck — Seinen Brawl video preview" width="700" />
@@ -1948,11 +796,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/paycheck-collector-seinen-anime-brawl/video-bf49e65053ac86be.webm)
 
-**Source:** [@HelmyPad](https://x.com/HelmyPad/status/2133000711034282451) · 45s · 16:9 · cinematic action
+**Source:** [@HelmyPad](https://x.com/HelmyPad/status/2133000711034282451) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 21. Floating Stone Arena — Oriental Fantasy Duel
+## 18. Floating Stone Arena — Oriental Fantasy Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/video-933835aedc94dbbf.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/poster-6b8afc072ad5a4b7.webp" alt="Floating Stone Arena — Oriental Fantasy Duel video preview" width="700" />
@@ -1979,11 +827,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/video-933835aedc94dbbf.webm)
 
-**Source:** [@Adam38363368936](https://x.com/Adam38363368936/status/2132860033197322737) · 45s · 16:9 · fantasy
+**Source:** [@Adam38363368936](https://x.com/Adam38363368936/status/2132860033197322737) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
 
-## 22. Splashed-Color Oriental Ink Martial Arts
+## 19. Splashed-Color Oriental Ink Martial Arts
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/poster-91239fffc67ea544.webp" alt="Splashed-Color Oriental Ink Martial Arts video preview" width="700" />
@@ -2010,11 +858,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm)
 
-**Source:** [@samdychan](https://x.com/samdychan/status/2133001613572964843) · 45s · 16:9 · cinematic action
+**Source:** [@samdychan](https://x.com/samdychan/status/2133001613572964843) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 23. Dark Supernatural Anime Climactic Battle
+## 20. Dark Supernatural Anime Climactic Battle
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/poster-c5cd704d3fdec353.webp" alt="Dark Supernatural Anime Climactic Battle video preview" width="700" />
@@ -2231,13 +1079,15 @@ The entire 45-second sequence should feel like the most memorable fight scene fr
 
 </details>
 
+> **API length note:** Verbatim creator prompt (12,207 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm)
 
-**Source:** [@eIycamara](https://x.com/eIycamara/status/2132694708182741299) · 36s · 16:9 · cinematic action
+**Source:** [@eIycamara](https://x.com/eIycamara/status/2132694708182741299) · 36s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 24. Snowy Christmas Night Anime Fight Edit
+## 21. Snowy Christmas Night Anime Fight Edit
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/video-a54eec0d9362906f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/poster-dc22c47a04535daf.webp" alt="Snowy Christmas Night Anime Fight Edit video preview" width="700" />
@@ -2265,11 +1115,11 @@ About 25 to 30 cuts in total. Mix wide shots, close-ups and extreme close-ups. S
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/video-a54eec0d9362906f.webm)
 
-**Source:** [@bigweb__](https://x.com/bigweb__/status/2132951253650948283) · 45s · 9:16 · cinematic action
+**Source:** [@bigweb__](https://x.com/bigweb__/status/2132951253650948283) · 45s · 9:16 · text-to-video · cinematic action
 
 ---
 
-## 25. Wu Song vs. the Tiger on Jingyang Ridge
+## 22. Wu Song vs. the Tiger on Jingyang Ridge
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/poster-5254465016075b1d.webp" alt="Wu Song vs. the Tiger on Jingyang Ridge video preview" width="700" />
@@ -2308,11 +1158,11 @@ Use only synchronized sounds of the forest, breathing and physical contact. Let 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm)
 
-**Source:** [@atlas_cloud_ai](https://x.com/atlas_cloud_ai/status/2132745474293825825) · 45s · 16:9 · cinematic action
+**Source:** [@atlas_cloud_ai](https://x.com/atlas_cloud_ai/status/2132745474293825825) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 26. Night Shift Diner Chef — Seinen Fight
+## 23. Night Shift Diner Chef — Seinen Fight
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/night-shift-diner-chef-anime-fight/video-1c32652bb3635031.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/night-shift-diner-chef-anime-fight/poster-a311d53cce1c88c7.webp" alt="Night Shift Diner Chef — Seinen Fight video preview" width="700" />
@@ -2338,11 +1188,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/night-shift-diner-chef-anime-fight/video-1c32652bb3635031.webm)
 
-**Source:** [@HelmyPad](https://x.com/HelmyPad/status/2133023053567418547) · 45s · 16:9 · cinematic action
+**Source:** [@HelmyPad](https://x.com/HelmyPad/status/2133023053567418547) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 27. Pampas Field Dual Swordswomen Duel
+## 24. Pampas Field Dual Swordswomen Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/poster-af27fc48a55811c2.webp" alt="Pampas Field Dual Swordswomen Duel video preview" width="700" />
@@ -2420,13 +1270,15 @@ Bright midday light in every shot. The film never slows down and never settles: 
 
 </details>
 
+> **API length note:** Verbatim creator prompt (13,373 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm)
 
-**Source:** [@CHAseUnre](https://x.com/CHAseUnre/status/2132996744409661942) · 45s · 16:9 · cinematic action
+**Source:** [@CHAseUnre](https://x.com/CHAseUnre/status/2132996744409661942) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 
-## 28. Omaha Beach 1944 — Alternate History Mechs
+## 25. Omaha Beach 1944 — Alternate History Mechs
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/video-4966f6f2e54f4097.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/poster-bae1a0f0afccf6a1.webp" alt="Omaha Beach 1944 — Alternate History Mechs video preview" width="700" />
@@ -2443,11 +1295,11 @@ Omaha Beach, 1944, re-imagined. Allied soldiers charge from landing craft not to
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/video-4966f6f2e54f4097.webm)
 
-**Source:** [@Gdgtify](https://x.com/Gdgtify/status/2132993106173657316) · 12s · 16:9 · cinematic action
+**Source:** [@Gdgtify](https://x.com/Gdgtify/status/2132993106173657316) · 12s · 16:9 · text-to-video · cinematic action
 
 ---
 
-## 29. 45s Epic Photorealistic War Film
+## 26. 45s Epic Photorealistic War Film
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/epic-45s-photoreal-war-battlefield/video-44bf2390caed913a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/epic-45s-photoreal-war-battlefield/poster-bda9ccca7e4ff4ac.webp" alt="45s Epic Photorealistic War Film video preview" width="700" />
@@ -2480,11 +1332,11 @@ Vehicles and machines everywhere: dozens of main battle tanks, armored personnel
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/epic-45s-photoreal-war-battlefield/video-44bf2390caed913a.webm)
 
-**Source:** [@ahmetmertugrul](https://x.com/ahmetmertugrul/status/2132531954213921013) · 45s · 16:9 · cinematic action
+**Source:** [@ahmetmertugrul](https://x.com/ahmetmertugrul/status/2132531954213921013) · 45s · 16:9 · text-to-video · cinematic action
 
 ---
 
-## 30. Rainy Neon Rooftop Parkour — Vertical Take
+## 27. Rainy Neon Rooftop Parkour — Vertical Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-neon-rooftop-parkour-vertical/video-69837c56580ab7cc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-neon-rooftop-parkour-vertical/poster-38e4a1c23e1104af.webp" alt="Rainy Neon Rooftop Parkour — Vertical Take video preview" width="700" />
@@ -2501,6 +1353,6 @@ A 45-second continuous vertical shot at night in light rain on a neon city rooft
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-neon-rooftop-parkour-vertical/video-69837c56580ab7cc.webm)
 
-**Source:** [@angie_carel](https://x.com/angie_carel/status/2132970789158650124) · 40s · 9:16 · cinematic action
+**Source:** [@angie_carel](https://x.com/angie_carel/status/2132970789158650124) · 40s · 9:16 · text-to-video · cinematic action
 
 ---

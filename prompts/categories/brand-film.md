@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — brand film
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. Early-2000s Seinen Editorial — Woman in Red
 
@@ -166,111 +166,10 @@ action_visual: Red dusts off her hands with two brisk swipes, flicks her hair ba
 
 </details>
 
+> **API length note:** Verbatim creator prompt (9,647 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm)
 
-**Source:** [@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2132989510199710039) · 45s · 16:9 · brand film
-
----
-
-## 2. Vertical iPhone UGC Product Review Ad
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/iphone-vertical-ugc-product-review/video-1b079522ea0e04ec.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/iphone-vertical-ugc-product-review/poster-7d2f29834ca8e071.webp" alt="Vertical iPhone UGC Product Review Ad video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — Create a 15-second photorealistic UGC product review video, filmed vertically on an iPhone in a single continuous shot. REFERENCES: Use Image 1 as the exact character reference....</summary>
-
-~~~~text
-Create a 15-second photorealistic UGC product review video, filmed vertically on an iPhone in a single continuous shot.
-
-REFERENCES:
-Use Image 1 as the exact character reference. Preserve the person's facial identity, hairstyle, body proportions, clothing and accessories.
-
-Use Image 2 as the exact product reference. Preserve its shape, color, material, proportions, packaging, branding and every visible design detail.
-
-SCENE:
-A naturally lit, cozy walk-in closet with wooden shelves, hanging clothes and everyday personal belongings. Authentic lifestyle influencer aesthetic, soft daylight, realistic smartphone camera quality.
-
-CAMERA:
-Fixed front-facing smartphone camera at eye level, medium waist-up framing. The creator faces the camera directly, holding the product prominently in one hand. Natural perspective, realistic autofocus and subtle exposure changes.
-
-PERFORMANCE & TIMELINE:
-
-0–3s — Hook
-The creator immediately starts speaking to the camera with an engaging, pleasantly surprised expression. Hold the product close to the camera while naturally gesturing with the free hand.
-
-3–7s — Personal Experience
-Pull the product slightly back toward the body. Maintain direct eye contact, expressive eyebrows, subtle head movements and natural conversational hand gestures. Communicate genuine enthusiasm, as if recommending something to a close friend.
-
-7–11s — Product Demonstration
-Bring the product closer to the camera for a detailed view. Slowly rotate it, point to its distinctive features and demonstrate how it works. Synchronize each gesture naturally with the spoken dialogue.
-
-11–13s — Recommendation
-Bring the product back to chest level. Finish the recommendation with a confident, friendly expression and a subtle smile.
-
-13–15s — Natural Ending
-Naturally interact with or use the product according to its intended purpose. React with a satisfied expression, briefly glance away and finish with a genuine smile.
-
-DIALOGUE:
-"[INSERT YOUR SPOKEN SCRIPT HERE]"
-
-AUDIO:
-Natural conversational speech with an engaging, authentic influencer voice. Match the language of the provided script. Deliver the dialogue with realistic pacing, emotional variation, subtle pauses and accurate lip synchronization.
-
-Finish speaking before the final product interaction. Include subtle environmental ambience and realistic product interaction sounds.
-
-STYLE:
-Authentic TikTok-style UGC content. Spontaneous, relatable and casually filmed. Natural skin texture, realistic hair movement, believable facial expressions and physically accurate hand-to-product interactions.
-
-CONSISTENCY:
-Keep the character and product identical to their reference images throughout the entire video, including close-ups. Adapt all product interactions to the actual product shown in Image 2.
-
-No cuts, camera transitions, background music, subtitles, overlays, watermarks, beauty filters, exaggerated acting, identity drift or product deformation.
-
-OUTPUT:
-15 seconds, 3:4 aspect ratio, 720p.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/iphone-vertical-ugc-product-review/video-1b079522ea0e04ec.webm)
-
-**Source:** [@heyitskevinai](https://x.com/heyitskevinai/status/2132504916359102539) · 15s · 3:2 · brand film
-
----
-
-## 3. AI UGC Creator & Product Ad Workflow
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/ugc-creator-product-swap-commercial/video-9885f33a8d172653.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/ugc-creator-product-swap-commercial/poster-b198cc0aa4aa481d.webp" alt="AI UGC Creator &amp; Product Ad Workflow video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — Recreate Video 1 shot for shot, replacing the creator with the character from Image 1 and the product with the product from Image 2. Preserve the original actions, gestures,...</summary>
-
-~~~~text
-Recreate Video 1 shot for shot, replacing the creator with the character from Image 1 and the product with the product from Image 2.
-
-Preserve the original actions, gestures, facial expressions, camera movements, transitions, pacing and editing rhythm.
-
-Create a new realistic environment suitable for the character and product.
-
-Keep the original dialogue, vocal delivery and audio timing. Adapt product-specific details when necessary.
-
-Strictly maintain character identity and product appearance throughout. Ensure natural interactions, accurate lip-sync and authentic UGC aesthetics.
-
-Match the original duration and aspect ratio. No text overlays or watermarks."
-
-it literally costs less than my breakfast.
-
-thank me later
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/ugc-creator-product-swap-commercial/video-9885f33a8d172653.webm)
-
-**Source:** [@heyitskevinai](https://x.com/heyitskevinai/status/2132857951895572797) · 15s · 1:1 · brand film
+**Source:** [@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2132989510199710039) · 45s · 16:9 · image-to-video (reference image) · brand film
 
 ---

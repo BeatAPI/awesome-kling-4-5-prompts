@@ -2,11 +2,13 @@
   "slug": "arthurian-medieval-britain-historical-epic",
   "title": {
     "en": "Arthurian Medieval Britain Historical Epic",
-    "zh": "早期中世纪不列颠亚瑟王史诗五镜剪辑"
+    "zh": "早期中世纪不列颠亚瑟王史诗五镜剪辑",
+    "zh-TW": "早期中世紀不列顛亞瑟王史詩五鏡剪輯"
   },
   "description": {
     "en": "15-second grounded live-action historical epic set in early medieval Britain across five deliberate editorial hard cuts.",
-    "zh": "15 秒写实史诗历史电影片段，五个精准硬切镜头还原早期中世纪不列颠冷冽苍茫的亚瑟王氛围。"
+    "zh": "15 秒写实史诗历史电影片段，五个精准硬切镜头还原早期中世纪不列颠冷冽苍茫的亚瑟王氛围。",
+    "zh-TW": "15 秒寫實史詩歷史電影片段，五個硬切鏡頭還原早期中世紀不列顛冷冽蒼茫的亞瑟王氛圍。"
   },
   "category": "cinematic-story",
   "workflowMode": "text-generation",

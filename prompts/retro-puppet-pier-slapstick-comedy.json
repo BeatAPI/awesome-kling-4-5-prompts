@@ -2,11 +2,13 @@
   "slug": "retro-puppet-pier-slapstick-comedy",
   "title": {
     "en": "Retro 3D Puppet Pier Slapstick Comedy",
-    "zh": "码头复古立体木偶 45 秒无对白荒诞闹剧"
+    "zh": "码头复古立体木偶 45 秒无对白荒诞闹剧",
+    "zh-TW": "碼頭復古立體木偶 45 秒無對白荒誕鬧劇"
   },
   "description": {
     "en": "45-second wordless retro stop-motion puppet slapstick comedy on a wooden pier featuring a uniformed bellhop and unexpected physical gags.",
-    "zh": "45 秒无对白复古立体木偶闹剧：码头木栈道上穿制服的壮汉行李员与老太太展开一本正经的荒诞喜剧。"
+    "zh": "45 秒无对白复古立体木偶闹剧：码头木栈道上穿制服的壮汉行李员与老太太展开一本正经的荒诞喜剧。",
+    "zh-TW": "45 秒無對白復古立體木偶鬧劇：碼頭木棧道上穿制服的壯漢行李員與老太太展開一本正經的荒誕喜劇。"
   },
   "category": "comedy",
   "workflowMode": "image-to-video",

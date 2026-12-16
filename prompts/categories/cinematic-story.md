@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — cinematic story
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. North Yorkshire Lifeboat Station One-Take
 
@@ -37,7 +37,7 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm)
 
-**Source:** [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · 45s · 16:9 · cinematic story
+**Source:** [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
 
@@ -323,9 +323,11 @@ The second spoon should communicate that sometimes the kindest thing a person ca
 
 </details>
 
+> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638236510142650) · 45s · 16:9 · cinematic story
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638236510142650) · 45s · 16:9 · image-to-video (reference image) · cinematic story
 
 ---
 
@@ -384,9 +386,11 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 </details>
 
+> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm)
 
-**Source:** [@kojomojoworld](https://x.com/kojomojoworld/status/2132827680605192511) · 45s · 16:9 · cinematic story
+**Source:** [@kojomojoworld](https://x.com/kojomojoworld/status/2132827680605192511) · 45s · 16:9 · image-to-video (reference image) · cinematic story
 
 ---
 
@@ -440,7 +444,7 @@ No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm)
 
-**Source:** [@Primee32](https://x.com/Primee32/status/2132943060371992705) · 20s · 16:9 · cinematic story
+**Source:** [@Primee32](https://x.com/Primee32/status/2132943060371992705) · 20s · 16:9 · text-to-video · cinematic story
 
 ---
 
@@ -489,9 +493,11 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 </details>
 
+> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)
 
-**Source:** [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · 45s · 16:9 · cinematic story
+**Source:** [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
 
@@ -525,7 +531,7 @@ KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landma
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm)
 
-**Source:** [@minchoi](https://x.com/minchoi/status/2132517565880492430) · 45s · 16:9 · cinematic story
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517565880492430) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
 
@@ -587,8 +593,10 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 
 </details>
 
+> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm)
 
-**Source:** [@DavidmComfort](https://x.com/DavidmComfort/status/2133018829064446414) · 15s · 21:9 · cinematic story
+**Source:** [@DavidmComfort](https://x.com/DavidmComfort/status/2133018829064446414) · 15s · 21:9 · text-to-video · cinematic story
 
 ---

@@ -2,11 +2,13 @@
   "slug": "rainy-neon-rooftop-parkour-vertical",
   "title": {
     "en": "Rainy Neon Rooftop Parkour — Vertical Take",
-    "zh": "雨夜霓虹天台橙色跑鞋 40 秒竖屏跑酷"
+    "zh": "雨夜霓虹天台橙色跑鞋 40 秒竖屏跑酷",
+    "zh-TW": "雨夜霓虹天台橘色跑鞋 40 秒豎屏跑酷"
   },
   "description": {
     "en": "40-second continuous vertical night shot tracking a hooded runner in bright orange sneakers sprinting across rain-slick neon rooftops.",
-    "zh": "40 秒 9:16 竖屏连续跟拍：穿醒目橙色运动鞋的连帽跑者从起跑姿势弹射冲刺，飞跃雨夜霓虹都市天台。"
+    "zh": "40 秒 9:16 竖屏连续跟拍：穿醒目橙色运动鞋的连帽跑者从起跑姿势弹射冲刺，飞跃雨夜霓虹都市天台。",
+    "zh-TW": "40 秒 9:16 豎屏連續跟拍：穿醒目橘色運動鞋的連帽跑者從起跑姿勢彈射衝刺，飛躍雨夜霓虹都市天台。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",

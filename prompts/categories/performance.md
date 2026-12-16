@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — performance
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. 2010 TV Wrestling Broadcast Comedy Bout
 
@@ -24,6 +24,6 @@ Commentary. “HE’S TYING HIS SHOE! HE’S TYING HIS SHOE!” Then, over the b
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm)
 
-**Source:** [@Gdgtify](https://x.com/Gdgtify/status/2133025318562681120) · 15s · 16:9 · performance
+**Source:** [@Gdgtify](https://x.com/Gdgtify/status/2133025318562681120) · 15s · 16:9 · text-to-video · performance
 
 ---

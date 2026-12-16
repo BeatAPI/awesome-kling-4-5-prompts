@@ -2,19 +2,23 @@
   "slug": "destroyed-futuristic-city-scifi-battle",
   "title": {
     "en": "Destroyed Futuristic City Sci-Fi Action",
-    "zh": "废墟未来都市科幻动作大战"
+    "zh": "废墟未来都市科幻动作大战",
+    "zh-TW": "廢墟未來都市科幻動作大戰"
   },
   "description": {
     "en": "45-second Hollywood-scale sci-fi action sequence through a burning futuristic metropolis with continuous camera movement.",
-    "zh": "45 秒好莱坞级科幻动作长镜，穿越燃烧废墟都市，展现复杂物理破坏与连贯运镜。"
+    "zh": "45 秒好莱坞级科幻动作长镜，穿越燃烧废墟都市，展现复杂物理破坏与连贯运镜。",
+    "zh-TW": "45 秒好萊塢級科幻動作長鏡，穿越燃燒廢墟都市，呈現複雜物理破壞與連貫運鏡。"
   },
   "category": "cinematic-action",
-  "workflowMode": "text-generation",
-  "mode": "text-to-video",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
   "duration": "45s",
   "aspectRatio": "16:9",
   "ingredients": [
-    "Text prompt"
+    "Reference image (character & chest insignia)",
+    "45s action timeline",
+    "Audio cues"
   ],
   "source": {
     "kind": "x",

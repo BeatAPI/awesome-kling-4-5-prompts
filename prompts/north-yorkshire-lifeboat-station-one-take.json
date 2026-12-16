@@ -2,11 +2,13 @@
   "slug": "north-yorkshire-lifeboat-station-one-take",
   "title": {
     "en": "North Yorkshire Lifeboat Station One-Take",
-    "zh": "北约克郡暴风夜救生站 45 秒一镜到底"
+    "zh": "北约克郡暴风夜救生站 45 秒一镜到底",
+    "zh-TW": "北約克郡暴風夜救生站 45 秒一鏡到底"
   },
   "description": {
     "en": "45-second unbroken handheld continuous shot following a rescue crew launching into a winter gale on the North Yorkshire coast.",
-    "zh": "45 秒零切镜手持一镜到底：跟随北约克郡冬季暴风夜的救生船队从室内冲向惊涛骇浪。"
+    "zh": "45 秒零切镜手持一镜到底：跟随北约克郡冬季暴风夜的救生船队从室内冲向惊涛骇浪。",
+    "zh-TW": "45 秒零切鏡手持一鏡到底：跟隨北約克郡冬季暴風夜的救生船隊從室內衝向驚濤駭浪。"
   },
   "category": "cinematic-story",
   "workflowMode": "text-generation",

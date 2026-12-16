@@ -2,11 +2,13 @@
   "slug": "endless-train-doors-45s-one-take",
   "title": {
     "en": "Endless Train Doors — 45s Continuous Shot",
-    "zh": "追赶驶离列车与无限门扉 45 秒一镜到底"
+    "zh": "追赶驶离列车与无限门扉 45 秒一镜到底",
+    "zh-TW": "追趕駛離列車與無限門扉 45 秒一鏡到底"
   },
   "description": {
     "en": "45-second pure text-to-video unbroken single shot tracking a young woman sprinting through surreal doors to catch a departing train.",
-    "zh": "45 秒零参考图纯文生视频一镜到底：少女全力奔跑追赶驶离的列车，推开的每一扇门都通往新的空间。"
+    "zh": "45 秒零参考图纯文生视频一镜到底：少女全力奔跑追赶驶离的列车，推开的每一扇门都通往新的空间。",
+    "zh-TW": "45 秒零參考圖純文生影片一鏡到底：少女全力奔跑追趕駛離的列車，推開的每一扇門都通往新的空間。"
   },
   "category": "cinematic-story",
   "workflowMode": "text-generation",

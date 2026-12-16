@@ -2,11 +2,13 @@
   "slug": "fire-seeds-painterly-forest-duel",
   "title": {
     "en": "Fire Seeds — Painterly Forest Anime Duel",
-    "zh": "《火种重生》厚涂笔触森林奇幻对决"
+    "zh": "《火种重生》厚涂笔触森林奇幻对决",
+    "zh-TW": "《火種重生》厚塗筆觸森林奇幻對決"
   },
   "description": {
     "en": "45-second painterly anime duel contrasting scorched flames with regrowing forest magic in flat color blocks and rough brushwork.",
-    "zh": "45 秒粗犷手绘厚涂奇幻动作动画：烈焰焚林与苍翠藤蔓破土重生交锋，强烈色块与速度线张力拉满。"
+    "zh": "45 秒粗犷手绘厚涂奇幻动作动画：烈焰焚林与苍翠藤蔓破土重生交锋，强烈色块与速度线张力拉满。",
+    "zh-TW": "45 秒粗獷手繪厚塗奇幻動作動畫：烈焰焚林與蒼翠藤蔓破土重生交鋒，強烈色塊與速度線張力十足。"
   },
   "category": "fantasy",
   "workflowMode": "image-to-video",

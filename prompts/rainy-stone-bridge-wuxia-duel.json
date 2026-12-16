@@ -2,11 +2,13 @@
   "slug": "rainy-stone-bridge-wuxia-duel",
   "title": {
     "en": "Rainy Stone Bridge Wuxia Duel",
-    "zh": "暴雨古老石桥中国武侠近身对决"
+    "zh": "暴雨古老石桥中国武侠近身对决",
+    "zh-TW": "暴雨古老石橋中國武俠近身對決"
   },
   "description": {
     "en": "30-second live-action Chinese wuxia duel on a rain-slicked canyon stone bridge with fast-slow shutter contrast and grounded physics.",
-    "zh": "30 秒写实古装武侠生死对决：暴雨深山石桥、摇曳灯笼、强打击感与快慢镜交替的物理写实打戏。"
+    "zh": "30 秒写实古装武侠生死对决：暴雨深山石桥、摇曳灯笼、强打击感与快慢镜交替的物理写实打戏。",
+    "zh-TW": "30 秒寫實古裝武俠生死對決：暴雨深山石橋、搖曳燈籠、強打擊感與快慢鏡交替的物理寫實打戲。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",

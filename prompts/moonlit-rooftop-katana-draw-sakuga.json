@@ -2,11 +2,13 @@
   "slug": "moonlit-rooftop-katana-draw-sakuga",
   "title": {
     "en": "Moonlit Rooftop Katana Draw Sakuga",
-    "zh": "月夜踏瓦拔刀 20 秒四段高燃动作运镜"
+    "zh": "月夜踏瓦拔刀 20 秒四段高燃动作运镜",
+    "zh-TW": "月夜踏瓦拔刀 20 秒四段高燃動作運鏡"
   },
   "description": {
     "en": "20-second 2D theatrical anime rooftop blade sequence with silver rim lighting, fluid sword trails, and synced rock shamisen audio.",
-    "zh": "20 秒四段高燃月夜屋顶拔刀打戏：银白月光边缘光、流体刀光特效，并原生同步和风摇滚与拔刀金属音效。"
+    "zh": "20 秒四段高燃月夜屋顶拔刀打戏：银白月光边缘光、流体刀光特效，并原生同步和风摇滚与拔刀金属音效。",
+    "zh-TW": "20 秒四段高燃月夜屋頂拔刀打戲：銀白月光邊緣光、流體刀光特效，並同步和風搖滾與拔刀金屬音效。"
   },
   "category": "cinematic-action",
   "workflowMode": "image-to-video",

@@ -2,11 +2,13 @@
   "slug": "yuasa-style-orc-black-market-brawl",
   "title": {
     "en": "Yuasa-Style Fisheye Orc Black Market Fight",
-    "zh": "汤浅政明式 12mm 鱼眼兽人黑市狂气对战"
+    "zh": "汤浅政明式 12mm 鱼眼兽人黑市狂气对战",
+    "zh-TW": "湯淺政明式 12mm 魚眼獸人黑市狂氣對戰"
   },
   "description": {
     "en": "45-second wild action animation inspired by Masaaki Yuasa, combining 12mm extreme fisheye distortion, anti-gravity spins, and smear frames.",
-    "zh": "45 秒汤浅政明式狂气运镜动作动画：从中世纪兽人黑市无缝起动，12mm 极端鱼眼畸变与反重力长镜狂飙。"
+    "zh": "45 秒汤浅政明式狂气运镜动作动画：从中世纪兽人黑市无缝起动，12mm 极端鱼眼畸变与反重力长镜狂飙。",
+    "zh-TW": "45 秒湯淺政明式狂氣運鏡動作動畫：從中世紀獸人黑市無縫啟動，12mm 極端魚眼畸變與反重力長鏡狂飆。"
   },
   "category": "animation",
   "workflowMode": "image-to-video",

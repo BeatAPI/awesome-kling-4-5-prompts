@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 
 const catalog = JSON.parse(readFileSync(new URL('../prompts/catalog.json', import.meta.url), 'utf8'));
-assert.ok(Array.isArray(catalog.prompts) && catalog.prompts.length >= 60, `Expected >=60 prompts, got ${catalog.prompts?.length}`);
+assert.ok(Array.isArray(catalog.prompts) && catalog.prompts.length >= 50, `Expected >=50 prompts, got ${catalog.prompts?.length}`);
 
 const slugs = new Set();
 const badPattern = /freebeatfit|evalcases/i;
@@ -21,9 +21,11 @@ for (const entry of catalog.prompts) {
 
 const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
 assert.equal(badPattern.test(readme), false, 'Forbidden third-party aggregator URL in README.md');
-assert.ok(readme.includes('https://beatapi.io/kling-4-5-prompts'));
+assert.ok(readme.includes('./prompts/README.md'));
+assert.equal(/https:\/\/beatapi\.io\/(?:zh\/)?kling-4-5-prompts/.test(readme), false, 'Pre-merge 404 gallery URL found in README.md');
 assert.ok(readme.includes('https://beatapi.io/kling-4.5-api'));
 assert.ok(readme.includes('https://beatapi.io/blog/what-is-kling-4-5-preview'));
+assert.ok(readme.includes('5,000'));
 assert.ok(existsSync(new URL('../assets/readme-hero.webp', import.meta.url)));
 
 console.log(`VALIDATED OK: ${catalog.prompts.length} pure Kling 4.5 Preview prompt+video pairs, 0 aggregator links.`);

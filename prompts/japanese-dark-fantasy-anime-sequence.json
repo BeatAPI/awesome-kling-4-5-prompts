@@ -2,11 +2,13 @@
   "slug": "japanese-dark-fantasy-anime-sequence",
   "title": {
     "en": "Theatrical Dark Fantasy Anime Sequence",
-    "zh": "30 秒日系剧场版暗黑奇幻动画"
+    "zh": "30 秒日系剧场版暗黑奇幻动画",
+    "zh-TW": "30 秒日系劇場版暗黑奇幻動畫"
   },
   "description": {
     "en": "30-second original Japanese theatrical dark fantasy anime sequence with atmospheric lighting and hand-drawn feature polish.",
-    "zh": "30 秒原创日本剧场版暗黑奇幻动画片段，兼具电影级光影构图与精致手绘质感。"
+    "zh": "30 秒原创日本剧场版暗黑奇幻动画片段，兼具电影级光影构图与精致手绘质感。",
+    "zh-TW": "30 秒原創日本劇場版暗黑奇幻動畫片段，兼具電影級光影構圖與細緻手繪質感。"
   },
   "category": "fantasy",
   "workflowMode": "text-generation",

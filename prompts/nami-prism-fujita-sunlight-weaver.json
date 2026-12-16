@@ -2,11 +2,13 @@
   "slug": "nami-prism-fujita-sunlight-weaver",
   "title": {
     "en": "Nami Prism Fujita — The Sunlight Weaver",
-    "zh": "夏日盛光 3D 动漫《光棱织路者》"
+    "zh": "夏日盛光 3D 动漫《光棱织路者》",
+    "zh-TW": "夏日盛光 3D 動漫《光稜織路者》"
   },
   "description": {
     "en": "45-second luminous Japanese semi-realistic 3D CG animated feature scene with sunlit bloom, cloth physics, and dynamic rooftop traversal.",
-    "zh": "45 秒盛夏日系半写实 3D CG 动画短片，柔和日光辉晕、发丝布料动态与畅快空中光路疾驰。"
+    "zh": "45 秒盛夏日系半写实 3D CG 动画短片，柔和日光辉晕、发丝布料动态与畅快空中光路疾驰。",
+    "zh-TW": "45 秒盛夏日系半寫實 3D CG 動畫短片，柔和日光輝暈、髮絲布料動態與暢快空中光路疾馳。"
   },
   "category": "fantasy",
   "workflowMode": "image-to-video",

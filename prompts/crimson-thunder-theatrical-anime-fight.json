@@ -2,20 +2,23 @@
   "slug": "crimson-thunder-theatrical-anime-fight",
   "title": {
     "en": "Crimson Thunder — 2D Anime Fight",
-    "zh": "《猩红雷霆》剧场版 2D 动作打斗"
+    "zh": "《猩红雷霆》剧场版 2D 动作打斗",
+    "zh-TW": "《猩紅雷霆》劇場版 2D 動作打鬥"
   },
   "description": {
     "en": "45-second theatrical Japanese 2D sakuga anime fight sequence with crisp linework, impact frames, and rapid choreography.",
-    "zh": "45 秒日本剧场版水准 2D 手绘作画打斗，凌厉线条、冲击帧与高速动作编排一气呵成。"
+    "zh": "45 秒日本剧场版水准 2D 手绘作画打斗，凌厉线条、冲击帧与高速动作编排一气呵成。",
+    "zh-TW": "45 秒日本劇場版水準 2D 手繪作畫打鬥，凌厲線條、衝擊幀與高速動作編排一氣呵成。"
   },
   "category": "cinematic-action",
-  "workflowMode": "image-to-video",
-  "mode": "image-to-video",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
   "duration": "45s",
   "aspectRatio": "16:9",
   "ingredients": [
     "Text prompt",
-    "Start frame"
+    "45s sakuga beat sheet",
+    "Audio cues"
   ],
   "source": {
     "kind": "x",

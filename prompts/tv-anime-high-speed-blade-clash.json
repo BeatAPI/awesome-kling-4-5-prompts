@@ -2,11 +2,13 @@
   "slug": "tv-anime-high-speed-blade-clash",
   "title": {
     "en": "TV Anime High-Speed Action Clash",
-    "zh": "TV 动画级高速刀光与冲击帧短镜"
+    "zh": "TV 动画级高速刀光与冲击帧短镜",
+    "zh-TW": "TV 動畫級高速刀光與衝擊幀短鏡"
   },
   "description": {
     "en": "3-second sharp Japanese TV action anime cut demonstrating clean line art, cel shading, speed lines, and dramatic impact frames.",
-    "zh": "3 秒日本现代 TV 动作番级高燃短镜，展示 Kling 4.5 极短片段下的锐利线稿、速度线与冲击帧爆发力。"
+    "zh": "3 秒日本现代 TV 动作番级高燃短镜，展示 Kling 4.5 极短片段下的锐利线稿、速度线与冲击帧爆发力。",
+    "zh-TW": "3 秒日本現代 TV 動作番級高燃短鏡，展現 Kling 4.5 在極短片段下的銳利線稿、速度線與衝擊幀張力。"
   },
   "category": "animation",
   "workflowMode": "text-generation",

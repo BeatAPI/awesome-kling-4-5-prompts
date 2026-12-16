@@ -2,11 +2,13 @@
   "slug": "splashed-color-ink-martial-arts-45s",
   "title": {
     "en": "Splashed-Color Oriental Ink Martial Arts",
-    "zh": "东方水墨泼彩 45 秒连续武打动画"
+    "zh": "东方水墨泼彩 45 秒连续武打动画",
+    "zh-TW": "東方水墨潑彩 45 秒連續武打動畫"
   },
   "description": {
     "en": "45-second continuous martial arts animation fusing traditional Chinese ink wash with vibrant splashed watercolor bursts from a single frame.",
-    "zh": "45 秒东方水墨泼彩连续武打动画，单张首帧锁定人物五官铠甲，动作随彩墨飞溅迸发出极强张力。"
+    "zh": "45 秒东方水墨泼彩连续武打动画，单张首帧锁定人物五官铠甲，动作随彩墨飞溅迸发出极强张力。",
+    "zh-TW": "45 秒東方水墨潑彩連續武打動畫，單張首幀鎖定人物五官鎧甲，動作隨彩墨飛濺迸發出強烈張力。"
   },
   "category": "cinematic-action",
   "workflowMode": "image-to-video",

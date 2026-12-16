@@ -2,11 +2,13 @@
   "slug": "liquid-memory-aqueducts-of-zaghouan",
   "title": {
     "en": "The Liquid Memory Aqueducts of Zaghouan",
-    "zh": "扎古万液态记忆古水道超现实视觉诗"
+    "zh": "扎古万液态记忆古水道超现实视觉诗",
+    "zh-TW": "扎古萬液態記憶古水道超現實視覺詩"
   },
   "description": {
     "en": "45-second ultrawide surreal cyber-organic architectural film set along ancient aqueducts flowing with luminous liquid memory.",
-    "zh": "45 秒宽银幕超现实奇幻短片，古老的扎古万水道流淌着发光液态记忆，融合建筑史诗与有机炼金美学。"
+    "zh": "45 秒宽银幕超现实奇幻短片，古老的扎古万水道流淌着发光液态记忆，融合建筑史诗与有机炼金美学。",
+    "zh-TW": "45 秒寬銀幕超現實奇幻短片，古老的扎古萬水道流淌著發光液態記憶，融合建築史詩與有機煉金美學。"
   },
   "category": "fantasy",
   "workflowMode": "text-generation",

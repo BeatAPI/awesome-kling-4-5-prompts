@@ -2,11 +2,13 @@
   "slug": "night-shift-diner-chef-anime-fight",
   "title": {
     "en": "Night Shift Diner Chef — Seinen Fight",
-    "zh": "别惹深夜食堂大厨：45 秒青年向格斗"
+    "zh": "别惹深夜食堂大厨：45 秒青年向格斗",
+    "zh-TW": "別惹深夜食堂大廚：45 秒青年向格鬥"
   },
   "description": {
     "en": "45-second grounded seinen anime action sequence inside a late-night diner where the unassuming cook handles an ambush effortlessly.",
-    "zh": "45 秒青年向写实比例动漫短片，深夜食堂温和厨师面对挑衅者行云流水反杀全场。"
+    "zh": "45 秒青年向写实比例动漫短片，深夜食堂温和厨师面对挑衅者行云流水反杀全场。",
+    "zh-TW": "45 秒青年向寫實比例動漫短片，深夜食堂溫和廚師面對挑釁者行雲流水反制全場。"
   },
   "category": "cinematic-action",
   "workflowMode": "image-to-video",

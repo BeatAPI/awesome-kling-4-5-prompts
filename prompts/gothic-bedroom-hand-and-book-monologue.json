@@ -2,11 +2,13 @@
   "slug": "gothic-bedroom-hand-and-book-monologue",
   "title": {
     "en": "Gothic Bedroom Hand & Book Monologue",
-    "zh": "哥特卧室断手跟随与读书独白"
+    "zh": "哥特卧室断手跟随与读书独白",
+    "zh-TW": "哥德臥室斷手跟隨與讀書獨白"
   },
   "description": {
     "en": "20-second atmospheric gothic suspense scene with tight prompt adherence as a mysterious hand trails a woman reading aloud.",
-    "zh": "20 秒哥特悬疑氛围短片，精准遵循每一步细微动作：神秘之手缓缓跟随并退回，女主翻书念出经典台词。"
+    "zh": "20 秒哥特悬疑氛围短片，精准遵循每一步细微动作：神秘之手缓缓跟随并退回，女主翻书念出经典台词。",
+    "zh-TW": "20 秒哥德懸疑氛圍短片，細緻還原每一步微動作：神秘之手緩緩跟隨並退回，女主翻書念出經典台詞。"
   },
   "category": "horror",
   "workflowMode": "image-to-video",

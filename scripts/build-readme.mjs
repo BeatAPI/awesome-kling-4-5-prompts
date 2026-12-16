@@ -16,7 +16,7 @@ const playButton = 'https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the
 
 const animatedPreviewOrder = [
   'destroyed-futuristic-city-scifi-battle',
-  'momo-christmas-lights-winter-story',
+  'crimson-thunder-theatrical-anime-fight',
   'rainy-night-tabby-cat-ramen-stall',
   'ink-wash-wuxia-fog-hill-style-fight',
   'neon-tokyo-vintage-muscle-car-chase',
@@ -86,6 +86,11 @@ function renderEntry(entry, index, heading = '###', assetPrefix = '.') {
     : entry.media.thumbnail;
   const category = entry.category.replaceAll('-', ' ');
   const sourceName = sourceHandleFor(entry);
+  const modeLabel = entry.mode === 'image-to-video' ? 'image-to-video (reference image)' : 'text-to-video';
+  const lengthNote =
+    entry.prompt.length > 5000
+      ? `\n\n> **API length note:** Verbatim creator prompt (${entry.prompt.length.toLocaleString()} chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.`
+      : '';
 
   return `${heading} ${index + 1}. ${title}
 
@@ -100,11 +105,11 @@ function renderEntry(entry, index, heading = '###', assetPrefix = '.') {
 ${entry.prompt.trim()}
 ~~~~
 
-</details>
+</details>${lengthNote}
 
 [![Play video](${playButton})](${entry.media.video})
 
-**Source:** [${sourceName}](${entry.source.url}) · ${entry.duration} · ${entry.aspectRatio} · ${category}
+**Source:** [${sourceName}](${entry.source.url}) · ${entry.duration} · ${entry.aspectRatio} · ${modeLabel} · ${category}
 
 ---`;
 }
@@ -115,7 +120,7 @@ const [readme, catalogSource] = await Promise.all([
 ]);
 
 for (const requiredLink of [
-  'https://beatapi.io/kling-4-5-prompts',
+  './prompts/README.md',
   'https://beatapi.io/kling-4.5-api',
 ]) {
   if (!readme.includes(requiredLink)) {
@@ -165,7 +170,7 @@ for (const uc of useCases) {
   const ucEntries = entries.filter((e) => uc.categories.includes(e.category));
   const body = `# Kling 4.5 Preview prompts — ${uc.label}
 
-[← Back to README](../../README.md) · [All ${entries.length} examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
+[← Back to README](../../README.md) · [All ${entries.length} examples](../README.md) · [Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)
 
 ${ucEntries.map((entry, idx) => renderEntry(entry, idx, '##', '../..')).join('\n\n')}
 `;
@@ -219,7 +224,7 @@ await writeFile(
   catalogIndexFile,
   `# All ${entries.length} Kling 4.5 Preview Prompts
 
-[← Back to README](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api)
+[← Back to README](../README.md) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api) · [What is Kling 4.5 Preview](https://beatapi.io/blog/what-is-kling-4-5-preview)
 
 **Browse by use case:** ${useCaseLinks}
 
@@ -241,7 +246,7 @@ const galleryMarkdown = [
   '',
   ...featuredEntries.map((entry, idx) => renderEntry(entry, idx, '###', '.')),
   '',
-  `**Want more?** Browse all ${entries.length} playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or open the [live BeatAPI gallery](https://beatapi.io/kling-4-5-prompts).`,
+  `**Want more?** Browse all ${entries.length} playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or try Kling 4.5 Preview via the [BeatAPI API](https://beatapi.io/kling-4.5-api).`,
 ].join('\n');
 
 const startIdx = readme.indexOf(startMarker);
@@ -270,18 +275,19 @@ await writeFile(
 
 # Awesome Kling 4.5 Prompts（中文说明）
 
-由 [BeatAPI](https://beatapi.io) 维护的 **Kling 4.5 Preview** 开源视频提示词目录。全部案例均来自 2026-12-14 正式发布后的纯 Kling 4.5 Preview 真实创作者输出，100% 保留原始提示词（中/英/日原词）与原生音频 WebM 视频，不拿 Kling 4.0 / 3.0 充数。
+由 [BeatAPI](https://beatapi.io) 维护的 **Kling 4.5 Preview** 开源视频提示词目录。全部案例均来自 2026-12-14 正式发布后的纯 Kling 4.5 Preview 真实创作者输出，保留原作者完整提示词（中/英/日原词）与原片音轨 WebM 视频，不含 Kling 4.0 / 3.0 或多模型分屏视频。
 
-**[打开 Kling 4.5 提示词画廊](https://beatapi.io/zh/kling-4-5-prompts)** ·
+**[浏览全部提示词索引](./prompts/README.md)** ·
 **[通过 API 调用 Kling 4.5](https://beatapi.io/zh/kling-4.5-api)** ·
 **[English README](./README.md)** ·
 **[提交 Prompt](https://github.com/BeatAPI/awesome-kling-4-5-prompts/issues/new?template=prompt.yml)**
 
 ## 核心亮点与使用建议
 
-- **45 秒单次连续多镜**：支持最长 45 秒一镜到底与多镜头分镜脚本（Kling 官方直连 API 支持最高 16,000 tokens）；
-- **480p Draft Mode 降本迭代**：在 BeatAPI 上先用 480p 草稿模式（\`$0.049/秒\`，8 秒 \`$0.392\`）低成本试节奏与运镜，满意后再一键升级同镜头至 1080p 成片（\`$0.1576/秒\`，8 秒 \`$1.2608\`）；
-- **原生双声道立体声与多语口型**：支持 26+ 种语言与方言的原生对白、配乐与环境音效，本仓库全部视频均保留原声。
+- **45 秒单次连续多镜**：支持最长 45 秒一镜到底与多镜头分镜脚本；
+- **480p Draft Mode 降本迭代**：在 BeatAPI 上先用 480p 草稿模式（8 秒 \`$0.392\`）低成本试节奏与运镜，满意后再一键升级同镜头至 1080p 成片（8 秒 \`$1.2608\`）；
+- **原生多语音频与口型同步**：支持 18+ 种语言的配乐、拟音与对白，本仓库保留每条原片音轨；
+- **API 5,000 字符上限提示**：仓库完整保留原作者超长脚本供拆解学习；**Kling 4.5 Preview API 单次 prompt 上限为 5,000 字符**，直接调用前请精简或按镜头分段。
 
 延伸阅读：[Kling 4.5 Preview 全面评测与定价指南](https://beatapi.io/blog/what-is-kling-4-5-preview) · [Kling 4.5 Preview vs HappyWan 深度对比](https://beatapi.io/blog/kling-4-5-preview-vs-happywan)
 

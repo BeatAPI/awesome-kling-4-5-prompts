@@ -2,11 +2,13 @@
   "slug": "college-volleyball-decisive-rally-anime",
   "title": {
     "en": "Decisive College Volleyball Rally Anime",
-    "zh": "10 秒剧场版高校排球决胜回合动画"
+    "zh": "10 秒剧场版高校排球决胜回合动画",
+    "zh-TW": "10 秒劇場版高校排球決勝回合動畫"
   },
   "description": {
     "en": "10-second theatrical 2D Japanese sports anime capturing one decisive indoor volleyball rally with sharp athletic anatomy and camera sweeps.",
-    "zh": "10 秒剧场版水准日系体育动画：完整呈现高校排球大赛一记高燃鱼跃救球、二传与扣杀决胜回合。"
+    "zh": "10 秒剧场版水准日系体育动画：完整呈现高校排球大赛一记高燃鱼跃救球、二传与扣杀决胜回合。",
+    "zh-TW": "10 秒劇場版水準日系體育動畫：完整呈現高校排球大賽一記魚躍救球、二傳與扣殺決勝回合。"
   },
   "category": "animation",
   "workflowMode": "text-generation",

@@ -2,11 +2,13 @@
   "slug": "anamorphic-handheld-action-choreography",
   "title": {
     "en": "Anamorphic Handheld Action One-Take",
-    "zh": "变形宽银幕手持动作长镜头编排"
+    "zh": "变形宽银幕手持动作长镜头编排",
+    "zh-TW": "變形寬銀幕手持動作長鏡頭編排"
   },
   "description": {
     "en": "45-second photoreal live-action handheld continuous take with anamorphic lens flares, practical lighting, and a 0.3s slow-motion beat.",
-    "zh": "45 秒写实真人电影变形宽银幕一镜到底，手持跟拍与 0.3 秒精准升格慢动作凸显高速动作编排。"
+    "zh": "45 秒写实真人电影变形宽银幕一镜到底，手持跟拍与 0.3 秒精准升格慢动作凸显高速动作编排。",
+    "zh-TW": "45 秒寫實真人電影變形寬銀幕一鏡到底，手持跟拍與 0.3 秒升格慢動作凸顯高速動作編排。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",

@@ -2,11 +2,13 @@
   "slug": "omaha-beach-1944-giant-mechs",
   "title": {
     "en": "Omaha Beach 1944 — Alternate History Mechs",
-    "zh": "架空历史 1944 诺曼底海滩巨型蒸汽机甲"
+    "zh": "架空历史 1944 诺曼底海滩巨型蒸汽机甲",
+    "zh-TW": "架空歷史 1944 諾曼第海灘巨型蒸汽機甲"
   },
   "description": {
     "en": "12-second alternate-history war spectacle where 1944 landing craft charge toward towering piston-legged mechanical walkers.",
-    "zh": "12 秒架空历史战争奇观：1944 年诺曼底登陆艇冲向烟囱轰鸣、活塞巨足迈进的钢铁巨型机甲。"
+    "zh": "12 秒架空历史战争奇观：1944 年诺曼底登陆艇冲向烟囱轰鸣、活塞巨足迈进的钢铁巨型机甲。",
+    "zh-TW": "12 秒架空歷史戰爭奇觀：1944 年諾曼第登陸艇衝向煙囪轟鳴、活塞巨足邁進的鋼鐵巨型機甲。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",

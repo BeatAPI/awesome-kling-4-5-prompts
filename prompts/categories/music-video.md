@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — music video
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. 1980s Vaporwave Musical Fantasy
 
@@ -398,15 +398,15 @@ The single strand of white horsehair is the only evidence that the experience wa
 The final cassette click leaves us with a simple possibility.
 
 She still has an entire other side to listen to.
-
-Enjoy! 🤘
 ~~~~
 
 </details>
 
+> **API length note:** Verbatim creator prompt (16,139 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/vaporwave-coming-of-age-musical-fantasy/video-081233addfe2e56e.webm)
 
-**Source:** [@techhalla](https://x.com/techhalla/status/2132623978258923588) · 43s · 16:9 · music video
+**Source:** [@techhalla](https://x.com/techhalla/status/2132623978258923588) · 43s · 16:9 · image-to-video (reference image) · music video
 
 ---
 
@@ -428,6 +428,6 @@ Enjoy! 🤘
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm)
 
-**Source:** [@eggkyunio](https://x.com/eggkyunio/status/2132853744656437501) · 45s · 16:9 · music video
+**Source:** [@eggkyunio](https://x.com/eggkyunio/status/2132853744656437501) · 45s · 16:9 · image-to-video (reference image) · music video
 
 ---

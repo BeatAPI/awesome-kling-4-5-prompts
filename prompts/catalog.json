@@ -8,19 +8,23 @@
       "slug": "destroyed-futuristic-city-scifi-battle",
       "title": {
         "en": "Destroyed Futuristic City Sci-Fi Action",
-        "zh": "废墟未来都市科幻动作大战"
+        "zh": "废墟未来都市科幻动作大战",
+        "zh-TW": "廢墟未來都市科幻動作大戰"
       },
       "description": {
         "en": "45-second Hollywood-scale sci-fi action sequence through a burning futuristic metropolis with continuous camera movement.",
-        "zh": "45 秒好莱坞级科幻动作长镜，穿越燃烧废墟都市，展现复杂物理破坏与连贯运镜。"
+        "zh": "45 秒好莱坞级科幻动作长镜，穿越燃烧废墟都市，展现复杂物理破坏与连贯运镜。",
+        "zh-TW": "45 秒好萊塢級科幻動作長鏡，穿越燃燒廢墟都市，呈現複雜物理破壞與連貫運鏡。"
       },
       "category": "cinematic-action",
-      "workflowMode": "text-generation",
-      "mode": "text-to-video",
+      "workflowMode": "image-to-video",
+      "mode": "image-to-video",
       "duration": "45s",
       "aspectRatio": "16:9",
       "ingredients": [
-        "Text prompt"
+        "Reference image (character & chest insignia)",
+        "45s action timeline",
+        "Audio cues"
       ],
       "source": {
         "kind": "x",
@@ -49,67 +53,26 @@
       }
     },
     {
-      "slug": "momo-christmas-lights-winter-story",
-      "title": {
-        "en": "Momo Lights the Christmas Town",
-        "zh": "小人莫莫点亮圣诞冬夜小镇"
-      },
-      "description": {
-        "en": "45-second wordless Japanese picture-book winter animation where a reluctant elf lights up a snowy town for Christmas.",
-        "zh": "45 秒无对白日系绘本冬日短片，小人莫莫替圣诞老人点亮整座雪夜小镇的温暖故事。"
-      },
-      "category": "animation",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
-      "duration": "45s",
-      "aspectRatio": "1:1",
-      "ingredients": [
-        "Text prompt",
-        "Start frame"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@craftcapitallab",
-        "url": "https://x.com/craftcapitallab/status/2132943787391615367"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-author-thread",
-      "promptSourceUrls": [
-        "https://x.com/craftcapitallab/status/2132943790147281092"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/craftcapitallab/status/2132943787391615367"
-      ],
-      "prompt": "冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。\n\n【絵と時間】\n輪郭線をほぼ使わず、大きな不揃いの色面を重ねる。乾いた平筆の掠れ、角の欠け、頬の丸い一刷毛。冬の光が当たる面は絵具を置かず紙の乳白を残す。雪の坂に青鼠の三角屋根が重なる小さな街。低い石壁、色違いの板戸、黒い街灯。同じ街が部屋の窓から見え、路地の先の並木が石畳の広場へ続く。遠景は粉雪の白に溶ける。橙の室内、桃色の夕暮れ、薄紫、群青の夜へ段階的に移る。夜にも雪の反射と灯りの芯に同じ紙の白。光を全体にぼかさない。\n24fpsの作画設計。基本は三コマ打ち、同じ絵を3フレーム保持して次の新しい絵へ飛ぶ。1秒につき基本8枚の異なる絵を見せる。ゆっくりした動きは絵と絵の間隔を狭く、速い動きは大きく飛ばす。加速や素早い身振りでは2フレームごとに絵を替える。飛び出しと点灯の瞬間だけ毎フレーム描き替える。新しい絵ごとにシルエット、髪の束、布の陰、白く抜く形、筆跡の位置まで描き直す。微細なパカつきは残し、明度全体は安定。一枚絵のパーツを引き伸ばす動き、貼り付いた質感、滑らかな中割り補間、残像ぼかし、写実CGを避ける。\n\n【登場人物】\nモモ＝開始画右の小人。淡い桃髪を後ろで一つに結び、珊瑚色の肌、丸い頬、太い黒の半目。くすみ青のセーターと青緑の縞パンツ。外ではその上に藍の短いコート、白縁の朱赤い帽子、焦茶の短靴。ふさの根と耳は隠さない。無精だが手つきは正確。\nエルフはモモ一人だけ。二頭身で大人の膝丈、耳は開始画どおり上の縁だけが短く尖り、先端と耳たぶは柔らかく丸い。帽子の下にも同じ小さな珊瑚色の耳を見せる。翼なしで飛ぶ。人間は丸耳で地面に立つ。深緑のコートを着た父は七頭身。水色のニット帽と黄色いミトンの子は四頭身でモモの倍以上の背丈。父子は同じ服のまま。\n\n【反復する形】\n本に挟める赤い二つ折りカードが一枚。立体絵本と同じ簡単な紙の仕掛け。開くと折り目を支点に紙のサンタが起き、畳むと平らになる。紙の白い切り口を残す。カードの外に本物のサンタは現れない。挟んだら本は閉じたまま。モモは返事をしない。\n魔法はページをめくる癖と同じ手首の返し。人差し指を下げる、下からすくう、返した手を止める。その後で一粒だけ光が離れる。空を飛ぶ間は両足が地面を離れ、止まっても宙に留まる。子どもの真似だけ光は出ない。\n飛行は近景ほど速く流れ、遠い屋根はほぼ残す。急加速とカメラの振りだけ、細い乾いた平筆を何本か素早く引く。先細りと掠れの位置を絵ごとに描き直し、顔の輪郭は読ませる。線は画面の縁に短く現れ、減速で断ち切る。近くの瓦や柱の形そのものを一瞬だけ乾いた筆の細い流線に描き替え、次の絵で長さや掠れを変える。\n\n【撮影と作画】\n全14カット。CUTの頭でだけ画を切り替える。一つのカット内はすべて地続きの芝居。固定カメラの区間は構図を保つ。区間は冒頭からの通算秒。時刻の横の「3フレームごと」などは新しい絵に切り替える間隔。各動作は指定区間の中で演じる。動きを止めた部分は同じ絵を保つ。効果の時刻は同じ画に筆線や光を重ねる短い時間。時刻も指示も画面には出さない。左右は画面基準。\n飛び出しは左手前。次は背後から奥へ追い、空中ブレーキで右へ振る。右下に飛んだ一粒の光を追って右へ並走し、並木で正面奥へ進む。室内の窓に見えた雪の街を通って、同じ広場にたどり着く。\n\n[ 0–3秒 ] CUT 01　窓辺の読書\n〈0–0.458秒・3フレームごと〉横からの全身。モモは頭を右、足を左にして寝そべり、左を向く。開始画から動かさない。白い冬の昼下がり。橙の窓枠、霞む水色の家、手前にカップと本。右のソファでモモが赤茶の本を胸の上に開いている。黒い半目と長い横の構図を保つ。\n〈0.458–1.625秒・3フレームごと〉カメラ固定。手首と半目を同時に見せる。人差し指で頁の角を下からすくい、手首を軽く返す。紙の裏の白が一瞬頬を照らす。頁の音に窓の方から鈴が重なる。後の魔法の原型。\n〈1.625–2.167秒・2フレームごと〉窓から胸元まで一画面に収める。左上の窓の隙間から小さな朱赤の二つ折りカードが風に乗って入り、ひとひら返って右下へ。モモは目だけで追う。\n　効果 1.708–2.083秒　紙の後ろに左上へ尾を引く桃色の細い掠れ。\n〈2.167–3秒〉カメラ固定。カードは本の上端をかすめ、胸と見開きの手前の縁の間に平たく落ちる。青い胸元が少し沈む。胸元が沈んだところでカードと体が静止し、赤い表紙の四隅を見せる。\n\n[ 3–6.25秒 ] CUT 02　頭頂越しのお願い\n〈3–3.542秒・2フレームごと〉寝たままの頭頂越しに、わずかに見下ろす。枕側から足元を見る。手前右下に寝たままの桃髪の頭頂だけを大きく入れる。中央やや左に開いた本。その手前の赤いカードが自ら開く。内側は無地の乳白。画面右には実際の窓と冬の街が見える。\n〈3.542–4.417秒・3フレームごと〉頭頂と窓を残して固定。折り目を支点に、赤い帽子と白ひげの厚紙のサンタがモモの方へ起きる。根元に白い折り足。サンタの周りは無地。\n　効果 3.583–3.792秒　折り足に小さな赤茶の影。\n〈4.417–5.417秒・3フレームごと〉指の先と実景の窓を同じ画に置く。紙のサンタは顔を画面右に振り、片腕を水平に伸ばす。指先の延長に窓の外の青い三角屋根が並ぶ。指を止める。街の絵をカードに描かない。\n〈5.417–6.25秒・3フレームごと〉画角を保つ。腕を戻し、手前のモモに向き直る。両手を合わせて深く一礼。赤帽の先が下がったところを見せる。\n\n[ 6.25–10.417秒 ] CUT 03　本越しの無反応\n〈6.25–7.417秒・3フレームごと〉本の側から顔への切り返し。枕の高さを保つ。足元から枕側を見る。左手前に本とカード、その上に紙のサンタの背中と赤帽。中央やや右奥に寝転ぶモモの顔がほぼ正面から斜めに見える。両目を残す。ため息一つ、枕へ沈む。\n〈7.417–8.167秒・2フレームごと〉左前の本と右奥の顔を保つ。モモが指の腹で紙のサンタの背を押す。折り目でぱたりと平らになり、カードを二つに閉じる。奥の顔は無表情。\n〈8.167–8.833秒・3フレームごと〉本の縁が手に隠れない。畳んだカードを読みかけの頁に挟む。本の白い小口から、朱赤のカードの角が小さな三角に一つだけのぞく。\n〈8.833–9.417秒・2フレームごと〉左手前に表紙。カメラ固定。返事もせず両表紙を閉じる。紙の角は同じ位置からのぞく。本と顔を重ねない。ぱたん、という低い音。\n〈9.417–10.417秒〉左手前の本と右奥の両目を同時に見せ、目の芝居は止める。中からくぐもったサンタの鼻声。本が胸の上で二度、小さく持ち上がって戻る。挟まった赤い紙の角も一緒に揺れる。モモは振り向かず半目のまま無反応。\n　効果 9.5–10.208秒　表紙の縁に短い震え線を二度。\n\n[ 10.417–16.083秒 ] CUT 04　窓の外\n〈10.417–11.042秒〉開いた窓の外から室内を見返す。最初は人物のいない静止画。外から家に正対して右へ約30度、窓台の高さ。窓の面をやや左に向け、窓は画面右、左手前を空ける。奥に橙のソファの背、窓縁の内側に朱赤の帽子。モモは下縁に隠れる。鼻声が風の音に消える。\n〈11.042–12.167秒・3フレームごと〉窓枠を固定。起きる動きと袖を通す動きが重なる。本は下に残す。外を向いて起き上がりながら藍のコートに腕を通す。桃髪、半目、肩の順にのぞき、顔の横の袖口から指が出る。一つののろい伸び。\n〈12.167–12.917秒・2フレームごと〉窓の外から固定。帽子を取る両手を入れる。窓縁の朱赤い帽子を両手でずぼっとかぶる。白い縁が両目を覆い鼻先で止まる。先端だけが遅れる。\n〈12.917–13.542秒〉同じ画で一拍。前が見えない。両手と顔は動かさず、帽子の先だけが遅れて一度垂れ、そのまま一拍。窓の外は夕桃色。\n〈13.542–14.333秒・3フレームごと〉目の高さで固定。右の人差し指で縁を押し上げる。いつもの半目が現れ、桃髪の隙間から先が少し尖った小さな耳がのぞく。視線だけ左手前へ。\n〈14.333–15.5秒〉帽子から手を離す。窓枠を動かさない。すぐその場で深く沈む。足は窓枠の下に隠れ、下縁の上には半目と赤帽だけ。左手前へ身を傾けて、深く縮んだ姿勢で一瞬静止してから飛ぶ。\n〈15.5–15.875秒〉カメラはまだ窓に残す。右奥から左手前へ飛び、遠近で急に大きくなる。窓台に乗る中間姿勢を挟まず、沈んだ位置から一気に外へ。蹴り出す瞬間だけ毎フレーム描き替える。空中で初めて短靴が見え、赤帽がレンズの左脇で大きくなる。\n　効果 15.583–15.833秒　赤帽の尾を右へ引く朱の掠れた一筆。\n〈15.875–16.083秒・2フレームごと〉レンズの左を通過した後に遅れて急パン。左端へ抜けたモモを追って左へ一振り。窓枠とカーテンが右へ飛び、白い空が全画面を覆う瞬間に切る。\n　効果 15.875–16.083秒　朱と乳白の細い筆線が画面の上下を右へ走る。\n\n[ 16.083–19.25秒 ] CUT 05　背後から追走\n〈16.083–17.125秒・2フレームごと〉三人称の背面追走。左への抜けを奥行き方向の突進につなぐ。モモを下中央にとどめ、近い屋根が迫る速さで前進を見せる。白から雪屋根の上へ。手前下中央に腹ばいで飛ぶモモの背、赤帽と手前に伸びる両靴。背後の少し上から同速で追う。進行はほぼ正面、消失点だけ少し左。屋根すれすれを飛び、瓦の継ぎ目が奥から手前へ開く。\n　効果 16.167–17.042秒　屋根の青白い放射状の筆線が消失点から左右の下隅へ。\n〈17.125–17.75秒・2フレームごと〉前進しながら背後でレンズを下に振る。屋根の縁を越えたモモが、向かい合う二棟の間の細い路地へ斜め下に飛び込む。両側に外壁と張り出した軒。頭上へ軒が抜け、足下に雪の石畳。モモの背を見失わない。\n　効果 17.125–17.667秒　左右の壁に沿い薄紫と青灰の掠れが手前へ放射。\n〈17.75–18.625秒・2フレームごと〉背中を追うまま、道が開いた瞬間に低い位置からあおる。路地の出口で視界が広がる。石畳の大通りを正面やや左奥へ進みながら上昇。右手の街灯を先に追い越し、次の灯りは左下へ。奥の屋根は淡い紫に霞む。\n　効果 17.792–18.542秒　近い街灯の琥珀と雪の白が両端を斜め下へ走る筆線。\n〈18.625–19.25秒・2フレームごと〉かかとを出す反動で上体を反らす。カメラの向きが変わる間もモモを見失わない。軒の高さ。両かかとを進行方向へ突き出し、膝を曲げ、両腕を開いて急停止。カメラは慣性でモモの左脇を追い越しつつ右へ振り、背中から横顔まで回り込む。モモを画面左に残し、右奥に扉の列。右の家並みへ目と右手を向ける。\n　効果 18.625–19.042秒　右パンで背景だけに左へ払う筆線。停止で断つ。\n\n[ 19.25–23.833秒 ] CUT 06　四軒から並木へ\n〈19.25–20.083秒〉軒の高さから手越しに見下ろす。通りから並木の先までカットを割らずに進む。モモの視線に寄せた軽い俯瞰へ切る。画面左手前に藍の袖と右手を大きく入れる。人差し指を低く下げて一度止める。その先の右奥に一軒目の木の玄関。暗い家々がさらに右へ続く。指から並木の先まで一続き。\n〈20.083–20.458秒・2フレームごと〉手の位置は画面左に固定。指先だけ右上へすくう。手首だけ返して指先を上げ、ぴたり。返しの最後に金の一粒が指先に生まれる。右の一軒目を隠さない。\n　効果 20.333–20.458秒　左の指先に乳白と金の点。\n〈20.458–20.833秒・2フレームごと〉右下へ降りながら、画面の主役を指先から粒へ渡す。金の粒が右下へ飛び出す。レンズも粒と一緒に右奥へ降り、一軒目の玄関へ急接近。手が左外へ消えたあとは、広場の大モミに着くまでモモは映らない。\n　効果 20.458–20.833秒　金の粒の後ろに細い弧、枠の掠れは左上へ。\n〈20.833–21.208秒・2フレームごと〉扉の高さまで寄り、そのまま右へ並走。ここから四軒は9フレームずつ等間隔。青い扉の中央。金の点を緑の葉と朱の蝶結びがくるりと囲む。リースは扉に残り、カメラが右へ走ると戸口ごと左へ去る。\n　効果 20.833–21.125秒　輪の白い照りと左へ流れる戸枠の筆線。\n〈21.208–21.583秒・2フレームごと〉粒を追う速さを保つ。二軒目の赤茶の板戸。粒がかすめて緑の輪が弾む。白い石柱が手前を左へ速く、奥の屋根はゆっくり流れる。\n　効果 21.208–21.5秒　石柱の縁を左へ払う乳白の筆線。\n〈21.583–21.958秒・2フレームごと〉粒は右三分の一に保つ。三軒目の深緑の扉にもリースが付く。金の粒は画面右寄りを先行。カメラは一軒ごとに止めない。\n　効果 21.583–21.875秒　赤い結び目の跳ねと左向きの短い掠れ。\n〈21.958–22.333秒・2フレームごと〉右へ走りながらレンズを少し上に振る。最後の白い扉に四つ目。朱のリボンが跳ね、その先の少し離れた街路樹へ粒が飛び移る。次はもう家がない。\n　効果 22–22.333秒　リボンの朱を一筆、金の粒が右上へ弧を引く。\n〈22.333–22.833秒・3フレームごと〉一番手前の枝から、並木道の奥へ視線を渡す。最初の裸木の枝先に琥珀の小さな電球が順々に点く。右へ走ってきたカメラは道のカーブに沿って滑らかに正面へ向き、並木の中へ入る。\n　効果 22.333–22.792秒　枝先の白抜きの点、左右に開く青い放射筆線。\n〈22.833–23.833秒・3フレームごと〉道の中心を前進。両側の近い枝が左右へ大きく開く。並木の両側をイルミネーションが手前から奥へ走る。近い枝が両端へ抜け、先に石畳の広場。飾りのない大モミを中央に捉える。ここまで光だけを追う。\n　効果 22.833–23.583秒　手前の枝先だけに金と群青の短い放射筆線、広場で消す。\n\n[ 23.833–25.583秒 ] CUT 07　螺旋上昇\n〈23.833–24.708秒・2フレームごと〉低い位置から上へ振り始める。幹を画面中央に保つ。大モミの根元に切る。ここで初めて赤帽のモモが左から再登場。手前を左から右に横切り、右の枝の裏へ入り、左からまた現れる。小さな身体が幹を螺旋状に巻きながら上昇。赤いリボンと金の鈴が軌道に残る。\n　効果 23.917–24.667秒　赤帽の後ろに左下へ抜ける朱と白の掠れた筆線。\n〈24.708–25.583秒・2フレームごと〉同じ向きでもう一周。梢の手前まで勢いを保つ。手前では毎回左から右へ。モモより一拍遅れて電飾が螺旋を描いて点く。カメラは幹を軸に上へ振り、先端で減速。モモが梢の左側に着いて止まる。空は群青。\n　効果 24.708–25.333秒　両端の枝を下へ払う青緑の筆線、上で短く消す。\n\n[ 25.583–28.958秒 ] CUT 08　梢と星\n〈25.583–26.458秒・3フレームごと〉梢のアップに切る。左に右向きで既に浮いているモモ。中央やや右に大モミの細い梢。画面手前下から、光を放たない淡いクリーム色の厚紙の五芒星がすうっと浮き、遠ざかって少し小さくなる。最上枝の真上、わずかに隙間を残して止まる。\n　効果 25.667–26.208秒　手前の星の下縁に淡い紙の掠れ、発光はまだない。\n〈26.458–27.208秒〉モモの手と星と梢を同じ画で固定。モモは左で体の位置を保ち、右腕だけを星へ伸ばす。人差し指を水平に向けたところで手も止まる。右に無点灯の星、すぐ下に梢。星の位置と大きさを止める。音楽も止まる。\n〈27.208–27.667秒・2フレームごと〉指の付け根と未点灯の星が見えるまま。カメラを動かさず手首だけ返す。本の頁を返すあの手つきで指先だけをすくい上げる。梢の真上の星がふわりと最上枝に収まる。返しを終えた指先から光が一つ飛ぶ。\n　効果 27.458–27.667秒　細い金の点が右へ渡り星の中心に触れる。\n〈27.667–28.958秒〉星を軸にする。光が触れた瞬間だけ毎フレーム描き替える。星の芯が紙の白になり、五つの角へ明かりが満ちる。カメラが引き始めるときは2フレームごとに絵を替え、減速したら3フレームごとに戻す。光る梢の左でモモは片手を上げたまま。雪を載せた枝に琥珀の照り返し。\n　効果 27.667–27.917秒　芯を白抜き、角の先に短い放射状の金の筆線。\n\n[ 28.958–30.25秒 ] CUT 09　父子の背中\n〈28.958–29.833秒・3フレームごと〉父子を含む広い絵から、さらにゆっくり後退。広場の引きへ切る。中央奥に星を頂く大ツリー。手前左に背の高い父、右に水色ニット帽の子、さらに右端に小さな鉢。二人の後ろ姿を紺のシルエットと細い金の縁で見せる。子が両手をぱっと上げ、父も片腕を上げて喜ぶ。星を画面中央上に保ってゆっくり引く。\n〈29.833–30.25秒・2フレームごと〉後退を続ける。上げた手から視線を右へ送る。子は上げた右ミトンをモモと同じ形にし、すぐ右にある鉢植えへくるりと頭と肩を向ける。父の背中も画面左に残す。顔は見せない。\n\n[ 30.25–34.583秒 ] CUT 10　つかない？\n〈30.25–31.375秒・3フレームごと〉父子の正面側に切り替わり、鉢と子の左右が入れ替わる。子の目の高さで寄り、顔を右、鉢を左下に固定。父子の前へ切り返す。左下に素焼き鉢と三段の枝の小さなモミ。右にはしゃがんだ子の左向きの顔。木は立った子の膝丈。左の暗い梢を見つめる。父の顔は画面外。子の目と梢を同じ画に残す。\n〈31.375–32.25秒・3フレームごと〉同じ高さ。子の顔から左の梢までを見せる。子は右から左へ黄色い右ミトンを差し出し、梢の少し下で手首を下げる。期待に口が小さく開く。顔と梢の間にミトンひとつ分の隙間。\n〈32.25–32.875秒・2フレームごと〉ミトンを左上へすくう。顔と手と木の三つを残す。左の木へ向けたままモモのように手首をくいっと上げる。枝には触れない。目を見開き、手を止める。\n〈32.875–33.458秒〉画角固定。梢もミトンも動かさず、点くはずの時間を空ける。何も飛ばない。星も効果音もない。右の子は期待の表情のまま、左の暗い梢をじっと見る。\n〈33.458–34.583秒・3フレームごと〉暗いままの梢を残し、右の子の反応を待つ。一度まばたき、片眉が上がる。小さく首を傾げ、ミトンの先が少し下がる。口をすぼめる。左の暗い枝先まで一枚の画に入れ続ける。\n\n[ 34.583–37.292秒 ] CUT 11　右へ振り向く\n〈34.583–35秒・3フレームごと〉空を背景に短く左へ追う。低い空に切る。画面左へ帰りかけるモモの全身。背景の大部分は群青、下端に大モミの枝先と家の軒が少しだけ見える。足元は宙。\n　効果 34.625–34.875秒　帽子の後ろに右へ流れる極細の白い掠れ。\n〈35–35.917秒・3フレームごと〉追走を止め、振り向く先の右を空ける。耳が動く。身体の勢いは左へ残し、肩越しに画面右下を振り向く。さっきのミトンを見つけ、低い空で静止。モモは画面左。\n〈35.917–36.542秒〉浮いたままの横顔と手を入れる。胸も右へ向ける。枝の陰から子に気づかれないように、右腕を右下の鉢へ向ける。手首を一度下げ、その構えで一瞬動きを止める。\n〈36.542–37.292秒・2フレームごと〉指の返しを見届けて右下へ振る。左のモモが指をくいっと上に返す。金の一粒だけが右下へ弧を描く。カメラは遅れて右下へ追い、モモは左外に残る。\n　効果 36.792–37.292秒　粒の背後へ金の掠れ、振りで背景に左上へ抜ける筆線。\n\n[ 37.292–41.292秒 ] CUT 12　父子の笑顔\n〈37.292–37.792秒・3フレームごと〉子の目の高さで寄った先ほどの画より広く、視点を高くする。光の進行は右下のままつなぐ。モモの高さから少し見下ろす。左の鉢の底と雪面、中央の子の両手、右端の深緑の袖までを入れる。左上から金の粒が右下へ入り、左の梢に小さな五芒星がふわっと灯る。子の頬と毛糸が白く縁取られる。\n　効果 37.292–37.792秒　小さな星の芯が乳白に、雪に金の一刷毛。\n〈37.792–38.542秒〉左の星と中央の目を同じ俯瞰で保つ。中央の子の肩がびくっと上がる。目が丸くなり口をわずかに開いたまま、左の星を見て動きが止まる。まだ笑わない。\n〈38.542–39.417秒・3フレームごと〉鉢と星を左に残す。視線の移りを追って手元だけに切らない。子の視線だけが星から自分の右ミトンへ落ちる。手首をゆっくり裏返し、掌を不思議そうに見る。父の袖は右側。\n〈39.417–40.292秒・3フレームごと〉父へ目が上がるのを合図に右へ画角を広げながら引く。子が右上の父を見上げ、ぱっと笑顔になる。左手で父の深緑の袖を引き、右手は左の星を指す。ここでカメラが引き、右の父の顔が入る。\n　効果 39.583–39.833秒　引き際に袖の縁だけ短い緑の掠れ。\n〈40.292–41.292秒・3フレームごと〉左に小さな星、中央に子、右に父を置く。父は膝を折って子の高さまで顔を下ろす。左の鉢をちらりと見て、子と目を合わせて笑い返す。子の笑顔も残す。二人の笑い声を次の画へつなぐ。\n\n[ 41.292–43.292秒 ] CUT 13　口角と帰り道\n〈41.292–41.792秒〉右手前を向くモモの顔のアップ。カメラ固定。父子の笑い声でモモの顔へ切る。顔は中央やや左、右手前を向く斜め正面。目線は右下。赤帽の白い縁と桃髪、丸い頬、閉じた口まで大きく入れる。いつもの半目のまま、口元も動かさずに一拍受ける。\n〈41.792–42.542秒・3フレームごと〉寄りを保つ。口角以外の顔は前の絵をそのまま使う。閉じた口の見えている端だけがほんの少し上がる。目の形、まぶた、瞳、眉、頬、頭、帽子は前の絵を保つ。目で笑わない。父子には見せない小さな喜び。\n〈42.542–43.292秒・3フレームごと〉向き直るのに合わせ少しだけ左へ送る。小さな笑みを残したまま視線を左奥へ。顔、肩、背の順に帰る方向へ向き直る。赤帽の先だけが遅れて右へ振れる。左奥へ身体を傾け飛び始めるところで切る。飛び去り切らない。\n　効果 43–43.208秒　赤帽の先だけ右へ朱の短い掠れ。\n\n[ 43.292–45秒 ] CUT 14　ふたつの星\n〈43.292–45秒〉広場全体のロング。固定。動くのは粉雪だけ。広場の全景へ。中央奥に巨大なモミの木の全身と頂の大きな星。左手前には素焼き鉢の小さなモミと小さな星。すぐ右で父と子が寄り添う。星を重ねず両方くっきり。並木の電飾と、リースのある家々の軒の小さな灯りが広場を囲む。雪面に細長い金の反射。群青の空、遠景の白い霞。二音の鈴と降る雪で終わる。\n\n【音】\n台詞、歌詞、ナレーション、字幕、ロゴ、読める文字なし。閉じた本から漏れるサンタの低い鼻声は言葉として聞き取れない。紙の擦れと小さな鈴から始まり、夜の街で木琴と弦の短いワルツ。四軒のリースに一音ずつ。大きな星の直前に静寂。大きな星に澄んだ和音。子の空振りは無音。小さな星には同じ和音のいちばん高い音を一つだけ、そっと鳴らす。子の笑いに父の低く柔らかな笑い声が重なり、モモの横顔まで残る。最後は鈴の二音。音を消しても指の動きと目線で因果がわかる。",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/momo-christmas-lights-winter-story/video-6f88beea220d7b8a.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/momo-christmas-lights-winter-story/poster-f2d56c9d35707424.webp",
-        "format": "video/webm",
-        "videoBytes": 4060660,
-        "videoSha256": "6f88beea220d7b8a2b53e55ed94c2b17fa5e827f5fdc4e2abf887c64f3422967",
-        "thumbnailBytes": 90616,
-        "thumbnailSha256": "f2d56c9d35707424b310e7fa7786db0239f63d450edf7ab32a87ea58819246fe",
-        "hasAudio": true
-      }
-    },
-    {
       "slug": "vaporwave-coming-of-age-musical-fantasy",
       "title": {
         "en": "1980s Vaporwave Musical Fantasy",
-        "zh": "80 年代复古蒸汽波音乐奇幻短片"
+        "zh": "80 年代复古蒸汽波音乐奇幻短片",
+        "zh-TW": "80 年代復古蒸汽波音樂奇幻短片"
       },
       "description": {
         "en": "43-second retro-futuristic coming-of-age musical fantasy blending late-1980s Americana with dreamlike analog photography.",
-        "zh": "43 秒复古未来主义音乐奇幻短片，融合 80 年代末胶片质感与梦幻蒸汽波氛围。"
+        "zh": "43 秒复古未来主义音乐奇幻短片，融合 80 年代末胶片质感与梦幻蒸汽波氛围。",
+        "zh-TW": "43 秒復古未來主義音樂奇幻短片，融合 80 年代末底片質感與夢幻蒸汽波氛圍。"
       },
       "category": "music-video",
-      "workflowMode": "text-generation",
-      "mode": "text-to-video",
+      "workflowMode": "image-to-video",
+      "mode": "image-to-video",
       "duration": "43s",
       "aspectRatio": "16:9",
       "ingredients": [
-        "Text prompt"
+        "Reference image",
+        "43s musical fantasy script",
+        "Audio cues"
       ],
       "source": {
         "kind": "x",
@@ -124,7 +87,7 @@
       "modelEvidenceUrls": [
         "https://x.com/techhalla/status/2132623978258923588"
       ],
-      "prompt": "Genre: Retro-futuristic coming-of-age, magical realism, musical fantasy\nVisual language: Cinematic vaporwave photography, late 1980s Americana, analog nostalgia and dreamlike suburban landscapes. Shot on 35mm Kodak Vision3 500T with vintage spherical lenses, soft optical diffusion, pronounced red halation, organic film grain and slightly imperfect mechanical camera movements.\n\nThe entire sequence preserves the visual identity of the reference image. Cotton-candy pink sunlight, turquoise skies, electric coral highlights, deep petrol-blue shadows, faded commercial billboards and the unmistakable atmosphere of a summer evening somewhere on the outskirts of a forgotten American town.\n\nThe fantastical elements should feel tangible and photographic, as though something extraordinary was captured accidentally on an old film camera.\n\nThe sequence gradually transitions from quiet, almost documentary-like intimacy into an exhilarating celebration of imagination and freedom.\n\nNo dialogue. No narration.\n\nThe music drives the entire sequence.\n\n[00:00 - 00:05] - Side A\n\nCamera: 50mm spherical lens, locked-off composition with an almost imperceptible forward dolly.\n\nBegin with the exact composition of the reference image.\n\nA young woman sits in the dry grass beside an empty stretch of suburban railway, her back facing the camera. Her knees are slightly raised, her oversized white T-shirt wrinkled across her shoulders.\n\nEnormous translucent red headphones cover her ears. Two thin metallic antennas extend from either side, gently vibrating in the breeze.\n\nThe impossibly large pink sun sits directly behind her head, creating a perfectly centered circular silhouette.\n\nA warm summer wind moves individual strands of her short, untidy black hair. The surrounding grass sways lazily in irregular waves.\n\nIn the distance, cars travel along a commercial boulevard. Their headlights dissolve into soft circular bokeh. Neon signs begin flickering to life above roadside diners and empty parking lots.\n\nShe remains completely absorbed in whatever she is listening to, gently tapping her index finger against her knee.\n\nThe camera slowly advances toward her.\n\nA red headphone cable disappears into the grass beside her.\n\nLighting: Soft turquoise ambient light fills the shadows of her shirt, while the setting sun paints the edges of her arms, neck and hair with saturated coral highlights. The translucent headphones capture the sunlight and glow like red candy.\n\nSound design: Summer cicadas, distant traffic, the soft movement of grass and the faint mechanical hiss of an analog cassette recording.\n\nA slightly detuned electric piano begins playing a delicate, melancholic four-note melody.\n\n[00:05 - 00:09] - The Mixtape\n\nCamera: Cut to an intimate ground-level insert, 85mm macro lens, extremely shallow depth of field.\n\nAn old silver portable cassette player rests among the grass beside her.\n\nIts brushed aluminum casing is covered in scratches, faded stickers and tiny handwritten markings. A transparent window reveals two continuously rotating cassette reels.\n\nA small rectangular piece of masking tape is attached to the cassette.\n\nWritten in faded blue ink are the words SUMMER '89.\n\nHer hand enters the frame.\n\nShe slowly rolls the textured volume wheel upward with her thumb.\n\nThe music becomes clearer, fuller and more immersive. A warm analog bassline joins the electric piano.\n\nThe camera slides gently along the red headphone cable.\n\nA small patch of grass beside the cassette player begins vibrating.\n\nThen the loose metallic components inside the player start rattling against its casing.\n\nA nearby bottle cap trembles against a stone.\n\nSomething enormous is approaching.\n\nLighting: The cassette player's metallic surface reflects narrow streaks of pink sunlight. Tiny imperfections in the plastic produce delicate rainbow-colored optical reflections.\n\nSound design: The tactile click of the volume wheel, magnetic tape hiss and an increasingly noticeable mechanical rumble beneath the music.\n\n[00:09 - 00:14] - The Approaching Train\n\nCamera: Cut to a medium close-up from her left profile, 65mm lens, slowly tracking toward her face.\n\nFor the first time, we see her expression.\n\nShe has slightly sunburned cheeks, a few freckles across her nose and strands of black hair clinging to her forehead.\n\nHer eyes are closed.\n\nShe quietly mouths the melody, completely disconnected from her surroundings.\n\nBehind her, a railway crossing signal begins flashing red.\n\nThe alternating lights create rhythmic reflections across the translucent plastic of her headphones.\n\nA distant train horn echoes across the suburban landscape.\n\nShe opens her eyes.\n\nThe camera gradually racks focus away from her face toward the railway stretching across the background.\n\nTwo powerful headlights emerge from the shimmering summer haze on the left side of the frame.\n\nAn old cream-colored passenger train with turquoise horizontal stripes approaches at considerable speed.\n\nThe young woman recognizes it.\n\nA small, expectant smile appears on her face.\n\nShe has been waiting for this.\n\nLighting: The approaching headlights create soft horizontal lens streaks. The alternating railway signals introduce deeper crimson accents into the otherwise pastel environment.\n\nSound design: The train horn blends harmonically with the synthesizer melody. The rhythmic clatter of distant wheels begins aligning with the tempo of the music.\n\n[00:14 - 00:19] - The Moving Picture\n\nCamera: Hard cut to a perfectly symmetrical rear wide shot, 32mm lens.\n\nReturn to the composition of the opening image, now slightly farther away.\n\nThe train rushes into frame from left to right, passing between the young woman and the enormous setting sun.\n\nIts arrival generates a sudden gust of wind.\n\nHer hair flies sideways. The loose fabric of her shirt billows dramatically. Dry grass bends toward the camera, and small pieces of paper spiral through the air.\n\nThe train temporarily obscures the entire horizon.\n\nIts illuminated rectangular windows flash past her in rapid succession.\n\nInside the first carriage, ordinary passengers sit beneath fluorescent lights. A businessman sleeps against a window. An elderly woman reads a newspaper. A child presses both hands against the glass.\n\nThen something peculiar happens.\n\nThe passengers disappear.\n\nInside each successive window, a different image of a magnificent white horse becomes visible against a deep blue background.\n\nOne window shows its front legs extended.\n\nThe next captures its body suspended in midair.\n\nThe following window shows its hooves touching the ground.\n\nAs the train accelerates past her, the individual images combine into a perfectly fluid animation.\n\nA white horse appears to be galloping inside the moving train, maintaining its position directly in front of her.\n\nA gigantic mechanical flipbook.\n\nLighting: Alternating bands of warm fluorescent light and deep shadow sweep across her body. The white horse appears softly illuminated with pale pink reflections along its mane.\n\nSound design: The percussion finally enters the soundtrack. Electronic drums, train wheels and increasingly audible hoofbeats gradually synchronize into a single rhythm.\n\n[00:19 - 00:23] - Breaking the Frame\n\nCamera: Over-the-shoulder close-up, 40mm lens, slowly pushing toward the passing windows.\n\nThe young woman leans forward.\n\nThe horse continues galloping across the rapidly moving sequence of windows.\n\nIts long white mane flows backward in extraordinary detail.\n\nFor the first time, it turns its head toward her.\n\nIts dark eye catches the pink reflection of the sunset.\n\nShe stops smiling, mesmerized.\n\nThe horse abruptly changes direction.\n\nInstead of continuing parallel to the train, it begins running diagonally toward her.\n\nWith each passing window, its body becomes larger and closer.\n\nIts front legs extend.\n\nThe horse leaps.\n\nIn one uninterrupted movement, the animal passes through the surface of an illuminated window as though emerging through a thin membrane of liquid glass.\n\nThe window stretches outward around its body, producing concentric ripples of refracted pink and turquoise light.\n\nIts front hooves land heavily in the grass beyond the railway.\n\nThe rest of its body follows.\n\nThe train continues moving behind it, completely intact.\n\nThe woman instinctively raises her arms as a burst of dust and dry grass washes over her.\n\nLighting: The transition briefly floods the frame with overexposed pearlescent light. As the horse enters the physical environment, its coat immediately adopts the natural colors and directional lighting of the sunset.\n\nSound design: A crystalline splash layered with the powerful physical impact of hooves striking dry earth. The music momentarily drops into a suspended synthesizer chord.\n\n[00:23 - 00:28] - Run\n\nCamera: Low-angle handheld shot, 28mm lens, transitioning into a fluid lateral tracking movement.\n\nThe white horse gallops past the young woman at breathtaking speed.\n\nIts enormous body briefly fills the entire frame.\n\nIndividual muscles contract beneath its coat. Its nostrils expand with every breath. Its hooves tear small fragments of earth from the ground, sending them tumbling toward the lens.\n\nThe young woman follows its movement with her eyes.\n\nA second of hesitation.\n\nThen pure excitement.\n\nShe grabs the cassette player, clips it onto the waistband of her shorts and immediately pushes herself off the ground.\n\nThe camera rises alongside her in a single fluid movement.\n\nShe begins running.\n\nHer first few steps are slightly awkward as she finds her balance in the uneven grass. Then she accelerates, laughing breathlessly.\n\nThe headphone cable swings against her torso.\n\nThe horse slows just enough to allow her to catch up.\n\nThey run together across the open field, parallel to the moving train.\n\nLighting: The camera repeatedly passes through pockets of warm sunlight and cool shadow cast by roadside utility poles. Golden light penetrates the horse's translucent mane, turning individual strands pale peach.\n\nSound design: The soundtrack explodes into an uplifting analog synthwave arrangement. Punchy gated drums, melodic electric bass, shimmering arpeggios and expansive synthesizer chords.\n\nHer laughter remains faintly audible beneath the music.\n\n[00:28 - 00:34] - The Endless Summer\n\nCamera: Continuous high-speed lateral tracking shot, 35mm lens, gradually widening into a 24mm cinematic profile.\n\nThe camera travels parallel to the young woman and the horse at running speed.\n\nShe runs on the left side of the frame, the horse galloping beside her on the right.\n\nThe colorful suburban landscape streams past them with beautiful, natural motion blur.\n\nA fluorescent pink motel sign.\n\nAn abandoned gas station.\n\nA turquoise vending machine.\n\nRows of wooden utility poles connected by sagging electrical cables.\n\nThe train continues racing behind them.\n\nAs the remaining carriages pass, more horses begin emerging from the illuminated windows.\n\nA chestnut horse with a copper-colored mane.\n\nA dark brown horse with white markings.\n\nTwo smaller horses running closely together.\n\nEach emerges through a brief distortion of liquid light before landing physically in the field and joining the gallop.\n\nThe young woman glances over her shoulder.\n\nHer expression transforms into absolute disbelief and joy.\n\nThe camera gently pulls away, revealing an entire herd running beside her across the landscape.\n\nFor a brief moment, she stretches out her right hand.\n\nHer fingertips brush against the white horse's neck.\n\nIts skin subtly twitches beneath her touch.\n\nShe closes her eyes for half a second, smiling.\n\nLighting: The pink sun remains extremely low on the horizon. Long, soft shadows stretch across the grass. Backlit dust creates a luminous peach-colored atmosphere around the running animals.\n\nSound design: Layered hoofbeats build beneath the electronic percussion. The synthesizer melody reaches its most euphoric register as the herd expands.\n\n[00:34 - 00:39] - Above the Power Lines\n\nCamera: Begin at ground level with an 18mm wide-angle lens, tracking backward before transitioning into a sweeping aerial crane movement.\n\nThe field approaches a long, shallow embankment.\n\nThe white horse accelerates toward its crest.\n\nThe camera drops to within centimeters of the ground, capturing the extraordinary force of its hooves compressing against the earth.\n\nThe horse reaches the top of the hill and launches itself into a magnificent leap.\n\nFor a moment, everything feels entirely natural.\n\nThen gravity begins to change.\n\nInstead of descending, the horse continues moving forward through the air.\n\nIts legs maintain their galloping rhythm, each hoof briefly creating a small, luminous circular ripple in the atmosphere.\n\nThe remaining horses follow.\n\nOne after another, they leave the ground and begin galloping upward into the evening sky.\n\nThe camera ascends alongside them, revealing the entire suburban landscape below. Endless rows of rooftops, illuminated swimming pools, parking lots, moving headlights and winding highways.\n\nThe young woman reaches the crest of the hill and stops, breathing heavily.\n\nHer hair and clothing are lifted by the powerful currents of air generated by the ascending herd.\n\nShe looks upward.\n\nThe horses pass above the electrical cables, their silhouettes crossing the enormous pink sun.\n\nLighting: Intense coral backlighting transforms the horses into elegant silhouettes, with fine golden edges along their manes and tails. The sky gradually transitions from turquoise near the horizon to deep lavender overhead.\n\nSound design: The percussion falls away. The remaining synthesizer chords stretch into a vast, weightless harmonic landscape. The hoofbeats become softer and increasingly distant.\n\n[00:39 - 00:43] - The End of the Tape\n\nCamera: Hard cut to an intimate frontal close-up, 75mm lens, gently drifting backward.\n\nThe young woman stands at the top of the grassy hill.\n\nShe watches the herd disappear into the clouds.\n\nHer expression is radiant. Her cheeks are flushed from running, her breathing uneven, her eyes slightly watery.\n\nReflections of the ascending horses travel across her pupils.\n\nShe slowly removes one side of her headphones, allowing the warm evening air to reach her ear.\n\nAt that precise moment, the cassette reaches the end of its recording.\n\nA mechanical click.\n\nThe music stops.\n\nCut to the silver cassette player attached to her shorts.\n\nBoth reels have stopped rotating.\n\nThe play button springs upward.\n\nCut back to her face.\n\nShe looks toward the sky again.\n\nThe horses are gone.\n\nOnly a handful of elongated pink clouds remain above the suburban horizon.\n\nThe last carriage of the train disappears into the distance.\n\nLighting: The saturated supernatural reflections fade, leaving the soft, imperfect colors of an ordinary summer sunset.\n\nSound design: Complete return to environmental sound. Cicadas, distant traffic, her breathing and the fading metallic rhythm of the departing train.\n\n[00:43 - 00:45] - Side B\n\nCamera: Extreme close-up, 100mm macro lens.\n\nThe young woman looks down.\n\nCaught between the fingers of her right hand is a single, impossibly long strand of white horsehair, left behind when she touched the animal.\n\nIt moves gently in the summer breeze.\n\nShe smiles.\n\nWith her other hand, she presses the cassette player's reverse-direction switch.\n\nA satisfying mechanical click.\n\nThe reels begin rotating in the opposite direction.\n\nThe first note of an entirely different song begins.\n\nCUT TO BLACK.\n\nUnderlying narrative\n\nEvery evening, a young woman escapes the monotony of her suburban hometown by listening to an old mixtape beside the railway. On this particular evening, music transforms the passing train into a gateway between reality and imagination.\n\nThe train windows become individual frames of animation, the rhythm of the wheels becomes percussion, and a passing daydream becomes something she can physically touch.\n\nThe single strand of white horsehair is the only evidence that the experience was real.\n\nThe final cassette click leaves us with a simple possibility.\n\nShe still has an entire other side to listen to.\n\nEnjoy! 🤘",
+      "prompt": "Genre: Retro-futuristic coming-of-age, magical realism, musical fantasy\nVisual language: Cinematic vaporwave photography, late 1980s Americana, analog nostalgia and dreamlike suburban landscapes. Shot on 35mm Kodak Vision3 500T with vintage spherical lenses, soft optical diffusion, pronounced red halation, organic film grain and slightly imperfect mechanical camera movements.\n\nThe entire sequence preserves the visual identity of the reference image. Cotton-candy pink sunlight, turquoise skies, electric coral highlights, deep petrol-blue shadows, faded commercial billboards and the unmistakable atmosphere of a summer evening somewhere on the outskirts of a forgotten American town.\n\nThe fantastical elements should feel tangible and photographic, as though something extraordinary was captured accidentally on an old film camera.\n\nThe sequence gradually transitions from quiet, almost documentary-like intimacy into an exhilarating celebration of imagination and freedom.\n\nNo dialogue. No narration.\n\nThe music drives the entire sequence.\n\n[00:00 - 00:05] - Side A\n\nCamera: 50mm spherical lens, locked-off composition with an almost imperceptible forward dolly.\n\nBegin with the exact composition of the reference image.\n\nA young woman sits in the dry grass beside an empty stretch of suburban railway, her back facing the camera. Her knees are slightly raised, her oversized white T-shirt wrinkled across her shoulders.\n\nEnormous translucent red headphones cover her ears. Two thin metallic antennas extend from either side, gently vibrating in the breeze.\n\nThe impossibly large pink sun sits directly behind her head, creating a perfectly centered circular silhouette.\n\nA warm summer wind moves individual strands of her short, untidy black hair. The surrounding grass sways lazily in irregular waves.\n\nIn the distance, cars travel along a commercial boulevard. Their headlights dissolve into soft circular bokeh. Neon signs begin flickering to life above roadside diners and empty parking lots.\n\nShe remains completely absorbed in whatever she is listening to, gently tapping her index finger against her knee.\n\nThe camera slowly advances toward her.\n\nA red headphone cable disappears into the grass beside her.\n\nLighting: Soft turquoise ambient light fills the shadows of her shirt, while the setting sun paints the edges of her arms, neck and hair with saturated coral highlights. The translucent headphones capture the sunlight and glow like red candy.\n\nSound design: Summer cicadas, distant traffic, the soft movement of grass and the faint mechanical hiss of an analog cassette recording.\n\nA slightly detuned electric piano begins playing a delicate, melancholic four-note melody.\n\n[00:05 - 00:09] - The Mixtape\n\nCamera: Cut to an intimate ground-level insert, 85mm macro lens, extremely shallow depth of field.\n\nAn old silver portable cassette player rests among the grass beside her.\n\nIts brushed aluminum casing is covered in scratches, faded stickers and tiny handwritten markings. A transparent window reveals two continuously rotating cassette reels.\n\nA small rectangular piece of masking tape is attached to the cassette.\n\nWritten in faded blue ink are the words SUMMER '89.\n\nHer hand enters the frame.\n\nShe slowly rolls the textured volume wheel upward with her thumb.\n\nThe music becomes clearer, fuller and more immersive. A warm analog bassline joins the electric piano.\n\nThe camera slides gently along the red headphone cable.\n\nA small patch of grass beside the cassette player begins vibrating.\n\nThen the loose metallic components inside the player start rattling against its casing.\n\nA nearby bottle cap trembles against a stone.\n\nSomething enormous is approaching.\n\nLighting: The cassette player's metallic surface reflects narrow streaks of pink sunlight. Tiny imperfections in the plastic produce delicate rainbow-colored optical reflections.\n\nSound design: The tactile click of the volume wheel, magnetic tape hiss and an increasingly noticeable mechanical rumble beneath the music.\n\n[00:09 - 00:14] - The Approaching Train\n\nCamera: Cut to a medium close-up from her left profile, 65mm lens, slowly tracking toward her face.\n\nFor the first time, we see her expression.\n\nShe has slightly sunburned cheeks, a few freckles across her nose and strands of black hair clinging to her forehead.\n\nHer eyes are closed.\n\nShe quietly mouths the melody, completely disconnected from her surroundings.\n\nBehind her, a railway crossing signal begins flashing red.\n\nThe alternating lights create rhythmic reflections across the translucent plastic of her headphones.\n\nA distant train horn echoes across the suburban landscape.\n\nShe opens her eyes.\n\nThe camera gradually racks focus away from her face toward the railway stretching across the background.\n\nTwo powerful headlights emerge from the shimmering summer haze on the left side of the frame.\n\nAn old cream-colored passenger train with turquoise horizontal stripes approaches at considerable speed.\n\nThe young woman recognizes it.\n\nA small, expectant smile appears on her face.\n\nShe has been waiting for this.\n\nLighting: The approaching headlights create soft horizontal lens streaks. The alternating railway signals introduce deeper crimson accents into the otherwise pastel environment.\n\nSound design: The train horn blends harmonically with the synthesizer melody. The rhythmic clatter of distant wheels begins aligning with the tempo of the music.\n\n[00:14 - 00:19] - The Moving Picture\n\nCamera: Hard cut to a perfectly symmetrical rear wide shot, 32mm lens.\n\nReturn to the composition of the opening image, now slightly farther away.\n\nThe train rushes into frame from left to right, passing between the young woman and the enormous setting sun.\n\nIts arrival generates a sudden gust of wind.\n\nHer hair flies sideways. The loose fabric of her shirt billows dramatically. Dry grass bends toward the camera, and small pieces of paper spiral through the air.\n\nThe train temporarily obscures the entire horizon.\n\nIts illuminated rectangular windows flash past her in rapid succession.\n\nInside the first carriage, ordinary passengers sit beneath fluorescent lights. A businessman sleeps against a window. An elderly woman reads a newspaper. A child presses both hands against the glass.\n\nThen something peculiar happens.\n\nThe passengers disappear.\n\nInside each successive window, a different image of a magnificent white horse becomes visible against a deep blue background.\n\nOne window shows its front legs extended.\n\nThe next captures its body suspended in midair.\n\nThe following window shows its hooves touching the ground.\n\nAs the train accelerates past her, the individual images combine into a perfectly fluid animation.\n\nA white horse appears to be galloping inside the moving train, maintaining its position directly in front of her.\n\nA gigantic mechanical flipbook.\n\nLighting: Alternating bands of warm fluorescent light and deep shadow sweep across her body. The white horse appears softly illuminated with pale pink reflections along its mane.\n\nSound design: The percussion finally enters the soundtrack. Electronic drums, train wheels and increasingly audible hoofbeats gradually synchronize into a single rhythm.\n\n[00:19 - 00:23] - Breaking the Frame\n\nCamera: Over-the-shoulder close-up, 40mm lens, slowly pushing toward the passing windows.\n\nThe young woman leans forward.\n\nThe horse continues galloping across the rapidly moving sequence of windows.\n\nIts long white mane flows backward in extraordinary detail.\n\nFor the first time, it turns its head toward her.\n\nIts dark eye catches the pink reflection of the sunset.\n\nShe stops smiling, mesmerized.\n\nThe horse abruptly changes direction.\n\nInstead of continuing parallel to the train, it begins running diagonally toward her.\n\nWith each passing window, its body becomes larger and closer.\n\nIts front legs extend.\n\nThe horse leaps.\n\nIn one uninterrupted movement, the animal passes through the surface of an illuminated window as though emerging through a thin membrane of liquid glass.\n\nThe window stretches outward around its body, producing concentric ripples of refracted pink and turquoise light.\n\nIts front hooves land heavily in the grass beyond the railway.\n\nThe rest of its body follows.\n\nThe train continues moving behind it, completely intact.\n\nThe woman instinctively raises her arms as a burst of dust and dry grass washes over her.\n\nLighting: The transition briefly floods the frame with overexposed pearlescent light. As the horse enters the physical environment, its coat immediately adopts the natural colors and directional lighting of the sunset.\n\nSound design: A crystalline splash layered with the powerful physical impact of hooves striking dry earth. The music momentarily drops into a suspended synthesizer chord.\n\n[00:23 - 00:28] - Run\n\nCamera: Low-angle handheld shot, 28mm lens, transitioning into a fluid lateral tracking movement.\n\nThe white horse gallops past the young woman at breathtaking speed.\n\nIts enormous body briefly fills the entire frame.\n\nIndividual muscles contract beneath its coat. Its nostrils expand with every breath. Its hooves tear small fragments of earth from the ground, sending them tumbling toward the lens.\n\nThe young woman follows its movement with her eyes.\n\nA second of hesitation.\n\nThen pure excitement.\n\nShe grabs the cassette player, clips it onto the waistband of her shorts and immediately pushes herself off the ground.\n\nThe camera rises alongside her in a single fluid movement.\n\nShe begins running.\n\nHer first few steps are slightly awkward as she finds her balance in the uneven grass. Then she accelerates, laughing breathlessly.\n\nThe headphone cable swings against her torso.\n\nThe horse slows just enough to allow her to catch up.\n\nThey run together across the open field, parallel to the moving train.\n\nLighting: The camera repeatedly passes through pockets of warm sunlight and cool shadow cast by roadside utility poles. Golden light penetrates the horse's translucent mane, turning individual strands pale peach.\n\nSound design: The soundtrack explodes into an uplifting analog synthwave arrangement. Punchy gated drums, melodic electric bass, shimmering arpeggios and expansive synthesizer chords.\n\nHer laughter remains faintly audible beneath the music.\n\n[00:28 - 00:34] - The Endless Summer\n\nCamera: Continuous high-speed lateral tracking shot, 35mm lens, gradually widening into a 24mm cinematic profile.\n\nThe camera travels parallel to the young woman and the horse at running speed.\n\nShe runs on the left side of the frame, the horse galloping beside her on the right.\n\nThe colorful suburban landscape streams past them with beautiful, natural motion blur.\n\nA fluorescent pink motel sign.\n\nAn abandoned gas station.\n\nA turquoise vending machine.\n\nRows of wooden utility poles connected by sagging electrical cables.\n\nThe train continues racing behind them.\n\nAs the remaining carriages pass, more horses begin emerging from the illuminated windows.\n\nA chestnut horse with a copper-colored mane.\n\nA dark brown horse with white markings.\n\nTwo smaller horses running closely together.\n\nEach emerges through a brief distortion of liquid light before landing physically in the field and joining the gallop.\n\nThe young woman glances over her shoulder.\n\nHer expression transforms into absolute disbelief and joy.\n\nThe camera gently pulls away, revealing an entire herd running beside her across the landscape.\n\nFor a brief moment, she stretches out her right hand.\n\nHer fingertips brush against the white horse's neck.\n\nIts skin subtly twitches beneath her touch.\n\nShe closes her eyes for half a second, smiling.\n\nLighting: The pink sun remains extremely low on the horizon. Long, soft shadows stretch across the grass. Backlit dust creates a luminous peach-colored atmosphere around the running animals.\n\nSound design: Layered hoofbeats build beneath the electronic percussion. The synthesizer melody reaches its most euphoric register as the herd expands.\n\n[00:34 - 00:39] - Above the Power Lines\n\nCamera: Begin at ground level with an 18mm wide-angle lens, tracking backward before transitioning into a sweeping aerial crane movement.\n\nThe field approaches a long, shallow embankment.\n\nThe white horse accelerates toward its crest.\n\nThe camera drops to within centimeters of the ground, capturing the extraordinary force of its hooves compressing against the earth.\n\nThe horse reaches the top of the hill and launches itself into a magnificent leap.\n\nFor a moment, everything feels entirely natural.\n\nThen gravity begins to change.\n\nInstead of descending, the horse continues moving forward through the air.\n\nIts legs maintain their galloping rhythm, each hoof briefly creating a small, luminous circular ripple in the atmosphere.\n\nThe remaining horses follow.\n\nOne after another, they leave the ground and begin galloping upward into the evening sky.\n\nThe camera ascends alongside them, revealing the entire suburban landscape below. Endless rows of rooftops, illuminated swimming pools, parking lots, moving headlights and winding highways.\n\nThe young woman reaches the crest of the hill and stops, breathing heavily.\n\nHer hair and clothing are lifted by the powerful currents of air generated by the ascending herd.\n\nShe looks upward.\n\nThe horses pass above the electrical cables, their silhouettes crossing the enormous pink sun.\n\nLighting: Intense coral backlighting transforms the horses into elegant silhouettes, with fine golden edges along their manes and tails. The sky gradually transitions from turquoise near the horizon to deep lavender overhead.\n\nSound design: The percussion falls away. The remaining synthesizer chords stretch into a vast, weightless harmonic landscape. The hoofbeats become softer and increasingly distant.\n\n[00:39 - 00:43] - The End of the Tape\n\nCamera: Hard cut to an intimate frontal close-up, 75mm lens, gently drifting backward.\n\nThe young woman stands at the top of the grassy hill.\n\nShe watches the herd disappear into the clouds.\n\nHer expression is radiant. Her cheeks are flushed from running, her breathing uneven, her eyes slightly watery.\n\nReflections of the ascending horses travel across her pupils.\n\nShe slowly removes one side of her headphones, allowing the warm evening air to reach her ear.\n\nAt that precise moment, the cassette reaches the end of its recording.\n\nA mechanical click.\n\nThe music stops.\n\nCut to the silver cassette player attached to her shorts.\n\nBoth reels have stopped rotating.\n\nThe play button springs upward.\n\nCut back to her face.\n\nShe looks toward the sky again.\n\nThe horses are gone.\n\nOnly a handful of elongated pink clouds remain above the suburban horizon.\n\nThe last carriage of the train disappears into the distance.\n\nLighting: The saturated supernatural reflections fade, leaving the soft, imperfect colors of an ordinary summer sunset.\n\nSound design: Complete return to environmental sound. Cicadas, distant traffic, her breathing and the fading metallic rhythm of the departing train.\n\n[00:43 - 00:45] - Side B\n\nCamera: Extreme close-up, 100mm macro lens.\n\nThe young woman looks down.\n\nCaught between the fingers of her right hand is a single, impossibly long strand of white horsehair, left behind when she touched the animal.\n\nIt moves gently in the summer breeze.\n\nShe smiles.\n\nWith her other hand, she presses the cassette player's reverse-direction switch.\n\nA satisfying mechanical click.\n\nThe reels begin rotating in the opposite direction.\n\nThe first note of an entirely different song begins.\n\nCUT TO BLACK.\n\nUnderlying narrative\n\nEvery evening, a young woman escapes the monotony of her suburban hometown by listening to an old mixtape beside the railway. On this particular evening, music transforms the passing train into a gateway between reality and imagination.\n\nThe train windows become individual frames of animation, the rhythm of the wheels becomes percussion, and a passing daydream becomes something she can physically touch.\n\nThe single strand of white horsehair is the only evidence that the experience was real.\n\nThe final cassette click leaves us with a simple possibility.\n\nShe still has an entire other side to listen to.",
       "rightsStatus": "source-attributed; redistribution-rights-not-verified",
       "media": {
         "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/vaporwave-coming-of-age-musical-fantasy/video-081233addfe2e56e.webm",
@@ -141,11 +104,13 @@
       "slug": "rainy-night-tabby-cat-ramen-stall",
       "title": {
         "en": "Tabby Cat Ramen Stall on a Rainy Night",
-        "zh": "雨夜虎斑猫拉面摊与黄雨衣小狗"
+        "zh": "雨夜虎斑猫拉面摊与黄雨衣小狗",
+        "zh-TW": "雨夜虎斑貓拉麵攤與黃雨衣小狗"
       },
       "description": {
         "en": "45-second animated short expanded from a single sentence: a tabby cat serves steaming ramen to a tired dog in a yellow raincoat.",
-        "zh": "仅靠一句话提示词一次生成 45 秒温情动画：雨夜里虎斑猫为穿黄雨衣的疲惫小狗端上热气腾腾的拉面。"
+        "zh": "仅靠一句话提示词一次生成 45 秒温情动画：雨夜里虎斑猫为穿黄雨衣的疲惫小狗端上热气腾腾的拉面。",
+        "zh-TW": "僅靠一句話提示詞一次生成 45 秒溫情動畫：雨夜裡虎斑貓為穿黃雨衣的疲憊小狗端上熱氣騰騰的拉麵。"
       },
       "category": "animation",
       "workflowMode": "text-generation",
@@ -182,67 +147,26 @@
       }
     },
     {
-      "slug": "ukiyo-e-ronin-versus-nine-tailed-fox",
-      "title": {
-        "en": "Ukiyo-e Ronin vs. Nine-Tailed Fox",
-        "zh": "浮世绘锦绘月夜浪人斩九尾"
-      },
-      "description": {
-        "en": "45-second vertical Nishiki-e woodblock swordplay film tracking a moonlit duel between a ronin and a nine-tailed fox.",
-        "zh": "45 秒竖屏浮世绘锦绘手绘剑戟动画，靛青配朱砂画风一镜锁到底，讲述浪人月下破九尾金面的传说。"
-      },
-      "category": "fantasy",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
-      "duration": "45s",
-      "aspectRatio": "9:16",
-      "ingredients": [
-        "Text prompt",
-        "Start & end frames"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@MANISH1027512",
-        "url": "https://x.com/MANISH1027512/status/2132761462506663976"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-author-thread",
-      "promptSourceUrls": [
-        "https://x.com/MANISH1027512/status/2132761465056870567"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/MANISH1027512/status/2132761462506663976"
-      ],
-      "prompt": "45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。\n\n始终是原画的浮世绘锦绘，细劲的墨线有刀刻的顿挫，靛青夜色，朱砂桥栏，象牙白狐毛，浅金月亮，纸纤维和云母细金粉。浪花像一簇簇弯曲的白爪，近处看得见每根线。日本剧场动画高密度原画，极端透视，大开大合的动作剪影，快到极点才有一两张手绘拖影，下一张落点清楚，衣袖和发梢迟一拍甩过来。前景栏柱疾掠，中景人物锐利，远处月亮几乎不动。只跟随这一位成年黑发高马尾浪人，靛蓝白鹤纹羽织，米白袴，一线银光。唯一对手是戴金色狐面的成年九尾狐妖，红花白衣，九条白色朱尖长尾，尾尖生蓝焰。地点始终是神社前跨水的朱漆拱桥。空中一轮圆月，桥下有月亮的倒影。\n\n0至3秒。首帧左下浪人向右上腾起，右上狐妖同时俯冲，第一瞬间金面迅速逼近，红花大袖盖过镜头。切桥侧，两道身影在满月前闪电交叉，银色弧光撞开扇面般的狐火，蓝焰骤然向两边溅开。浪人的后摆拍在镜头前，木板一声闷响。\n\n3至10秒。机位几乎贴着桥板倒退，浪人落地滑出数尺，木屑飞过三根桥柱。朱尖白尾一道接一道紧追着他砸下，他侧身疾掠，翻越朱栏，回旋跃上桥心。切桥外大远景，随他转身一道青碧水弧横扫，满屏白尾散成红色纸符。一张纸符飘到水上，却被吸进月亮的倒影，整圈水纹猛地向内收缩，水月复圆，九尾从月中轰然再起！\n\n10至16秒。狐妖乘着白尾贴桥追来。桥外平行高速跟拍全身，浪人踏着朱栏一路疾奔，栏柱在身后逐根炸开。切浪人背后，镜头紧贴白鹤纹，随他从两道交织的白尾间穿出，上方金色狐面迎面压下。突然刹住，白袴和长发继续甩向前。\n\n16至24秒。垂直顶拍，朱桥像一道红线，九条白尾盘成巨大漩涡，依次合拢。靛蓝身影在缝隙里连续两次折返，画出一个尖锐的之字，第二道碧浪拔地成环，白尾顷刻散尽。切侧面，两拍之内水月第二次复圆，九尾从桥下翻上来，一股巨浪将浪人整个推离栏杆！跟着他直落桥下，金面一闪映在水月正中。\n\n24至32秒。极低侧面，浪人触水，借势一路飞掠，连续水花在身后次第炸开。切正面深远全景，朱桥上空白尾隆起成遮天的巨狐轮廓，两点金瞳睁开，蓝焰自尾尖一路燎来，整座桥陷进它的影子。镜头飞快后退，浪人迎着巨影冲去，水里的倒影同时逼近。白浪就要盖过他。\n\n32至36秒。切浪人的眼睛。他的目光突然从上方移到脚下。风声一下抽空。发梢上一滴水坠下。切水面极近景，清清楚楚看见金色狐面悬在圆月倒影里。世界安静，只剩水滴落在金面眉间，发出一声极近的嗒。\n\n36至41秒。水滴接触的一刹那，爆发全片最快的一闪。贴水侧面全身，浪人化作靛蓝长笔触瞬间越过月影。两张凌厉黑白手绘冲击帧，黑纸上一道斜白线，白纸上狐面黑影出现一道裂纹。立即回彩色顶拍，水月分成两个错开的金色半圆。静一瞬，两面巨大的碧蓝水墙才向左右轰然掀起。沿这道开口仰看，天上的月亮依然完整，九尾蓝焰从根到梢齐齐熄灭，红花白衣化作万点飞花，一只雪白的灵狐从金色面具里脱出，轻盈升向右上方月光。\n\n41至45秒。金面翻转着落在朱桥木板上，近景，清脆弹一下。镜头随涌来的水浪迅速拉开，浪人从桥外跃回桥心，青金水弧自左下卷过夜空，围住满月，白狐在右上。飞起的浪花、红梅和衣角仍在运动中，正好抵达尾帧的构图，直接结束。\n\n只有与画面紧密同步的现场音效，空间开阔。风切、纸符振翅、木板受力、潮水倒吸、布料猎猎，滴水后短促锐响，迟到半拍的巨浪轰鸣，最后听清面具碰木与水花散落。无配乐，无说话，无歌唱，无字幕和题字。不出现鲜血、伤口、额外人物。避免写实三维感、幻灯推拉、图像溶变、重复慢动作、大团炫光遮挡人物。",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/video-97168fef3835608d.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/poster-7547a85cad1c947f.webp",
-        "format": "video/webm",
-        "videoBytes": 5708768,
-        "videoSha256": "97168fef3835608da53fbb92fe21a752efec1d59d4f053896c8ad6fe4fd2f96f",
-        "thumbnailBytes": 223384,
-        "thumbnailSha256": "7547a85cad1c947f393cae75db394e1cabaaafc091300b6f32bfa76e0d9f442b",
-        "hasAudio": true
-      }
-    },
-    {
       "slug": "the-last-summoning-cosmic-horror",
       "title": {
         "en": "The Last Summoning — Cosmic Horror",
-        "zh": "《最终召唤》暗黑宇宙恐怖短片"
+        "zh": "《最终召唤》暗黑宇宙恐怖短片",
+        "zh-TW": "《最終召喚》暗黑宇宙恐怖短片"
       },
       "description": {
         "en": "45-second photorealistic dark fantasy and cosmic horror short shot with monumental scale and ARRI Alexa visual grammar.",
-        "zh": "45 秒写实暗黑奇幻与宇宙恐怖短片，超长导演级脚本把控宏大尺度与压迫感视听。"
+        "zh": "45 秒写实暗黑奇幻与宇宙恐怖短片，超长导演级脚本把控宏大尺度与压迫感视听。",
+        "zh-TW": "45 秒寫實暗黑奇幻與宇宙恐怖短片，超長導演級腳本掌控宏大尺度與壓迫感視聽。"
       },
       "category": "horror",
-      "workflowMode": "text-generation",
-      "mode": "text-to-video",
+      "workflowMode": "image-to-video",
+      "mode": "image-to-video",
       "duration": "45s",
       "aspectRatio": "16:9",
       "ingredients": [
-        "Text prompt"
+        "Reference image",
+        "45s dark fantasy script",
+        "Audio cues"
       ],
       "source": {
         "kind": "x",
@@ -271,68 +195,26 @@
       }
     },
     {
-      "slug": "rooftop-superpower-dialogue-scene",
-      "title": {
-        "en": "Rooftop Superpower Dialogue Scene",
-        "zh": "天台俯瞰城市的重情绪对白戏"
-      },
-      "description": {
-        "en": "33-second emotional dialogue scene overlooking a city skyline, testing Kling 4.5 Preview facial acting and vocal timing.",
-        "zh": "33 秒高张力对白戏：男子俯瞰城市倾诉渴望飞翔，红发女孩轻声安慰，展现细腻微表情与对话停顿。"
-      },
-      "category": "dialogue",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
-      "duration": "33s",
-      "aspectRatio": "16:9",
-      "ingredients": [
-        "Text prompt",
-        "Start frame"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@jerrod_lew",
-        "url": "https://x.com/jerrod_lew/status/2131492523864683001"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-author-thread",
-      "promptSourceUrls": [
-        "https://x.com/jerrod_lew/status/2131492544219693225"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/jerrod_lew/status/2131492523864683001"
-      ],
-      "prompt": "A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and says they will come when needed. The girl hovers up into the air and sees a large explosion in the city, she apologies and flies off. Epic action sequence, cutting every second to when she lands to see a group of enemies attacking a building.\nThe fight is desperate, she is losing, she sees s flash of blue energy as her friend appears from the sky and defeatrs the enemies.",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/poster-5fe1e5ac0fdaa528.webp",
-        "format": "video/webm",
-        "videoBytes": 4674663,
-        "videoSha256": "af0aa20ea95bc6b9c8e0b1bb4e1aefb4ba34ab2f193a9b01f92844e0a92d035c",
-        "thumbnailBytes": 47734,
-        "thumbnailSha256": "5fe1e5ac0fdaa528fc35690886fbdcf2c0b0627ec3c6a9fb25683e84dc3468cb",
-        "hasAudio": true
-      }
-    },
-    {
       "slug": "crimson-thunder-theatrical-anime-fight",
       "title": {
         "en": "Crimson Thunder — 2D Anime Fight",
-        "zh": "《猩红雷霆》剧场版 2D 动作打斗"
+        "zh": "《猩红雷霆》剧场版 2D 动作打斗",
+        "zh-TW": "《猩紅雷霆》劇場版 2D 動作打鬥"
       },
       "description": {
         "en": "45-second theatrical Japanese 2D sakuga anime fight sequence with crisp linework, impact frames, and rapid choreography.",
-        "zh": "45 秒日本剧场版水准 2D 手绘作画打斗，凌厉线条、冲击帧与高速动作编排一气呵成。"
+        "zh": "45 秒日本剧场版水准 2D 手绘作画打斗，凌厉线条、冲击帧与高速动作编排一气呵成。",
+        "zh-TW": "45 秒日本劇場版水準 2D 手繪作畫打鬥，凌厲線條、衝擊幀與高速動作編排一氣呵成。"
       },
       "category": "cinematic-action",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
+      "workflowMode": "text-generation",
+      "mode": "text-to-video",
       "duration": "45s",
       "aspectRatio": "16:9",
       "ingredients": [
         "Text prompt",
-        "Start frame"
+        "45s sakuga beat sheet",
+        "Audio cues"
       ],
       "source": {
         "kind": "x",
@@ -364,11 +246,13 @@
       "slug": "north-yorkshire-lifeboat-station-one-take",
       "title": {
         "en": "North Yorkshire Lifeboat Station One-Take",
-        "zh": "北约克郡暴风夜救生站 45 秒一镜到底"
+        "zh": "北约克郡暴风夜救生站 45 秒一镜到底",
+        "zh-TW": "北約克郡暴風夜救生站 45 秒一鏡到底"
       },
       "description": {
         "en": "45-second unbroken handheld continuous shot following a rescue crew launching into a winter gale on the North Yorkshire coast.",
-        "zh": "45 秒零切镜手持一镜到底：跟随北约克郡冬季暴风夜的救生船队从室内冲向惊涛骇浪。"
+        "zh": "45 秒零切镜手持一镜到底：跟随北约克郡冬季暴风夜的救生船队从室内冲向惊涛骇浪。",
+        "zh-TW": "45 秒零切鏡手持一鏡到底：跟隨北約克郡冬季暴風夜的救生船隊從室內衝向驚濤駭浪。"
       },
       "category": "cinematic-story",
       "workflowMode": "text-generation",
@@ -408,11 +292,13 @@
       "slug": "rainy-stone-bridge-wuxia-duel",
       "title": {
         "en": "Rainy Stone Bridge Wuxia Duel",
-        "zh": "暴雨古老石桥中国武侠近身对决"
+        "zh": "暴雨古老石桥中国武侠近身对决",
+        "zh-TW": "暴雨古老石橋中國武俠近身對決"
       },
       "description": {
         "en": "30-second live-action Chinese wuxia duel on a rain-slicked canyon stone bridge with fast-slow shutter contrast and grounded physics.",
-        "zh": "30 秒写实古装武侠生死对决：暴雨深山石桥、摇曳灯笼、强打击感与快慢镜交替的物理写实打戏。"
+        "zh": "30 秒写实古装武侠生死对决：暴雨深山石桥、摇曳灯笼、强打击感与快慢镜交替的物理写实打戏。",
+        "zh-TW": "30 秒寫實古裝武俠生死對決：暴雨深山石橋、搖曳燈籠、強打擊感與快慢鏡交替的物理寫實打戲。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -452,11 +338,13 @@
       "slug": "gothic-bedroom-hand-and-book-monologue",
       "title": {
         "en": "Gothic Bedroom Hand & Book Monologue",
-        "zh": "哥特卧室断手跟随与读书独白"
+        "zh": "哥特卧室断手跟随与读书独白",
+        "zh-TW": "哥德臥室斷手跟隨與讀書獨白"
       },
       "description": {
         "en": "20-second atmospheric gothic suspense scene with tight prompt adherence as a mysterious hand trails a woman reading aloud.",
-        "zh": "20 秒哥特悬疑氛围短片，精准遵循每一步细微动作：神秘之手缓缓跟随并退回，女主翻书念出经典台词。"
+        "zh": "20 秒哥特悬疑氛围短片，精准遵循每一步细微动作：神秘之手缓缓跟随并退回，女主翻书念出经典台词。",
+        "zh-TW": "20 秒哥德懸疑氛圍短片，細緻還原每一步微動作：神秘之手緩緩跟隨並退回，女主翻書念出經典台詞。"
       },
       "category": "horror",
       "workflowMode": "image-to-video",
@@ -497,19 +385,23 @@
       "slug": "enduring-love-and-memory-short-film",
       "title": {
         "en": "Enduring Love & Memory — 45s Short Film",
-        "zh": "关于爱、记忆与善意的 45 秒电影短片"
+        "zh": "关于爱、记忆与善意的 45 秒电影短片",
+        "zh-TW": "關於愛、記憶與善意的 45 秒電影短片"
       },
       "description": {
         "en": "45-second live-action dramatic short film exploring memory, grief, and quiet human kindness across multi-shot emotional beats.",
-        "zh": "45 秒真人电影感情感短片，通过多段精细分镜传递持久的爱、回忆与不期而遇的人间善意。"
+        "zh": "45 秒真人电影感情感短片，通过多段精细分镜传递持久的爱、回忆与不期而遇的人间善意。",
+        "zh-TW": "45 秒真人電影感敘事短片，透過多段精細分鏡傳遞長久相伴的愛、回憶與不期而遇的人間善意。"
       },
       "category": "cinematic-story",
-      "workflowMode": "text-generation",
-      "mode": "text-to-video",
+      "workflowMode": "image-to-video",
+      "mode": "image-to-video",
       "duration": "45s",
       "aspectRatio": "16:9",
       "ingredients": [
-        "Text prompt"
+        "Reference image",
+        "45s live-action short script",
+        "Audio cues"
       ],
       "source": {
         "kind": "x",
@@ -541,11 +433,13 @@
       "slug": "the-last-human-scifi-horror",
       "title": {
         "en": "The Last Human — Sci-Fi Horror",
-        "zh": "《最后的人类》写实科幻恐怖短片"
+        "zh": "《最后的人类》写实科幻恐怖短片",
+        "zh-TW": "《最後的人類》寫實科幻恐怖短片"
       },
       "description": {
         "en": "45-second widescreen 24fps live-action sci-fi horror starting from an exact opening frame with deliberate hard cuts.",
-        "zh": "45 秒 16:9 24fps 真人写实科幻恐怖短片，精准承接首帧画面，以冷峻硬切推进压迫感剧情。"
+        "zh": "45 秒 16:9 24fps 真人写实科幻恐怖短片，精准承接首帧画面，以冷峻硬切推进压迫感剧情。",
+        "zh-TW": "45 秒 16:9 24fps 真人寫實科幻恐怖短片，承接首幀畫面，以冷峻硬切推進壓迫感劇情。"
       },
       "category": "horror",
       "workflowMode": "image-to-video",
@@ -586,11 +480,13 @@
       "slug": "ink-wash-wuxia-fog-hill-style-fight",
       "title": {
         "en": "Ink-Wash Wuxia Martial Arts Fight",
-        "zh": "《雾山五行》风格泼墨武侠 45 秒高燃打斗"
+        "zh": "《雾山五行》风格泼墨武侠 45 秒高燃打斗",
+        "zh-TW": "《霧山五行》風格潑墨武俠 45 秒高燃打鬥"
       },
       "description": {
         "en": "45-second 2D hand-drawn Chinese ink-wash martial arts battle featuring bold dry-brush trails, ink-splatter impact frames, and weapon clashes.",
-        "zh": "45 秒纯二维手绘中国传统水墨武侠动画，粗犷浓墨毛笔轮廓、枯笔飞白拖尾与高燃黑白水墨冲击帧。"
+        "zh": "45 秒纯二维手绘中国传统水墨武侠动画，粗犷浓墨毛笔轮廓、枯笔飞白拖尾与高燃黑白水墨冲击帧。",
+        "zh-TW": "45 秒純二維手繪中國傳統水墨武俠動畫，粗獷濃墨毛筆輪廓、枯筆飛白拖尾與黑白水墨衝擊幀。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -631,11 +527,13 @@
       "slug": "the-painting-that-escaped",
       "title": {
         "en": "The Painting That Escaped",
-        "zh": "《逃出画框的油画》45 秒无声奇幻短片"
+        "zh": "《逃出画框的油画》45 秒无声奇幻短片",
+        "zh-TW": "《逃出畫框的油畫》45 秒無聲奇幻短片"
       },
       "description": {
         "en": "45-second wordless fantasy short transitioning seamlessly from an oil painting on a gallery wall into living reality.",
-        "zh": "45 秒无对白奇幻短片：从画廊里的古典油画一步步走入真实世界，全程单次连贯生成。"
+        "zh": "45 秒无对白奇幻短片：从画廊里的古典油画一步步走入真实世界，全程单次连贯生成。",
+        "zh-TW": "45 秒無對白奇幻短片：從畫廊裡的古典油畫一步步走入真實世界，全程單次連貫生成。"
       },
       "category": "fantasy",
       "workflowMode": "image-to-video",
@@ -676,11 +574,13 @@
       "slug": "rainy-evening-family-dinner-drama",
       "title": {
         "en": "Rainy Evening Family Dinner Drama",
-        "zh": "雨夜餐桌家庭情感对白戏剧"
+        "zh": "雨夜餐桌家庭情感对白戏剧",
+        "zh-TW": "雨夜餐桌家庭情感對白戲劇"
       },
       "description": {
         "en": "45-second photorealistic family dining room drama showcasing multi-character dialogue, listening reactions, and subtle tension.",
-        "zh": "45 秒写实家庭餐桌戏剧冲突，三人多轮自然对白、眼神交流与沉默反应一气呵成。"
+        "zh": "45 秒写实家庭餐桌戏剧冲突，三人多轮自然对白、眼神交流与沉默反应一气呵成。",
+        "zh-TW": "45 秒寫實家庭餐桌戲劇衝突，三人多輪自然對白、眼神交流與沉默反應一氣呵成。"
       },
       "category": "dialogue",
       "workflowMode": "text-generation",
@@ -703,7 +603,7 @@
       "modelEvidenceUrls": [
         "https://x.com/LudovicCreator/status/2132188893336183266"
       ],
-      "prompt": "[Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white tablecloth, a roast chicken, vegetables and a bottle of red wine, two lit candles, a low warm pendant lamp above the table, rain streaming down a dark window in the background, family photos on the wall. Warm amber light on the faces, deep soft shadows. Multiple shots with hard cuts. Clear lip sync. No music, no text on screen, no subtitles.\n\n[Characters]\nMARTIN, THE FATHER: a man around sixty, short grey hair, a neat grey beard, reading glasses on a cord around his neck, wearing a dark green knitted sweater over a collared shirt. Quiet, restrained, hiding his pain. He sits at the LEFT end of the table.\nRUTH, THE MOTHER: a woman in her late fifties, shoulder-length silver-blonde hair, small pearl earrings, wearing a soft burgundy cardigan. Calm, determined, sad but sure. She sits at the RIGHT end of the table, facing Martin.\nLEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a light blue shirt with rolled-up sleeves. Warm, relaxed at first, then lost. He sits in the middle of the long side of the table, facing the camera, between his parents.\n\n[Spatial layout, fixed] The table is long and horizontal in the frame. Martin at the left end, looking frame right. Ruth at the right end, looking frame left. Leo in the middle, behind the table, facing the camera, turning his head left to his father and right to his mother. The window with the rain is behind Leo. The camera always stays on the front side of the table. Nobody changes seats. Exactly three people in the room.\n\n[0–5s] Wide shot, slightly high: the three of them at dinner, warm candlelight, rain on the window. Martin and Leo eat; cutlery clinks softly. Ruth has not touched her plate; she turns her wine glass slowly.\n\n[5–9s] Medium close-up of Leo, 85mm. He notices his mother's plate and says lightly, with a small smile, in English: \"Mom, you've barely touched your food.\"\n\n[9–14s] Medium close-up of Ruth, 85mm. She puts down her glass, takes a breath, looks at Leo, then at Martin, and says, in English: \"Leo… your father and I have something to tell you.\"\n\n[14–18s] Medium close-up of Martin, 85mm. He slowly puts down his fork, without looking up, and says quietly, in English: \"Ruth. Not tonight.\"\n\n[18–24s] Close-up of Ruth. She looks straight at Martin and says calmly, in English: \"If not tonight, then never.\" A long beat. She turns to her son: \"I'm leaving.\"\n\n[24–28s] Close-up of Leo. His smile fades. He looks from one parent to the other, confused, and says, in English: \"Leaving… what? Leaving where?\"\n\n[28–33s] Close-up of Ruth. Her eyes fill with tears, but her voice stays soft, in English: \"Leaving him, sweetheart.\"\n\n[33–37s] Close-up of Leo. He slowly turns his head toward his father and says, almost pleading, in English: \"Dad? Say something.\"\n\n[37–43s] Close-up of Martin. He finally looks up, his eyes wet behind a tired smile, and says very quietly, in English: \"I've known for a year. I just hoped she'd change her mind.\"\n\n[43–45s] Wide shot, same as the opening but from a slightly lower angle: the three of them sit in total silence, Leo between his parents, frozen. A candle flame trembles. Rain on the window. Hold.\n\n[Camera] Intimate, restrained family drama coverage: a wide establishing shot, then medium close-ups and close-ups with an 85mm lens, each character always filmed from the front side of the table, slight slow push-ins on the emotional lines, shallow depth of field with soft candle bokeh. A new angle for each shot. Eyelines always consistent: Martin looks right, Ruth looks left, Leo turns between them.\n\n[Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.\n\n[Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.\n\n2/2",
+      "prompt": "[Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white tablecloth, a roast chicken, vegetables and a bottle of red wine, two lit candles, a low warm pendant lamp above the table, rain streaming down a dark window in the background, family photos on the wall. Warm amber light on the faces, deep soft shadows. Multiple shots with hard cuts. Clear lip sync. No music, no text on screen, no subtitles.\n\n[Characters]\nMARTIN, THE FATHER: a man around sixty, short grey hair, a neat grey beard, reading glasses on a cord around his neck, wearing a dark green knitted sweater over a collared shirt. Quiet, restrained, hiding his pain. He sits at the LEFT end of the table.\nRUTH, THE MOTHER: a woman in her late fifties, shoulder-length silver-blonde hair, small pearl earrings, wearing a soft burgundy cardigan. Calm, determined, sad but sure. She sits at the RIGHT end of the table, facing Martin.\nLEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a light blue shirt with rolled-up sleeves. Warm, relaxed at first, then lost. He sits in the middle of the long side of the table, facing the camera, between his parents.\n\n[Spatial layout, fixed] The table is long and horizontal in the frame. Martin at the left end, looking frame right. Ruth at the right end, looking frame left. Leo in the middle, behind the table, facing the camera, turning his head left to his father and right to his mother. The window with the rain is behind Leo. The camera always stays on the front side of the table. Nobody changes seats. Exactly three people in the room.\n\n[0–5s] Wide shot, slightly high: the three of them at dinner, warm candlelight, rain on the window. Martin and Leo eat; cutlery clinks softly. Ruth has not touched her plate; she turns her wine glass slowly.\n\n[5–9s] Medium close-up of Leo, 85mm. He notices his mother's plate and says lightly, with a small smile, in English: \"Mom, you've barely touched your food.\"\n\n[9–14s] Medium close-up of Ruth, 85mm. She puts down her glass, takes a breath, looks at Leo, then at Martin, and says, in English: \"Leo… your father and I have something to tell you.\"\n\n[14–18s] Medium close-up of Martin, 85mm. He slowly puts down his fork, without looking up, and says quietly, in English: \"Ruth. Not tonight.\"\n\n[18–24s] Close-up of Ruth. She looks straight at Martin and says calmly, in English: \"If not tonight, then never.\" A long beat. She turns to her son: \"I'm leaving.\"\n\n[24–28s] Close-up of Leo. His smile fades. He looks from one parent to the other, confused, and says, in English: \"Leaving… what? Leaving where?\"\n\n[28–33s] Close-up of Ruth. Her eyes fill with tears, but her voice stays soft, in English: \"Leaving him, sweetheart.\"\n\n[33–37s] Close-up of Leo. He slowly turns his head toward his father and says, almost pleading, in English: \"Dad? Say something.\"\n\n[37–43s] Close-up of Martin. He finally looks up, his eyes wet behind a tired smile, and says very quietly, in English: \"I've known for a year. I just hoped she'd change her mind.\"\n\n[43–45s] Wide shot, same as the opening but from a slightly lower angle: the three of them sit in total silence, Leo between his parents, frozen. A candle flame trembles. Rain on the window. Hold.\n\n[Camera] Intimate, restrained family drama coverage: a wide establishing shot, then medium close-ups and close-ups with an 85mm lens, each character always filmed from the front side of the table, slight slow push-ins on the emotional lines, shallow depth of field with soft candle bokeh. A new angle for each shot. Eyelines always consistent: Martin looks right, Ruth looks left, Leo turns between them.\n\n[Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.\n\n[Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.",
       "rightsStatus": "source-attributed; redistribution-rights-not-verified",
       "media": {
         "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm",
@@ -720,11 +620,13 @@
       "slug": "late-for-school-comedy-anime-short",
       "title": {
         "en": "Late for School — Comedy Anime Short",
-        "zh": "《上学迟到》45 秒日系校园喜剧动画"
+        "zh": "《上学迟到》45 秒日系校园喜剧动画",
+        "zh-TW": "《上學遲到》45 秒日系校園喜劇動畫"
       },
       "description": {
         "en": "45-second hand-drawn Japanese comedy anime sprint to school with vibrant colors, expressive slapstick timing, and pure text-to-video generation.",
-        "zh": "45 秒纯文生视频日系校园喜剧动画，明快色彩与夸张肢体喜剧节奏全程高能。"
+        "zh": "45 秒纯文生视频日系校园喜剧动画，明快色彩与夸张肢体喜剧节奏全程高能。",
+        "zh-TW": "45 秒純文生影片日系校園喜劇動畫，明快色彩與誇張肢體喜劇節奏全程連貫。"
       },
       "category": "comedy",
       "workflowMode": "text-generation",
@@ -764,11 +666,13 @@
       "slug": "cel-shaded-aerial-anime-combat",
       "title": {
         "en": "Cel-Shaded 2D Aerial Anime Combat",
-        "zh": "纯 2D 赛璐珞剧场版 45 秒空中激战"
+        "zh": "纯 2D 赛璐珞剧场版 45 秒空中激战",
+        "zh-TW": "純 2D 賽璐珞劇場版 45 秒空中激戰"
       },
       "description": {
         "en": "45-second continuous 24fps hand-drawn 2D cel anime aerial combat sequence with expressive smear frames and flying debris.",
-        "zh": "45 秒连续 24fps 纯 2D 赛璐珞手绘空中激战，双层哑光阴影、残影帧与透视飞石碎屑张力十足。"
+        "zh": "45 秒连续 24fps 纯 2D 赛璐珞手绘空中激战，双层哑光阴影、残影帧与透视飞石碎屑张力十足。",
+        "zh-TW": "45 秒連續 24fps 純 2D 賽璐珞手繪空中激戰，雙層霧面陰影、殘影幀與透視飛石碎屑張力十足。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -808,11 +712,13 @@
       "slug": "neon-tokyo-vintage-muscle-car-chase",
       "title": {
         "en": "Neon Tokyo Muscle Car Night Chase",
-        "zh": "东京霓虹夜街红色老爷车 45 秒追逐"
+        "zh": "东京霓虹夜街红色老爷车 45 秒追逐",
+        "zh-TW": "東京霓虹夜街紅色老爺車 45 秒追逐"
       },
       "description": {
         "en": "45-second unbroken single-shot chase following a red vintage muscle car drifting past police through neon-lit Tokyo streets.",
-        "zh": "45 秒无切镜长镜头：红色复古肌肉车在东京霓虹雨夜漂移甩尾，镜头从路面直拉屋顶再俯冲车窗。"
+        "zh": "45 秒无切镜长镜头：红色复古肌肉车在东京霓虹雨夜漂移甩尾，镜头从路面直拉屋顶再俯冲车窗。",
+        "zh-TW": "45 秒無切鏡長鏡頭：紅色復古肌肉車在東京霓虹雨夜甩尾漂移，鏡頭從路面拉升至屋頂再俯衝車窗。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -852,11 +758,13 @@
       "slug": "the-golden-lane-bowling-alley-short",
       "title": {
         "en": "The Golden Lane — 24-Shot Bowling Story",
-        "zh": "《黄金球道》24 镜头保龄球馆短片"
+        "zh": "《黄金球道》24 镜头保龄球馆短片",
+        "zh-TW": "《黃金球道》24 鏡頭保齡球館短片"
       },
       "description": {
         "en": "45-second multi-shot narrative set in a stylized bowling alley directed from a single opening frame across 24 timed beats.",
-        "zh": "由单张首帧延展出的 24 镜保龄球馆故事短片，角色与复古场景在高频剪辑中保持高度一致。"
+        "zh": "由单张首帧延展出的 24 镜保龄球馆故事短片，角色与复古场景在高频剪辑中保持高度一致。",
+        "zh-TW": "由單張首幀延展出的 24 鏡保齡球館故事短片，角色與復古場景在密集剪輯中保持一致。"
       },
       "category": "cinematic-story",
       "workflowMode": "image-to-video",
@@ -897,11 +805,13 @@
       "slug": "japanese-dark-fantasy-anime-sequence",
       "title": {
         "en": "Theatrical Dark Fantasy Anime Sequence",
-        "zh": "30 秒日系剧场版暗黑奇幻动画"
+        "zh": "30 秒日系剧场版暗黑奇幻动画",
+        "zh-TW": "30 秒日系劇場版暗黑奇幻動畫"
       },
       "description": {
         "en": "30-second original Japanese theatrical dark fantasy anime sequence with atmospheric lighting and hand-drawn feature polish.",
-        "zh": "30 秒原创日本剧场版暗黑奇幻动画片段，兼具电影级光影构图与精致手绘质感。"
+        "zh": "30 秒原创日本剧场版暗黑奇幻动画片段，兼具电影级光影构图与精致手绘质感。",
+        "zh-TW": "30 秒原創日本劇場版暗黑奇幻動畫片段，兼具電影級光影構圖與細緻手繪質感。"
       },
       "category": "fantasy",
       "workflowMode": "text-generation",
@@ -942,11 +852,13 @@
       "slug": "vertical-mma-octagon-sports-anime",
       "title": {
         "en": "Vertical MMA Octagon Sports Anime",
-        "zh": "9:16 竖屏八角笼综合格斗剧画动画"
+        "zh": "9:16 竖屏八角笼综合格斗剧画动画",
+        "zh-TW": "9:16 豎屏八角籠綜合格鬥劇畫動畫"
       },
       "description": {
         "en": "45-second vertical 9:16 gekiga sports anime MMA bout with wide-angle close-up strikes, dodges, and crisp grappling transitions.",
-        "zh": "45 秒 9:16 竖屏彩色剧画风 MMA 综合格斗赛，贴近拳脚的广角镜头展现闪避、格挡与凌厉反击。"
+        "zh": "45 秒 9:16 竖屏彩色剧画风 MMA 综合格斗赛，贴近拳脚的广角镜头展现闪避、格挡与凌厉反击。",
+        "zh-TW": "45 秒 9:16 豎屏彩色劇畫風 MMA 綜合格鬥賽，貼近拳腳的廣角鏡頭呈現閃避、格擋與凌厲反擊。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -987,11 +899,13 @@
       "slug": "early-2000s-seinen-woman-in-red",
       "title": {
         "en": "Early-2000s Seinen Editorial — Woman in Red",
-        "zh": "千禧年青年向红衣女郎风格短片"
+        "zh": "千禧年青年向红衣女郎风格短片",
+        "zh-TW": "千禧年青年向紅衣女郎風格短片"
       },
       "description": {
         "en": "45-second graphic widescreen editorial film styled after early-2000s Japanese seinen animation with bold framing and red palette.",
-        "zh": "45 秒千禧年初日系青年漫画审美视觉短片，高对比构图与凌厉红黑视觉语言极具风格化表现力。"
+        "zh": "45 秒千禧年初日系青年漫画审美视觉短片，高对比构图与凌厉红黑视觉语言极具风格化表现力。",
+        "zh-TW": "45 秒千禧年初日系青年漫畫審美視覺短片，高對比構圖與鮮明紅黑視覺語言極具風格化張力。"
       },
       "category": "brand-film",
       "workflowMode": "image-to-video",
@@ -1032,11 +946,13 @@
       "slug": "final-second-basketball-anime-climax",
       "title": {
         "en": "Final Second — Hand-Drawn Basketball Climax",
-        "zh": "《终场一秒》手绘篮球决赛最后两回合"
+        "zh": "《终场一秒》手绘篮球决赛最后两回合",
+        "zh-TW": "《終場一秒》手繪籃球決賽最後兩回合"
       },
       "description": {
         "en": "42-second hand-drawn Japanese basketball anime climax following two final possessions, a poster dunk, and a buzzer-beater comeback.",
-        "zh": "42 秒日系二维手绘篮球动画电影高潮：完整呈现决赛最后两次攻防、迎面暴扣与绝地反击。"
+        "zh": "42 秒日系二维手绘篮球动画电影高潮：完整呈现决赛最后两次攻防、迎面暴扣与绝地反击。",
+        "zh-TW": "42 秒日系二維手繪籃球動畫電影高潮：完整呈現決賽最後兩次攻防、迎面暴扣與絕殺反擊。"
       },
       "category": "animation",
       "workflowMode": "text-generation",
@@ -1059,7 +975,7 @@
       "modelEvidenceUrls": [
         "https://x.com/berryxia/status/2132706147828384061"
       ],
-      "prompt": "原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。\n\n认清两人。主角深青队5号，精悍敏捷的年轻成年男性，暖棕色皮肤，黑色短卷发，橙色细发带，琥珀色眼睛，深石青无袖篮球服配白色5号，右腕白色护腕，橙鞋。对手白队11号，身材高挑强壮，铂金色短寸发，白色球衣和短裤带藏青侧条，黑鞋。主角的橙发带和对手的浅色寸头是每个景别中的辨识标记。队服、体格、脸型全片保持。爆满的室内球馆，暗墨绿色看台、冷白炽烈的成排顶灯、蜂蜜金色枫木地板映着奔跑的球鞋。红色铁圈，白色绳网，透明篮板。世界有真实空间纵深。\n\n作画要求：顶级二维赛璐璐运动番剧场版，清爽锐利的手绘线条随动作变粗、断裂，肌肉阴影为利落色块，皮肤汗水细亮，背景手绘厚涂。动作要极度夸张而且有重量，低至鞋底的12毫米超广角，近大远小，手掌和鞋底几乎击穿画面。贴着球旋转的高速跟拍，急甩镜，强透视短缩，离轴倾斜再甩回水平。用手绘拉伸帧、残影、干刷速度线表现极速，爆发前用极慢的瞬间，爆发时数帧跨过全画幅。不要连续匀速滑行。匹配动作硬切，近景爆发后给一次全景讲清方向。用橙球本身遮住镜头转场。画面重心放中央及偏左，右上角留给暗看台。下面按时间推进，不显示文字。\n\n第一回合，白队从画面右向左进攻。\n0–4秒。开场镜头从篮筐内向下俯看，猛地升高拉出斜俯球场全景。白队外线横传，摄影机像被传出的橙球带走，俯冲到球旁，穿过两名奔跑球员的肩膀之间。铂金短寸的白11迎面单手抓住来球，压低身体，深青5号横移封他。\n4–9秒。白11视角，防守人的双臂像两扇门压过来。极低变向晃肩，贴地鱼眼拍黑鞋急停摩擦木地板，橙球在镜头前重砸反弹。切场边长焦，白11贴着5号外肩挤过去，5号猛回身追，二人向左侧篮架飞奔，地面反光拉成长条。\n9–14秒。白11收球，两大步踏地，右臂把球拉到脑后，5号奋起追帽。超低位从两人之间向上急摇，镜头绕空中两个人转过约90度，人物张成弓形，天花板旋转倾斜。切橙发带下咬紧牙关的眼神，再切5号伸到极致的指尖，从球的黑色沟线旁擦空，差一厘米。白11一记单手重扣从上往下灌穿篮圈！背景瞬间炸成白底粗黑墨线。回全彩，白网被球扯下，篮圈轰鸣颤动。\n14–18秒。篮球落地弹起，白队欢呼退防，主角双脚屈膝落地，摊开刚才没碰到球的手，汗滴砸在手心。极近推到他突然抬起的眼睛。声场从欢呼收成一声心跳。深青队友迅速捡球退到底线外发球，5号双手接球转身，明确转换进攻方向。\n\n第二回合，深青队从画面左向右反攻，最后一次进攻。\n18–24秒。5号接发球后全力加速，场边横移跟拍他的全身冲过中线。右手高速运球，球从镜头上方飞过，摄影机像贴在地板上倒退，橙鞋跨过镜头。突然切正上方俯拍，防守阵形夹击合拢。主角低身把一记长击地传球送给右侧翼的深青队友，球从两名防守者中间弹地穿出。摄影机紧追旋转的橙球，甩向队友掌心。\n24–29秒。主角无球折返跑甩开追兵，在右侧三分弧顶外接到队友回传。第一人称双手接球，球从屏幕四周退下，面前正是第一回合的白11，张开手臂扑上来。切两人侧面全景让观众看清他们在三分线外，篮圈在远处。场馆急促的脚步和呼吸声逐渐压住观众。\n29–34秒。5号假装向右突，右手把球狠狠压向地面，贴地急刹，防守者向前扑。突然，主角后撤一大步，白色三分弧线清楚地留在双脚前方。橙色鞋底直冲镜头，背景被撕成橙黑色的水平干刷线。硬切眼睛特写，瞳孔里出现远处篮圈，汗珠悬空。双膝下沉蓄力，双脚垂直拔起。镜头紧贴腰侧飞升至肩头，绕到投篮球员身后，越过他的右肩看向篮筐。\n34–36秒。极近慢动作：左手离开球侧，右手手腕压下，食指中指拨动篮球，球带后旋离开指尖。白11的封盖手从画面下方骤然升起，恰好晚了一厘米！插入极短的纯黑底锐利白色手指剪影和放射墨线，橙球保持彩色。球已经离手，篮板边缘才亮起红色终场灯，刺耳终场长鸣响起。此后没有人再触碰空中的球。\n36–39秒。先从球背后掠过顶灯，看见球沿高抛物线飞向远处的篮圈。切底线广角，运动员还保持压腕姿势，满场屏息。突然切到篮圈正下方向上看，橙球从上方急速坠入，干净穿过白网中心，网绳抽紧成锥形，球快速放大扑满镜头。明确投进，绝杀成立！\n39–42秒。切回主角举着右手落定，身后替补席一整排人几乎同时跳起，他愣半拍，猛地握拳仰天怒吼，队友从画面两侧冲来抱住他，镜头快速拉开，沸腾的全场收尾。让庆祝完整落在结尾。\n\n声音随运动同步：球鞋吱声、呼吸、砰砰运球、铁圈震响。第一回合扣篮时一阵短欢呼；第二回合最后出手前声音突然抽空，离手后终场蜂鸣，穿网清脆一响随后整场爆发。不要对白、解说、旁白或歌词。精准手球接触与自然重力，篮球不能穿透球员与篮板。只画球衣号码，不出现标题、字幕、额外文字、画外记分图层或水印。无真人感、无三维塑料感、无漫画分屏，避免重复回放。\n使用V7 生成一版出来",
+      "prompt": "原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。\n\n认清两人。主角深青队5号，精悍敏捷的年轻成年男性，暖棕色皮肤，黑色短卷发，橙色细发带，琥珀色眼睛，深石青无袖篮球服配白色5号，右腕白色护腕，橙鞋。对手白队11号，身材高挑强壮，铂金色短寸发，白色球衣和短裤带藏青侧条，黑鞋。主角的橙发带和对手的浅色寸头是每个景别中的辨识标记。队服、体格、脸型全片保持。爆满的室内球馆，暗墨绿色看台、冷白炽烈的成排顶灯、蜂蜜金色枫木地板映着奔跑的球鞋。红色铁圈，白色绳网，透明篮板。世界有真实空间纵深。\n\n作画要求：顶级二维赛璐璐运动番剧场版，清爽锐利的手绘线条随动作变粗、断裂，肌肉阴影为利落色块，皮肤汗水细亮，背景手绘厚涂。动作要极度夸张而且有重量，低至鞋底的12毫米超广角，近大远小，手掌和鞋底几乎击穿画面。贴着球旋转的高速跟拍，急甩镜，强透视短缩，离轴倾斜再甩回水平。用手绘拉伸帧、残影、干刷速度线表现极速，爆发前用极慢的瞬间，爆发时数帧跨过全画幅。不要连续匀速滑行。匹配动作硬切，近景爆发后给一次全景讲清方向。用橙球本身遮住镜头转场。画面重心放中央及偏左，右上角留给暗看台。下面按时间推进，不显示文字。\n\n第一回合，白队从画面右向左进攻。\n0–4秒。开场镜头从篮筐内向下俯看，猛地升高拉出斜俯球场全景。白队外线横传，摄影机像被传出的橙球带走，俯冲到球旁，穿过两名奔跑球员的肩膀之间。铂金短寸的白11迎面单手抓住来球，压低身体，深青5号横移封他。\n4–9秒。白11视角，防守人的双臂像两扇门压过来。极低变向晃肩，贴地鱼眼拍黑鞋急停摩擦木地板，橙球在镜头前重砸反弹。切场边长焦，白11贴着5号外肩挤过去，5号猛回身追，二人向左侧篮架飞奔，地面反光拉成长条。\n9–14秒。白11收球，两大步踏地，右臂把球拉到脑后，5号奋起追帽。超低位从两人之间向上急摇，镜头绕空中两个人转过约90度，人物张成弓形，天花板旋转倾斜。切橙发带下咬紧牙关的眼神，再切5号伸到极致的指尖，从球的黑色沟线旁擦空，差一厘米。白11一记单手重扣从上往下灌穿篮圈！背景瞬间炸成白底粗黑墨线。回全彩，白网被球扯下，篮圈轰鸣颤动。\n14–18秒。篮球落地弹起，白队欢呼退防，主角双脚屈膝落地，摊开刚才没碰到球的手，汗滴砸在手心。极近推到他突然抬起的眼睛。声场从欢呼收成一声心跳。深青队友迅速捡球退到底线外发球，5号双手接球转身，明确转换进攻方向。\n\n第二回合，深青队从画面左向右反攻，最后一次进攻。\n18–24秒。5号接发球后全力加速，场边横移跟拍他的全身冲过中线。右手高速运球，球从镜头上方飞过，摄影机像贴在地板上倒退，橙鞋跨过镜头。突然切正上方俯拍，防守阵形夹击合拢。主角低身把一记长击地传球送给右侧翼的深青队友，球从两名防守者中间弹地穿出。摄影机紧追旋转的橙球，甩向队友掌心。\n24–29秒。主角无球折返跑甩开追兵，在右侧三分弧顶外接到队友回传。第一人称双手接球，球从屏幕四周退下，面前正是第一回合的白11，张开手臂扑上来。切两人侧面全景让观众看清他们在三分线外，篮圈在远处。场馆急促的脚步和呼吸声逐渐压住观众。\n29–34秒。5号假装向右突，右手把球狠狠压向地面，贴地急刹，防守者向前扑。突然，主角后撤一大步，白色三分弧线清楚地留在双脚前方。橙色鞋底直冲镜头，背景被撕成橙黑色的水平干刷线。硬切眼睛特写，瞳孔里出现远处篮圈，汗珠悬空。双膝下沉蓄力，双脚垂直拔起。镜头紧贴腰侧飞升至肩头，绕到投篮球员身后，越过他的右肩看向篮筐。\n34–36秒。极近慢动作：左手离开球侧，右手手腕压下，食指中指拨动篮球，球带后旋离开指尖。白11的封盖手从画面下方骤然升起，恰好晚了一厘米！插入极短的纯黑底锐利白色手指剪影和放射墨线，橙球保持彩色。球已经离手，篮板边缘才亮起红色终场灯，刺耳终场长鸣响起。此后没有人再触碰空中的球。\n36–39秒。先从球背后掠过顶灯，看见球沿高抛物线飞向远处的篮圈。切底线广角，运动员还保持压腕姿势，满场屏息。突然切到篮圈正下方向上看，橙球从上方急速坠入，干净穿过白网中心，网绳抽紧成锥形，球快速放大扑满镜头。明确投进，绝杀成立！\n39–42秒。切回主角举着右手落定，身后替补席一整排人几乎同时跳起，他愣半拍，猛地握拳仰天怒吼，队友从画面两侧冲来抱住他，镜头快速拉开，沸腾的全场收尾。让庆祝完整落在结尾。\n\n声音随运动同步：球鞋吱声、呼吸、砰砰运球、铁圈震响。第一回合扣篮时一阵短欢呼；第二回合最后出手前声音突然抽空，离手后终场蜂鸣，穿网清脆一响随后整场爆发。不要对白、解说、旁白或歌词。精准手球接触与自然重力，篮球不能穿透球员与篮板。只画球衣号码，不出现标题、字幕、额外文字、画外记分图层或水印。无真人感、无三维塑料感、无漫画分屏，避免重复回放。",
       "rightsStatus": "source-attributed; redistribution-rights-not-verified",
       "media": {
         "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/video-42cd1afd13cb1834.webm",
@@ -1073,59 +989,16 @@
       }
     },
     {
-      "slug": "chongqing-near-future-action-chase",
-      "title": {
-        "en": "Chongqing Near-Future Action Chase",
-        "zh": "重庆近未来赛博立体都市 45 秒追逐战"
-      },
-      "description": {
-        "en": "45-second photoreal 24fps near-future action chase weaving through Chongqing's multi-level neon streets and elevated walkways.",
-        "zh": "45 秒 24fps 电影级写实近未来追逐戏，穿梭于重庆立体高架、霓虹梯坎与雨雾街巷。"
-      },
-      "category": "cinematic-action",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
-      "duration": "45s",
-      "aspectRatio": "16:9",
-      "ingredients": [
-        "Text prompt",
-        "Start frame"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@steftranquillin",
-        "url": "https://x.com/steftranquillin/status/2131425184020099537"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-author-thread",
-      "promptSourceUrls": [
-        "https://x.com/steftranquillin/status/2131425187681755521"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/steftranquillin/status/2131425184020099537"
-      ],
-      "prompt": "High-octane near-future action chase in Chongqing, 45 seconds, 16:9, 24 fps, photoreal cinematic look.\nSTART FRAME\n• The start frame is the exact opening image of the video. Begin precisely on it: same framing, same pose, same light.\n• It defines the protagonist (face, hair, build, dark worn jacket, grey shirt, dark trousers, boots) and the world: Chongqing's dense vertical city with stacked towers, steel footbridges, scaffolding, stairways, crowded street-food stalls, wet ground, warm hazy golden backlight cutting through smoke and dust. Keep his identity and this light, palette and texture throughout.\nWORLD\n• Same Chongqing as the start frame, set only a few years from now. It is essentially the real city: worn concrete, rusty railings, tangled cables, laundry, steam from food stalls, a few warm neon signs like in the start frame. The future shows only through rare, discreet details: a small delivery drone passing between buildings, a thin LED strip on a stall, a compact holographic menu floating above one food counter.\n• The streets, alleys and market are packed with people: vendors, shoppers, delivery riders, kids, elderly locals. The crowd reacts to every action: screaming, scattering, ducking behind stalls, filming on phones.\nTHE ASSAILANTS (six, each visually distinct, with realistic, understated augmentations)\n• Assailant 1: a matte steel-and-carbon prosthetic right arm, partly hidden under a rolled-up sleeve, heavier than a normal arm.\n• Assailant 2: wiry and fast, a small red optical lens replacing one eye, reinforced leg braces for powerful jumps.\n• Assailants 3 and 4: twins in plain dark streetwear, thin faint lines of light under the skin of their forearms and jaw, barely visible.\n• Assailant 5: a short retractable metal blade sliding out of a compact housing on his forearm.\n• Assailant 6: the biggest, matte metal plating at the back of his neck under his collar, with a small port glowing faintly.\nSHOTS\n• [0–4 s] From the start frame: low-angle handheld shot, the protagonist sprinting down the alley toward camera, panting, eyes wide. The camera runs backward in front of him, shaking hard. Behind him, the crowd is shoved aside as the six assailants burst through.\n• [4–8 s] Snap pan as he cuts into the crowded market. He vaults over a fruit stall; crates, oranges and plastic stools fly. Camera tilted low at ground level as fruit rolls past the lens. People scream and scatter.\n• [8–13 s] FIGHT 1. Assailant 1 corners him between two stalls and swings the prosthetic fist; the protagonist ducks and the fist smashes a stall table in half in a burst of splinters. He answers with an elbow to the jaw, a knee to the ribs and a low sweep, slamming him down onto a stack of plastic stools. Assailant 1 stays down.\n• [13–17 s] He sprints into a narrow alley hung with laundry and steam. Assailant 2 drops from the scaffolding above and lands a flying kick to his chest. The protagonist crashes into a metal shutter with a heavy clang. Top-down angle from the scaffolding, then a crash-in to his face: split lip, gasping.\n• [17–22 s] FIGHT 2. Fast exchange of martial-arts strikes, blocks and kicks. He takes a hard punch to the face, staggers, then rips a loose steel pipe from the scaffolding, blocks a kick with it and spins into a heel kick that sends Assailant 2 through a hanging tarp. Down.\n• [22–29 s] FIGHT 3 AND 4, THE TWO-ON-ONE ALLEY. In a very narrow alley, Assailant 3 blocks the front and Assailant 4 the back. He is trapped between them. He yanks down a rack of drying laundry onto Assailant 3, blinding him, then runs up the wall and kicks off it into Assailant 4. As both charge at once, he drops flat at the last instant: Assailant 3's punch lands full in Assailant 4's face. He springs up and smashes their heads together. The faint lines under their skin flicker out as they collapse on top of each other. Camera tight and claustrophobic, the walls brushing the lens.\n• [29–35 s] FIGHT 5. Back out in the crowded market street. Assailant 5 slides out his forearm blade and slashes. The protagonist grabs a large steel wok from a food stall and uses it as a shield: sparks fly off the metal on each strike. He bashes the wok into Assailant 5's head with a loud gong, then shoulder-charges him through a tower of stacked crates. Down.\n• [35–41 s] FIGHT 6. Assailant 6 grabs him by the throat from behind and lifts him off the ground, then slams him onto the hood of a parked delivery tricycle. The protagonist, choking, gropes for a dangling live electrical cable above the stall and jams it into the port at the back of Assailant 6's neck. A burst of electric sparks; the giant convulses and crashes to the ground like a falling tree.\n• [41–45 s] Low-angle handheld shot circling slowly around the protagonist as he stands in the middle of the market, chest heaving, bruised, wiping his split lip with the back of his hand. The crowd stares from behind the stalls in silence. All six assailants lie scattered on the ground. He turns and limps away into the golden haze.\nCAMERA\n• Shoulder-mounted handheld throughout, very aggressive and very shaky: snap pans, crash zooms, the camera running with the action and getting hit by debris.\n• Bold, dynamic angles: ground-level shots with objects flying past the lens, steep low angles under the punches, top-down shots from scaffolding, dutch tilts, tight shots through foreground crowds and stall frames.\n• Despite the shake, each key strike and each assailant's fall stays readable in frame. Fast cuts between angles, no slow motion.\nAUDIO\n• No music.\n• Heavy, physical sound design: bone-crunching punches and kicks, the dull metallic thud of the prosthetic arm, a faint mechanical whir from the augmentations, electric crackle and sparks, wood splintering, crates collapsing, the wok gong.\n• The protagonist's ragged breathing and grunts; the assailants' snarls.\n• Dense city ambience: crowd screams, vendors shouting in unintelligible Mandarin, scooter horns, a delivery drone passing once, water dripping, steam hissing, footsteps splashing on wet ground.\nCONSTRAINTS\n• Keep the protagonist's face and outfit consistent with the start frame in every shot; keep each assailant's augmentation consistent from his first appearance to his fall.\n• Stay close to the real Chongqing look of the start frame: warm golden haze, concrete and rust. Do not turn it into heavy cyberpunk: no neon overload, no giant holograms, no blue-purple sci-fi palette, no glowing chrome bodies.\n• No gore, no blood spray, no severed limbs: impact is shown through sparks, debris and a split lip only.\n• No readable text, logos, subtitles or watermarks anywhere; signs show only abstract shapes. No garbled characters.\n• No music, no slow motion, no morphing bodies, no extra limbs, no warping hands during the fights.",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/video-120b40e320de662f.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/poster-63447b476eb94833.webp",
-        "format": "video/webm",
-        "videoBytes": 4871944,
-        "videoSha256": "120b40e320de662fa0e4f7838ff7cb0b7debca0b99b443f00d2f57df57e3fd80",
-        "thumbnailBytes": 57118,
-        "thumbnailSha256": "63447b476eb94833bd14250613690e947ce3c8565e49e24d56304ef558f67285",
-        "hasAudio": true
-      }
-    },
-    {
       "slug": "chinese-mythology-jiang-ziya-aerial-battle",
       "title": {
         "en": "Chinese Mythology — Jiang Ziya Final Battle",
-        "zh": "9:16 竖屏中国神话姜子牙高燃决战"
+        "zh": "9:16 竖屏中国神话姜子牙高燃决战",
+        "zh-TW": "9:16 豎屏中國神話姜子牙高燃決戰"
       },
       "description": {
         "en": "42-second vertical Chinese mythological animated battle keeping four characters and spirit beasts locked across rapid multi-angle cuts.",
-        "zh": "42 秒 9:16 竖屏中国神话动画终极决战，首尾帧锁定四位角色与神兽，第一帧零前戏即刻炸开高燃多机位对轰。"
+        "zh": "42 秒 9:16 竖屏中国神话动画终极决战，首尾帧锁定四位角色与神兽，第一帧零前戏即刻炸开高燃多机位对轰。",
+        "zh-TW": "42 秒 9:16 豎屏中國神話動畫終極決戰，首尾幀鎖定四位角色與神獸，首幀即進入多機位空戰對轟。"
       },
       "category": "fantasy",
       "workflowMode": "image-to-video",
@@ -1166,11 +1039,13 @@
       "slug": "nami-prism-fujita-sunlight-weaver",
       "title": {
         "en": "Nami Prism Fujita — The Sunlight Weaver",
-        "zh": "夏日盛光 3D 动漫《光棱织路者》"
+        "zh": "夏日盛光 3D 动漫《光棱织路者》",
+        "zh-TW": "夏日盛光 3D 動漫《光稜織路者》"
       },
       "description": {
         "en": "45-second luminous Japanese semi-realistic 3D CG animated feature scene with sunlit bloom, cloth physics, and dynamic rooftop traversal.",
-        "zh": "45 秒盛夏日系半写实 3D CG 动画短片，柔和日光辉晕、发丝布料动态与畅快空中光路疾驰。"
+        "zh": "45 秒盛夏日系半写实 3D CG 动画短片，柔和日光辉晕、发丝布料动态与畅快空中光路疾驰。",
+        "zh-TW": "45 秒盛夏日系半寫實 3D CG 動畫短片，柔和日光輝暈、髮絲布料動態與暢快空中光路疾馳。"
       },
       "category": "fantasy",
       "workflowMode": "image-to-video",
@@ -1208,103 +1083,16 @@
       }
     },
     {
-      "slug": "manga-panels-to-anime-fight-openart",
-      "title": {
-        "en": "Manga Illustrations to 45s Anime Fight",
-        "zh": "从漫画原画到 45 秒竖屏高燃动漫打斗"
-      },
-      "description": {
-        "en": "45-second vertical anime fight animated by Kling 4.5 Preview from custom manga illustration prompts.",
-        "zh": "45 秒 9:16 竖屏漫画转动画实测，把静帧日式动作漫画原画直接化作流畅连贯的 45 秒战斗短片。"
-      },
-      "category": "animation",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
-      "duration": "45s",
-      "aspectRatio": "9:16",
-      "ingredients": [
-        "Text prompt",
-        "Start frame"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@openart_ai",
-        "url": "https://x.com/openart_ai/status/2132638873675354459"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-author-thread",
-      "promptSourceUrls": [
-        "https://x.com/openart_ai/status/2132638875554308120"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/openart_ai/status/2132638873675354459"
-      ],
-      "prompt": "01 — Manga generation prompt\nCreate a cinematic Japanese action manga sequence featuring a duel between a water mage and a light mage in an ancient flooded Japanese temple courtyard. An enormous engraved bronze bell hangs above the water, perfectly reflected beneath it.\nThe water mage is a young woman with a sharp black bob, sleeveless black martial arts uniform and bandaged forearms. The light mage is a young man with messy white hair, an open white high-collared coat and black fingerless gloves.\nCompose three vertical manga panels separated by diagonal black borders. Use dramatic camera angles, extreme facial close-ups, expressive anatomy, intricate hand-drawn ink strokes, crosshatching, screentone shading, explosive speed lines and cinematic composition. Pure black and white. No text or speech bubbles. 16:9.\n\n02 — Anime animation prompt\nTransform the manga reference into a cinematic, full-color Japanese action anime with expressive frame-by-frame animation, dynamic camera movements, detailed cel shading, dramatic lighting and physically convincing water effects.\nMaintain identical characters throughout. Deep indigo nighttime atmosphere, warm temple lanterns, reflective rainwater and brilliant golden light magic.\n00–09s: Both mages face each other beneath the enormous bell. The white-haired mage adjusts his gloves and smirks. The water mage calmly raises her eyes.\n09–18s: Golden energy concentrates between his fingertips. He launches forward at incredible speed, splitting the flooded courtyard into two enormous walls of water.\n18–27s: The water mage rotates her wrist. A colossal dragon formed entirely from water emerges behind her. The light mage bursts through its jaws in an explosion of suspended droplets.\n27–36s: Extreme slow motion. His fingertips approach the bronze bell without touching it. He smiles confidently. She looks down and smiles.\n36–45s: She gently touches the bell's reflection in the water. A circular ripple expands. Match cut to the real bell vibrating before he can reach it. He falls to his knees in disbelief. She raises one wet finger and smiles.\nCinematic sound effects, rain, electricity, rushing water and one deep temple bell. No dialogue, music, subtitles or text.\nSettings: Kling 4.5 Preview · 1080p · 16:9 · 45 seconds.\nThe original video was generated in five nine-second sequences and edited together. This is the consolidated prompt.",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/video-1f8b0f3373c37448.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/poster-63bd20501b4ca704.webp",
-        "format": "video/webm",
-        "videoBytes": 4383822,
-        "videoSha256": "1f8b0f3373c3744821c2bf032d4b989a163bd94668b1cd9d25cd638e19be0623",
-        "thumbnailBytes": 199764,
-        "thumbnailSha256": "63bd20501b4ca704810bf332f6fed1fbc171b73c0d8250630bcd767786f51720",
-        "hasAudio": true
-      }
-    },
-    {
-      "slug": "tianmen-mountain-kaiju-disaster-trailer",
-      "title": {
-        "en": "Tianmen Mountain Kaiju Disaster Trailer",
-        "zh": "张家界天门山巨兽科幻灾难预告《天门·觉醒》"
-      },
-      "description": {
-        "en": "Heavy-industrial sci-fi disaster trailer set at Zhangjiajie's Tianmen Cave as a towering horned kaiju emerges through storm fog.",
-        "zh": "写实重工业科幻灾难动作预告：暴雨浓雾笼罩张家界天门洞，冰蓝复眼泰坦巨兽现身引发惊险空地对抗。"
-      },
-      "category": "cinematic-action",
-      "workflowMode": "text-generation",
-      "mode": "text-to-video",
-      "duration": "14s",
-      "aspectRatio": "16:9",
-      "ingredients": [
-        "Text prompt"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@Jackywine",
-        "url": "https://x.com/Jackywine/status/2133012191196664244"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-author-thread",
-      "promptSourceUrls": [
-        "https://x.com/Jackywine/status/2133013063205032376"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/Jackywine/status/2133012191196664244"
-      ],
-      "prompt": "创作一部总时长56秒、16:9横屏、24fps、1920×1080的原创写实重工业科幻灾难动作电影预告片《天门·觉醒》\n\n中国张家界天门山国家森林公园，天门洞景区，一场突如其来的巨大怪兽灾难\n\n一只身披黑色岩石甲壳、头部长有巨大弯角、面部拥有冰蓝色发光复眼的泰坦级巨兽，从暴雨与浓雾笼罩的天门洞中出现，向下方游客广场逼近\n\n普通游客惊恐奔逃\n\n两架大型重型运输直升机从山谷云层中穿出，吊运一台80米高的黑色重型人形机甲抵达现场机甲脱离吊索，从空中急速坠落，在游客撤离之后重重降落于天门洞前方广场\n\n两名人类驾驶员通过双人神经同步驾驶舱操控巨型机甲，与岩石怪兽展开极其沉重、暴力、真实而具有物理冲击力的近身搏斗\n\n机甲一度受到怪兽猛烈反击，被击退至悬崖边缘，随后重新稳住身体，利用怪兽的冲锋惯性完成反摔最终机甲右臂展开蓝白色能量结构，释放强烈的科幻能量光束，击倒巨型怪兽\n\n战斗结束，黑色机甲独自伫立在暴雨与云雾笼罩的天门洞前\n\n整部影片采用真实人类目击视角、院线电影摄影、多机位动态动作摄影、高空航拍、驾驶舱内部摄影与巨型机械结构特写交叉剪辑\n\n强调真实世界中人类、建筑、自然山体与巨型机械、生物之间极其悬殊的物理尺度\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【01｜统一世界观与环境设计】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n全片发生在同一座真实的中国张家界天门山天门洞景区\n\n严格参考图2的天门洞正面结构与图3的高空地形结构\n\n一座极其巨大、高耸、垂直的自然石灰岩山体矗立在翻滚的云海之上，山体中央存在一个高而狭长、顶部不规则的天然贯穿式巨大石拱洞\n\n天门洞不是人工建筑，不是城市大门，不是规则圆形拱门\n\n巨大的天然岩石拱洞顶部与两侧保留不规则的岩层断面、自然侵蚀结构、深色潮湿岩石、绿色植被与岩石缝隙\n\n999级陡峭石质天梯从天门洞底部一直延伸至下方的游客广场\n\n天梯中间有浅色石质扶手，两侧存在中国传统景区亭子、灰色石质栏杆、步行道路、密集的森林植被\n\n山体一侧存在从岩壁高处流淌下来的细长瀑布\n\n山谷外围是层层叠叠的中国南方山地地貌、峭壁、峡谷与流动云海\n\n全片保持同一天气、同一时间\n\n白天，阴天，极度阴沉的天空，厚重的积雨云，持续的暴雨，山体周围存在层层叠叠的低空白色浓雾\n\n地面石板完全湿润，存在大量浅层积水，石阶上雨水持续向下流动\n\n雨水在机甲金属外壳上形成真实的连续水流，在怪兽巨大岩石甲片之间形成细小瀑布\n\n远景山体受到空气透视影响逐渐消失于苍白云雾中\n\n近景具有真实、密集但不遮挡主体的雨滴，部分雨水附着在摄影镜头表面\n\n巨大角色的运动能够真实扰动周围雨水、云层、树木、碎石与积水\n\n全程禁止突然改变天气，禁止出现晴朗蓝天、日落、夜晚或其他城市环境\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【02｜巨型机甲外观锁定】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n严格按照参考图1中黑色工业重型机甲的造型生成\n\n全片始终只有一台黑色人形巨型机甲\n\n高度80米，具有极其沉重、宽厚、坚固的工业机械外观\n\n整体轮廓为宽阔方形肩部、相对紧凑的机械头部、强壮厚重的上半身、窄腰结构、粗壮机械前臂以及修长而具有稳定承重感的机械双腿\n\n身体由大量深黑色、石墨黑色、深枪灰色的几何硬表面装甲板组成\n\n真实厚重的多层复合金属装甲，表面具有工业磨砂质感、局部湿润反光、轻微使用磨损、金属拼接缝、检修结构、散热开口与装甲板之间的机械层次\n\n肩甲呈现大面积方形几何结构\n\n肩部具有暖橙色矩形信号灯与小型橙色发光区域\n\n机械头部相对身体较小，紧凑坚固，黑色金属面罩，横向单条橙色视觉传感器\n\n胸口中央具有唯一、清晰、向下指向的倒三角形橙色发光能源反应堆\n\n绝对禁止圆形反应堆\n\n肘部、腰部、膝盖与脚踝之间具有深色机械关节、可活动的金属连接结构和真实的工业机械运动层次\n\n外露结构具有明显的工程机械重量感\n\n机械手掌由五根厚重的独立金属手指组成，具有明确的指节结构\n\n机甲不能呈现轻薄的超级英雄紧身装甲外观，不能出现塑料玩具质感，不能出现鲜艳的红蓝配色\n\n全片所有镜头保持完全相同的头部、面罩、肩甲、胸口、手臂和腿部结构\n\n战斗过程中允许出现合理的装甲损伤与表面刮痕，但不能改变机甲身份和主体轮廓\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【03｜岩石怪兽外观锁定】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n严格按照参考图4中的怪兽概念设定进行真实电影生物化\n\n全片只有一只巨型岩石怪兽\n\n高度约85米，身体比机甲更加宽厚，重心略微前倾，具有极其强壮的肩背肌肉与粗壮的岩石前臂\n\n怪兽全身覆盖深炭灰色、玄武岩色、黑曜石色的不规则天然岩石状生物甲壳\n\n岩石不是简单贴在皮肤上的碎石，而是由生物组织自然生长形成的巨大角质甲片\n\n甲片之间存在深色肌肉、湿润皮肤、粗糙褶皱与暗灰紫色软组织\n\n头部两侧具有一对极其巨大的深黑色弯曲巨角\n\n巨角具有不规则岩石纹理和自然磨损边缘\n\n肩部与后背生长大量突出身体轮廓的黑曜石岩刺，形成极具威胁性的背部剪影\n\n面部紧凑凶狠，数颗冰蓝色发光眼睛隐藏在粗糙岩石结构之间\n\n眼睛发出克制、锐利的冷蓝色光线，不产生大面积霓虹光污染\n\n巨大的下颚，真实的怪兽口腔与粗壮牙齿\n\n怪兽呼吸沉重，肩部肌肉伴随呼吸缓慢起伏\n\n咆哮时颈部收紧，胸腔膨胀，头部抬起，大量雨水与口腔水汽向外甩出\n\n怪兽具有真实的生物骨骼、肌肉运动与庞大身体惯性\n\n禁止卡通化，禁止手绘描边，禁止光滑橡胶皮肤，禁止改变怪兽巨角数量、眼睛颜色与肩部岩石结构\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【04｜人类角色与驾驶舱】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n所有普通游客为真实东亚游客，穿着深灰色、黑色、低饱和度蓝色、透明或浅色防水雨衣，撑着各种深色雨伞\n\n游客行为自然，不摆拍\n\n游客面对灾难时表现出短暂迟疑、仰望、震惊、尖叫、转身和逃跑的连续反应\n\n重点人物：\n\n一名约7岁的东亚小女孩，黑色头发，身穿鲜明但不过度饱和的黄色连帽防水雨衣，怀中紧紧抱着一只浅棕色毛绒小熊\n\n她在暴雨中抬头仰望巨大的黑色阴影，神情惊恐，张嘴尖叫\n\n一名成年东亚男性游客，短黑发，穿深灰色防水冲锋衣、黑色长裤\n\n他从女孩身旁迅速弯腰，将女孩连同她怀中的小熊一起抱起，转身狂奔离开危险区域\n\n全程保护女孩安全\n\n驾驶员严格按照参考图6与参考图7的服装和身份设定\n\n两名成年驾驶员穿着黑白相间的分片式重工业外骨骼驾驶服\n\n黑色贴身机械关节层、白色硬质胸甲、肩部装甲、机械手套、重型机械靴与黑色头部防护装备\n\n驾驶员A始终位于左侧，驾驶员B始终位于右侧\n\n驾驶舱严格按照参考图8\n\n巨大的黑暗圆柱形工业机械舱室，两名驾驶员并排站立于独立圆形机械动作捕捉踏板之上\n\n两名驾驶员身后分别连接多轴工业机械支架，前臂与机械操控装置同步联动\n\n顶部充满复杂的机械臂、金属导轨、承重框架、粗重黑色线缆与管道\n\n舱内存在冷白色工作灯、局部暖橙色仪表灯和低亮度状态指示灯\n\n驾驶舱不是干净明亮的太空飞船内饰，而是一个真实、厚重、狭窄、充满机械结构与使用痕迹的工业操作空间\n\n两名驾驶员采用全身体感同步操控方式，迈步、转身、屈膝、挥拳与外部机甲运动保持动作一致\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【05｜巨物绝对物理尺度】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n严格保持人类与巨物之间的绝对比例\n\n机甲高度80米\n怪兽高度85米\n成年游客身高1.7米\n黄色雨衣女孩身高约1.2米\n\n机甲约等于47个正常成年人叠加的高度\n\n机甲单个脚掌长度约14米\n机甲脚背高度约6米\n机甲膝盖距离地面约25米\n\n一名普通游客站在机甲脚边，头顶远低于机械脚踝\n\n一座两层景区建筑只达到机甲脚部附近\n\n巨大的机甲装甲板具有整面建筑外墙的尺寸\n\n机甲与怪兽不能因为镜头变化而突然缩小\n\n在游客的第一人称近距离视角中，机甲与怪兽绝对无法轻松完整地出现在画面内\n\n摄影机优先拍摄巨大的脚掌、小腿、局部前臂、遮挡天空的躯干以及远处隐入雨雾中的头部\n\n只有高空航拍、远距离山谷大全景和极端低角度仰拍才能展示完整巨型角色\n\n通过前景雨伞、游客、石栏杆、树木、亭子、石阶、建筑与巨大角色同框建立稳定尺度\n\n禁止模型玩具感、微缩摄影感和普通人穿着机械服表演的感觉\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【06｜完整56秒分镜与时间控制】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n【镜头01｜00.00–04.13秒】\n游客目击，手机手持第一人称\n\n影片直接从真实普通游客拍摄的横屏手机录像开始\n\n摄影机位于成年人约1.65米的视线高度，使用手机后置广角镜头\n\n前景是撑着雨伞、穿着雨衣的游客背影，湿润的石质广场、灰白色栏杆与被雨水冲刷的石阶\n\n画面中央远处是被大面积浓雾笼罩的张家界天门洞\n\n摄影机略微向上仰拍，存在轻微不规律的手部抖动\n\n游客们原本正常行走\n\n突然，远处山谷传来沉重的低频轰鸣\n\n前方游客纷纷停下脚步，向天门洞方向抬头\n\n拍摄者本能地将手机快速抬高\n\n镜头短暂失焦，自动曝光发生变化\n\n天门洞内部翻滚的浓雾中，一个极其庞大、漆黑、头部长角的生物轮廓逐渐显现\n\n怪兽巨大的身体短暂遮挡洞口的白色天空\n\n前景人类与远处巨兽形成令人窒息的尺度对比\n\n【镜头02｜04.13–05.71秒】\n怪兽面部亮相\n\n硬切至电影级长焦镜头\n\n低角度仰拍怪兽头部与肩部，长焦压缩巨大山体与怪兽之间的距离\n\n巨大的双角划开白色浓雾，肩膀与后背布满黑色岩石骨刺\n\n冰蓝色复眼穿透深色雨幕\n\n怪兽低下头，注视着下方游客\n\n雨水沿巨大角质结构和岩石甲壳边缘不断倾泻\n\n怪兽张开嘴，发出沉重低频咆哮\n\n摄影机轻微向后震动\n\n【镜头03｜05.71–07.00秒】\n怪兽巨足践踏石阶\n\n贴地极低机位超广角\n\n摄影机距离湿润石阶表面约20厘米\n\n前景是雨滴不断击打石板与积水形成的波纹\n\n一只巨大无比的深黑色岩石脚掌从画面顶部迅速压下\n\n脚掌重重踩在石阶上\n\n接触瞬间石阶局部破碎，积水向画面两侧猛烈喷射，大量岩石碎片跳起\n\n摄影机出现一次突然、短促的垂直震动\n\n低频撞击声与画面同步\n\n【镜头04｜07.00–09.21秒】\n游客惊恐逃命\n\n切回普通游客手机第一人称横屏录像\n\n摄影机快速向后移动，构图倾斜，手持抖动明显增加\n\n前方人群突然向摄影机方向奔逃\n\n有人回头仰望，有人放弃雨伞，有人紧紧拉住同行者\n\n黑色雨伞、游客肩膀与雨衣不断从镜头前方掠过，形成短暂遮挡\n\n远处巨大怪兽仍然从天门洞方向逼近\n\n摄影机在奔跑中快速回头拍摄，表现真实的恐惧、失衡与呼吸惯性\n\n保留真实手机自动曝光和短暂对焦失败\n\n不出现手机界面，不出现手机边框\n\n【镜头05｜09.21–11.13秒】\n双直升机运输机甲\n\n突然硬切至高空电影航拍大全景\n\n摄影机位于天门山云层上方，以约60度斜俯拍角度穿过低空流动白云\n\n两架深灰色重型双旋翼运输直升机出现在画面中\n\n严格只有两架直升机\n\n两架直升机一左一右保持编队飞行，通过粗重绷紧的钢索共同悬吊同一台巨大的黑色人形机甲\n\n机甲头部低垂，双臂自然下垂，双脚完全悬空\n\n黑色装甲表面被暴雨冲刷，橙色肩灯在白色云雾中隐约闪烁\n\n下方是极其遥远的天门洞游客广场与密集天梯\n\n游客如同细小的黑色移动颗粒\n\n直升机旋翼扰动云雾，形成真实的下洗气流\n\n摄影机与运输编队保持同方向移动，具有沉重航拍稳定器惯性\n\n【镜头06｜11.13–12.54秒】\n机甲吊钩脱离\n\n硬切至机甲肩部上方的机械近距离特写\n\n画面中可以清楚看见湿润的金属肩甲、粗重钢索、运输挂点和巨大机械吊钩\n\n运输固定结构解除\n\n左右吊钩先后离开机甲肩部挂点\n\n原本绷紧的钢索突然失去张力，快速向上收回\n\n细密雨滴因为机械瞬间运动向外甩出\n\n清晰的两次金属脱扣声\n\n机甲与直升机彻底分离\n\n【镜头07｜12.54–14.04秒】\n钢铁巨人自由下坠\n\n高空俯拍跟随摄影\n\n摄影机位于机甲头顶斜后方，向下俯视\n\n两架直升机留在上方\n\n黑色巨型机甲在重力作用下迅速向广场坠落\n\n摄影机跟随机甲向下运动，机甲肩甲、头部和胸部占据画面主要区域\n\n雨滴在高速运动中形成具有方向性的运动模糊\n\n下方地面快速接近\n\n机甲双腿开始调整为落地缓冲姿态\n\n强调自由落体的速度、重力与极端重量\n\n禁止悬浮滑翔\n\n【镜头08｜14.04–16.71秒】\n黄色雨衣女孩获救\n\n突然切至地面人类尺度摄影\n\n一名穿黄色连帽雨衣的小女孩站在暴雨中的景区广场外围\n\n女孩怀中抱着浅棕色毛绒小熊\n\n她抬头望向天空，巨大的黑色阴影迅速覆盖地面\n\n女孩睁大眼睛，张嘴尖叫\n\n身穿深灰色冲锋衣的成年男性游客从旁边冲入画面，迅速弯腰，用双臂将女孩连同她怀里的小熊一起抱离地面\n\n成年男性将女孩紧紧护在胸前，转身向远离广场中央的方向迅速奔跑\n\n女孩双腿离开地面，身体随成年游客奔跑产生自然惯性\n\n摄影机以人物胸口高度短距离跟随移动\n\n背景人群慌乱撤离，雨水和脚步溅起的水花飞向镜头\n\n【镜头09｜16.71–18.38秒】\n机甲重重落地\n\n极端低角度18mm电影超广角\n\n摄影机靠近广场积水表面\n\n巨大的黑色机械脚掌从画面上方急速落下，遮挡大部分天空\n\n机甲落在已经撤空的广场中央\n\n落地前极短暂降低背景声音\n\n下一瞬间，巨大的金属脚掌重重砸入积水\n\n地面剧烈震动，石板产生裂纹，机甲脚踝和膝部机械关节深度压缩，厚重装甲因惯性产生细微错动\n\n大量积水形成环形高大水墙向四周爆开\n\n巨量白色水雾扑向摄影机，几乎吞没整个画面\n\n摄影机发生一次强烈方向性震动，随后迅速恢复\n\n声音为极低频金属坠地声、岩石破裂声和巨大水浪声\n\n禁止火球爆炸\n\n【镜头10｜18.38–20.29秒】\n机甲抬头\n\n水雾逐渐散开\n\n切至巨型机甲正面低角度近景\n\n摄影机缓慢向上移动，沿着湿润的方形肩甲和胸部装甲来到机甲头部\n\n黑色厚重机甲从落地缓冲姿态中逐渐站稳\n\n胸口倒三角形橙色能源反应堆持续发亮\n\n肩部矩形橙色灯光穿过暴雨\n\n紧凑的机械头部缓慢抬起，横向橙色视觉传感器朝向远处怪兽\n\n装甲缝隙中释放少量白色水汽\n\n摄影机略微推进，强调机甲第一次正式进入战斗状态\n\n【镜头11｜20.29–22.00秒】\n巨物逼近\n\n侧面中远景\n\n机甲与怪兽在天门洞前方形成清晰的对峙关系\n\n怪兽俯下身体，突然向前加速冲锋\n\n巨大的岩石前臂伴随奔跑运动\n\n机甲迈出沉重一步\n\n金属脚掌踏入积水，水浪沿脚掌周围喷出\n\n机甲降低身体重心，腰部开始旋转，右侧肩部向后移动\n\n摄影机低机位快速侧向跟随\n\n战斗即将爆发\n\n【镜头12｜22.00–24.00秒】\n驾驶舱同步挥拳\n\n动作匹配硬切至黑暗的双人同步驾驶舱\n\n35mm中景，两名黑白外骨骼驾驶员并排站立\n\n两人同时向前迈步，压低重心，扭转肩膀与腰部\n\n机械踏板跟随脚部运动，前臂连接的机械支架同步转动\n\n两名驾驶员同时将右拳向后拉开\n\n驾驶员身体突然向前爆发，发出一声短促有力的发力喊声：\n\n“呀！”\n\n两名驾驶员同步挥出右拳\n\n在拳头即将完成动作之前切回外部巨型机甲\n\n【镜头13｜24.00–27.00秒】\n钢铁重拳命中怪兽\n\n外景侧面动作摄影\n\n机甲延续驾驶员上一镜头的出拳方向\n\n机械腰部旋转，肩部装甲向前推进，巨大的黑色金属拳头突然加速\n\n摄影机短距离跟随拳头运动\n\n金属拳头清晰、直接、猛烈地击中岩石怪兽的面部甲壳\n\n碰撞瞬间发生一次极短促的速度变化\n\n拳头与岩石甲壳之间的雨水被瞬间挤压，向四周爆开\n\n怪兽面部岩石甲片局部碎裂，大量深灰色岩石碎块沿受力方向飞出\n\n怪兽头部首先猛烈向侧面偏转，随后颈部、肩膀与上半身因为巨大惯性失去平衡\n\n怪兽脚掌向后滑动，地面被踏碎\n\n机甲拳头完成攻击后与怪兽身体分离\n\n避免拳头停留在怪兽面部，避免持续推搡\n\n强调明确接触点、爆发速度与受力反馈\n\n【镜头14｜27.00–30.00秒】\n怪兽反击\n\n怪兽被重击后迅速重新调整身体重心\n\n它借助上半身的旋转惯性，突然挥动巨大的岩石前臂\n\n摄影机从怪兽侧面快速跟随\n\n岩石前臂重重撞击黑色机甲的肩部与上半身\n\n碰撞瞬间，金属装甲迸发大量真实的橙黄色火花\n\n机甲肩部先向后偏移，随后头部、胸部与整个上半身被猛烈推向后方\n\n机甲双脚失去稳定，机械脚掌在地面滑动，积水向两侧爆开\n\n快速插入游客地面仰拍视角\n\n巨大的黑色金属躯干从人类头顶掠过，短暂遮挡天空，巨大阴影覆盖画面\n\n摄影机出现本能的躲避动作\n\n【镜头15｜30.00–32.00秒】\n机甲撞山\n\n硬切至距离战斗区域较远的山谷固定大全景\n\n清楚展现天门洞、垂直岩壁、怪兽与机甲之间的空间关系\n\n巨型黑色机甲受到反击后向后失衡\n\n背部与肩部重重撞击天门洞旁边的巨大自然岩壁\n\n山体局部崩落\n\n大块岩石从撞击区域脱离，向下滚落，灰白色岩尘与暴雨水雾混合扩散\n\n摄影机在撞击瞬间产生短促的远距离震动\n\n沉重撞击声在整个山谷中形成漫长回响\n\n【镜头16｜32.00–35.00秒】\n驾驶舱震荡\n\n利用机甲撞山的动作直接匹配切入驾驶舱\n\n整个驾驶舱猛烈震动倾斜\n\n两名驾驶员因为惯性同时向后侧失去平衡\n\n连接身体的机械支架随之剧烈运动，顶部线缆晃动，微小金属颗粒掉落\n\n舱内工作灯短暂闪烁\n\n两名驾驶员发出短促的受力喘息声\n\n他们屈膝、踏稳身体，重新控制机械平台\n\n摄影机近距离拍摄两人的动作与机械关节之间的同步运动\n\n表现真实的身体重量与机械反馈\n\n【镜头17｜35.00–38.00秒】\n悬崖绝境\n\n外景悬崖侧面摄影\n\n巨大黑色机甲被迫后退至湿滑的岩石平台边缘\n\n机甲身后是深不可测、被白色云海完全覆盖的山谷\n\n巨大的机械脚掌沿着碎裂的岩石边缘向后滑动\n\n一部分岩石从机甲脚下断裂，坠入下方浓雾\n\n机甲迅速降低身体重心，利用一侧机械手臂抓住或支撑旁边的巨大岩石结构\n\n机械手指收紧，岩石边缘出现裂纹与碎屑\n\n机甲在即将失去平衡时重新稳住身体\n\n怪兽继续向前逼近\n\n【镜头18｜38.00–42.00秒】\n借力反摔\n\n怪兽突然向机甲发动下一次冲撞\n\n机甲没有继续向后退\n\n机甲迅速转动腰部与肩部，侧身避开怪兽主要的冲撞方向\n\n利用自身巨大的机械手臂控制怪兽上半身，双腿稳稳压住地面\n\n机甲借助怪兽向前冲锋的惯性完成大幅度身体旋转\n\n怪兽巨大的岩石身体失去平衡，被反向甩过机甲身体侧面\n\n摄影机从悬崖侧拍切换至高角度俯拍\n\n怪兽庞大的身体翻转，肩膀与背部首先砸向岩石平台\n\n大面积积水、岩石碎片和湿润灰尘爆开\n\n怪兽沿地面沉重滚动，最终撞入岩石碎屑之中\n\n机甲因为反作用力向前迈出一步，重新调整身体平衡\n\n整个反摔过程具有明确的重心转移、惯性与身体重量\n\n【镜头19｜42.00–46.00秒】\n怪兽再次冲锋\n\n短暂降低复杂的战斗声音\n\n快速插入不到一秒的机械握拳特写，机械手指逐渐收紧，雨水从金属指缝之间被挤出\n\n切回倒地的岩石怪兽\n\n巨大的岩石前臂撑住地面\n\n怪兽缓慢抬起头，冰蓝色眼睛重新穿透烟尘与雨雾\n\n岩石碎块从肩部和背部滑落\n\n怪兽突然张开嘴发出愤怒咆哮\n\n身体迅速发力，从地面重新站起\n\n低机位向后移动跟拍怪兽迎面冲锋\n\n怪兽越来越接近摄影机，肩部骨刺与巨大弯角不断扩大，制造强烈压迫感\n\n【镜头20｜46.00–48.00秒】\n右臂能量觉醒\n\n严格以参考图5的右臂能量状态为标准\n\n机甲右臂机械结构特写\n\n深黑色机械装甲沿着原有结构发生分层展开\n\n装甲缝隙之间逐渐亮起极其明亮的蓝白色科幻能量\n\n细密的蓝色电弧沿机械结构表面跳动\n\n能源亮度迅速增强，蓝白色光线照亮黑色装甲表面的雨滴与水流\n\n周围雨水在强烈能量作用下形成白色蒸汽\n\n摄影机紧贴右臂进行短距离动态推进\n\n保持胸口倒三角能源核心为橙色，形成橙色与蓝白色之间的冷暖对比\n\n只有右臂进入特殊能量形态，左臂保持原有黑色机械装甲\n\n【镜头21｜48.00–51.00秒】\n最终反击\n\n切至侧面中远景，同时展现黑色机甲与迎面冲来的巨大岩石怪兽\n\n机甲双腿稳住地面，身体略微向前倾斜\n\n右臂前方爆发出极其明亮的蓝白色科幻能量光束\n\n蓝白色强光穿过暴雨与浓雾，照亮整个天门洞附近的山谷\n\n光束清晰命中怪兽躯干\n\n怪兽胸部首先受到巨大冲击，随后上半身向后倾倒\n\n蓝色电弧沿着岩石甲壳表面扩散\n\n大量岩石碎块、白色水蒸气与雨水从碰撞中心向外喷射\n\n怪兽向前冲锋的动作被突然中断\n\n庞大的身体失去平衡，被强烈的视觉能量冲击向后推离\n\n摄影机保持足够远的距离，清楚展示机甲右臂、蓝色能量与怪兽之间的完整空间关系\n\n禁止双拳环形冲击波\n\n禁止全身突然改变颜色\n\n【镜头22｜51.00–54.00秒】\n巨兽倒下\n\n低机位侧面摄影\n\n巨大的岩石怪兽失去支撑，身体向后沉重倒下\n\n肩背岩石甲片与地面发生第一次碰撞\n\n随后整个身体轰然砸落\n\n地面受到巨大震动，积水和岩石碎屑大面积向四周扩散\n\n庞大的怪兽身体沿地面短距离滑动，最终停止\n\n蓝白色电弧逐渐消失\n\n前景是倒地的岩石怪兽，远处黑色机甲仍然站立\n\n机甲右臂的强烈蓝光逐渐降低\n\n暴雨持续落下\n\n声音逐渐从剧烈撞击恢复为低沉的机械运转声与雨声\n\n【镜头23｜54.00–56.00秒】\n天门守护者\n\n切至极高空山谷大全景\n\n摄影机缓慢向后拉远\n\n画面完整展示巨大天然天门洞、垂直山体、999级石阶、湿润森林、翻滚的云海与被暴雨覆盖的游客广场\n\n黑色巨型机甲静静伫立在天门洞前方的巨大岩石平台上\n\n倒地的怪兽已经失去行动能力\n\n机甲不再进行新的战斗动作\n\n肩部的微弱橙色灯光在灰暗天地之间持续闪烁\n\n云雾缓慢流动，雨水持续冲刷金属表面\n\n摄影机保持沉稳、克制、具有史诗感的大远景构图\n\n雨声与低沉的机械余音渐弱\n\n画面自然淡出\n\n影片结束\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【07｜统一电影摄影语言】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n整体采用照片级写实院线电影摄影\n\n真实大型实景摄影与高质量电影视觉特效融合\n\nARRI Alexa 35电影摄影机质感，Cooke Anamorphic/i变形宽银幕镜头光学特征，24fps电影运动感，180度快门角度\n\n18mm超广角：\n用于游客贴地仰拍、机甲落地、巨型脚掌与前景人类尺度关系\n\n24mm广角：\n用于天门洞空间建立、高空航拍、两架直升机运输与巨物大全景\n\n35mm电影镜头：\n用于机甲与怪兽近距离交锋、动态跟拍与双人驾驶舱中景\n\n50mm标准镜头：\n用于游客逃离、人物救援与动作衔接\n\n85mm中长焦：\n用于小女孩表情、驾驶员身体反应、机械关节与局部装甲细节\n\n100mm微距：\n用于吊钩脱离、机械手指、金属表面雨水与能源细节\n\n135mm长焦：\n用于怪兽从浓雾中出现、远距离山体空间压缩与巨大角色面部特写\n\n电影摄影机具有真实的物理质量、运动阻尼、惯性与光学特征\n\n摄像机运动克制，允许自然的轻微手持感\n\n禁止无意义的高速360度环绕运镜\n\n禁止摄影机穿过巨型角色身体\n\n禁止全片使用平滑漂浮的游戏摄影机\n\n所有角度变化均通过真实多机位剪辑完成\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【08｜统一电影调色与光影】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n整体采用极具真实感的冷色调重工业科幻灾难电影美学\n\n主色彩为：\n\n深冷钢青色 #42515A\n湿润石板灰 #2C343B\n深邃蓝黑色 #1A1F24\n机械能源橙 #E88C38\n冷蓝电弧色 #53A2D8\n\n低饱和度森林绿色，乳白色阴天天空\n\n山体呈现冷灰色与灰绿色\n\n黑色机甲与黑色岩石怪兽通过不同材质、表面反射、边缘光和颜色层次进行区分\n\n机甲金属装甲具有冷银蓝色边缘高光、真实金属反射和细密表面磨损\n\n怪兽具有粗糙、低反射、深灰紫色天然岩石纹理\n\n湿润岩石表面存在自然水膜反光\n\n天空作为巨大的柔性自然光源\n\n大面积逆光与顶部漫射光勾勒巨型主体轮廓\n\n保留深邃而丰富的暗部细节\n\n柔和的高光滚降，不产生死白过曝\n\n局部暖橙色能源灯与冰蓝色生物眼睛形成视觉焦点\n\n最终能量爆发时，蓝白色光线必须真实照亮附近雨滴、金属装甲、地面、怪兽岩石与山体\n\n丰富的全局光照、环境遮蔽、真实物理材质与大气散射\n\n细腻35mm电影胶片颗粒，轻微变形镜头光晕，自然镜头边缘畸变，真实景深和方向性运动模糊\n\n禁止过度锐化，禁止HDR塑料感，禁止廉价电子游戏画面\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【09｜巨物动作与打击物理设计】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n所有巨型角色必须具有建筑级重量与真实运动惯性\n\n动作采用非匀速运动\n\n蓄力缓慢、爆发突然、接触短促、受力明确、惯性延续、稳定恢复\n\n每一次攻击至少具有以下连续视觉过程：\n\n第一阶段：\n身体重心调整，肩膀与腰部参与蓄力\n\n第二阶段：\n动作突然加速，攻击部位具有真实方向性的运动模糊\n\n第三阶段：\n明确展示拳头、前臂与受击部位发生实际接触\n\n第四阶段：\n受力部位首先发生明显的偏移，接着带动身体其他部分失去平衡\n\n第五阶段：\n碰撞产生自然的环境反馈，包括水雾、碎石、金属火花、岩石崩落和地面震动\n\n第六阶段：\n巨大的身体继续受到惯性作用，通过额外迈步、调整重心或碰撞障碍物结束动作\n\n攻击必须产生可见的结果\n\n禁止双方长时间原地推搡\n\n禁止角色没有接触便突然飞离\n\n禁止拳头穿过身体\n\n禁止机械手臂与怪兽身体融合\n\n禁止两个角色同时以相同速度缓慢移动\n\n禁止全程慢动作\n\n最强烈的碰撞可以存在非常短暂的速度变化，但必须立即恢复真实运动速度\n\n摄影机震动只发生在落地、重拳命中、撞击岩壁与怪兽倒地等关键瞬间\n\n水雾和碎石不能长时间遮挡主体，必须让观众看清攻击的起因、接触点与结果\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【10｜剪辑与转场设计】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n保持真实电影预告片的快速剪辑节奏\n\n使用普通游客的第一人称手机录像建立真实感\n\n使用低角度仰拍与高空远景反复强调巨大尺度\n\n使用驾驶舱操控动作与外部机甲动作进行平行动作匹配\n\n游客仰望方向匹配怪兽现身\n\n怪兽巨足践踏匹配游客奔逃\n\n游客奔逃硬切高空直升机运输\n\n肩部挂钩解除匹配机甲自由下坠\n\n小女孩仰望匹配巨大机械脚掌落地\n\n落地水雾匹配机甲正面抬头\n\n驾驶员挥拳匹配机甲挥拳\n\n机甲撞击岩壁匹配驾驶舱剧烈震动\n\n驾驶员重新稳住身体匹配机甲悬崖止滑\n\n机械握拳匹配右臂能量蓄积\n\n蓝白色能量强光匹配怪兽受击倒地\n\n近距离倒地画面切换最终天门山高空大全景\n\n大部分镜头采用干净硬切\n\n保留动作连续性，避免过度花哨的数字特效转场\n\n禁止旋转画面、翻页转场、廉价缩放转场、故障特效与多重曝光\n\n禁止角色通过变形方式转换为其他角色\n\n禁止连续叠化造成的重影\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【11｜电影声音与环境音设计】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n真实、具有电影空间感的立体声声音设计\n\n以连续的暴雨、山谷风声、远处雷声与环境混响作为全片声音基础\n\n开场保留游客手机录音的临场感\n\n能够听见雨滴撞击雨伞、游客模糊交谈、惊叫、慌乱脚步与急促呼吸\n\n怪兽出现时加入极其低沉、具有巨大胸腔共鸣的生物咆哮，声音在巨大山谷内产生自然长回声\n\n怪兽每一次踏地具有低频冲击、岩石挤压、水花爆开与碎石落地的复合声音\n\n直升机出现时，旋翼轰鸣逐渐接管声音空间\n\n吊钩解除具有两次清晰、短促、沉重的机械脱扣声\n\n机甲下坠过程中空气呼啸迅速增强\n\n落地与重击之前极短暂降低环境声音，制造听觉反差\n\n机甲落地声音由深沉的低频冲击、厚重金属压缩、地面破裂、水墙爆发与山谷混响组成\n\n驾驶舱内部声音与外景明显不同\n\n驾驶舱环境具有空间压缩感、机械伺服运动声、液压装置声、金属支架联动声与驾驶员的呼吸声\n\n约第23秒，驾驶员同步挥拳时出现一声短促的成年男性发力喊叫：\n\n“呀！”\n\n除此以外不增加明确的对白\n\n近身交锋时突出攻击前的空气呼啸声、碰撞瞬间的低频金属重击、岩石碎裂与受击后的余音\n\n机甲撞山后，声音短暂变得沉闷，突出驾驶舱内的冲击与身体喘息\n\n右臂充能阶段逐渐建立高频电弧声与低频机械共振\n\n最终蓝白色能量爆发时，声音迅速扩展，具有强烈的动态冲击和宽阔山谷混响\n\n怪兽倒地时出现最后一次沉重低频撞击\n\n结尾所有激烈声音迅速减弱，只留下持续的雨声、远处机械引擎低鸣与缓慢消散的低沉管弦乐余韵\n\n配乐具有紧迫的低音弦乐、低沉管弦乐与重型打击乐质感，始终服从于现场环境声与清晰的战斗音效，不掩盖关键碰撞\n\n无旁白，无演唱，无歌词\n\n━━━━━━━━━━━━━━━━━━━━━━━━\n【12｜严格禁止事项】\n━━━━━━━━━━━━━━━━━━━━━━━━\n\n禁止卡通风格\n禁止二次元风格\n禁止手绘概念艺术画面\n禁止廉价3D游戏CG\n禁止塑料玩具质感\n禁止微缩模型摄影感\n禁止摄影棚纯色背景\n禁止展示资产图的排版与文字\n禁止多视图拼图\n禁止机甲主体颜色变化\n禁止圆形胸部反应堆\n禁止新增机甲\n禁止新增怪兽\n禁止怪兽巨角数量变化\n禁止怪兽变成其他物种\n禁止机甲长出额外手臂\n禁止角色身体融合与穿模\n禁止驾驶员人数发生变化\n禁止左右驾驶员交换位置\n禁止机械手指数量异常\n禁止人物比例与巨物比例失真\n禁止两架直升机变成一架或三架\n禁止吊钩没有脱离机甲便突然消失\n禁止机甲悬浮缓慢降落\n禁止巨型角色轻飘飘移动\n禁止缺少重量反馈的格斗\n禁止长时间无意义的原地互相推搡\n禁止全程慢动作\n禁止持续摇晃摄影机\n禁止用爆炸烟雾遮挡所有关键动作\n禁止把右臂能量改为双拳环形能量波\n禁止突然切换到其他城市\n禁止出现额外交通工具与无关角色\n禁止手机拍摄界面\n禁止画面字幕\n禁止品牌标志\n禁止水印\n禁止片名文字\n禁止中文或英文乱码\n禁止画面上下黑边\n\n最终输出一部完整56秒的真实电影级科幻灾难动作预告片\n\n整个故事必须从普通游客目击巨大怪兽开始，以巨型黑色机甲守护天门山的雨中高空远景结束\n\n保持角色、地理空间、天气、光影、材质、物理尺度与故事动作的高度连续性\n\n每一个镜头都应当具有明确的叙事目的、真实的摄影机存在感、强烈的巨物压迫感以及具有可信重量的物理运动",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/video-32f0b0f876cfe3d6.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/poster-e61bebbf4b6ac473.webp",
-        "format": "video/webm",
-        "videoBytes": 1138988,
-        "videoSha256": "32f0b0f876cfe3d6878fa1565c0920759acf545b4b1fcf676df7ea0ac0714c6c",
-        "thumbnailBytes": 23816,
-        "thumbnailSha256": "e61bebbf4b6ac4730ba65ccf5121bbf0c7627dfc230b642f018c60333be44f1b",
-        "hasAudio": true
-      }
-    },
-    {
       "slug": "liquid-memory-aqueducts-of-zaghouan",
       "title": {
         "en": "The Liquid Memory Aqueducts of Zaghouan",
-        "zh": "扎古万液态记忆古水道超现实视觉诗"
+        "zh": "扎古万液态记忆古水道超现实视觉诗",
+        "zh-TW": "扎古萬液態記憶古水道超現實視覺詩"
       },
       "description": {
         "en": "45-second ultrawide surreal cyber-organic architectural film set along ancient aqueducts flowing with luminous liquid memory.",
-        "zh": "45 秒宽银幕超现实奇幻短片，古老的扎古万水道流淌着发光液态记忆，融合建筑史诗与有机炼金美学。"
+        "zh": "45 秒宽银幕超现实奇幻短片，古老的扎古万水道流淌着发光液态记忆，融合建筑史诗与有机炼金美学。",
+        "zh-TW": "45 秒寬銀幕超現實奇幻短片，古老的扎古萬水道流淌著發光液態記憶，融合建築史詩與有機煉金美學。"
       },
       "category": "fantasy",
       "workflowMode": "text-generation",
@@ -1344,11 +1132,13 @@
       "slug": "moonlit-rooftop-katana-draw-sakuga",
       "title": {
         "en": "Moonlit Rooftop Katana Draw Sakuga",
-        "zh": "月夜踏瓦拔刀 20 秒四段高燃动作运镜"
+        "zh": "月夜踏瓦拔刀 20 秒四段高燃动作运镜",
+        "zh-TW": "月夜踏瓦拔刀 20 秒四段高燃動作運鏡"
       },
       "description": {
         "en": "20-second 2D theatrical anime rooftop blade sequence with silver rim lighting, fluid sword trails, and synced rock shamisen audio.",
-        "zh": "20 秒四段高燃月夜屋顶拔刀打戏：银白月光边缘光、流体刀光特效，并原生同步和风摇滚与拔刀金属音效。"
+        "zh": "20 秒四段高燃月夜屋顶拔刀打戏：银白月光边缘光、流体刀光特效，并原生同步和风摇滚与拔刀金属音效。",
+        "zh-TW": "20 秒四段高燃月夜屋頂拔刀打戲：銀白月光邊緣光、流體刀光特效，並同步和風搖滾與拔刀金屬音效。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -1389,11 +1179,13 @@
       "slug": "she-found-out-his-secret-thriller",
       "title": {
         "en": "She Found Out His Secret — 35mm Thriller",
-        "zh": "35mm 胶片悬疑短片《他死后的秘密》"
+        "zh": "35mm 胶片悬疑短片《他死后的秘密》",
+        "zh-TW": "35mm 底片懸疑短片《他死後的秘密》"
       },
       "description": {
         "en": "20-second live-action 35mm psychological thriller built around quiet acting, props, and a chilling 0:11 reveal.",
-        "zh": "20 秒 35mm 电影镜头真人悬疑短片，以克制表演与第 11 秒关键道具反转制造强烈戏剧张力。"
+        "zh": "20 秒 35mm 电影镜头真人悬疑短片，以克制表演与第 11 秒关键道具反转制造强烈戏剧张力。",
+        "zh-TW": "20 秒 35mm 電影鏡頭真人懸疑短片，以克制表演與第 11 秒關鍵道具反轉營造強烈戲劇張力。"
       },
       "category": "cinematic-story",
       "workflowMode": "text-generation",
@@ -1433,11 +1225,13 @@
       "slug": "fire-seeds-painterly-forest-duel",
       "title": {
         "en": "Fire Seeds — Painterly Forest Anime Duel",
-        "zh": "《火种重生》厚涂笔触森林奇幻对决"
+        "zh": "《火种重生》厚涂笔触森林奇幻对决",
+        "zh-TW": "《火種重生》厚塗筆觸森林奇幻對決"
       },
       "description": {
         "en": "45-second painterly anime duel contrasting scorched flames with regrowing forest magic in flat color blocks and rough brushwork.",
-        "zh": "45 秒粗犷手绘厚涂奇幻动作动画：烈焰焚林与苍翠藤蔓破土重生交锋，强烈色块与速度线张力拉满。"
+        "zh": "45 秒粗犷手绘厚涂奇幻动作动画：烈焰焚林与苍翠藤蔓破土重生交锋，强烈色块与速度线张力拉满。",
+        "zh-TW": "45 秒粗獷手繪厚塗奇幻動作動畫：烈焰焚林與蒼翠藤蔓破土重生交鋒，強烈色塊與速度線張力十足。"
       },
       "category": "fantasy",
       "workflowMode": "image-to-video",
@@ -1478,11 +1272,13 @@
       "slug": "endless-train-doors-45s-one-take",
       "title": {
         "en": "Endless Train Doors — 45s Continuous Shot",
-        "zh": "追赶驶离列车与无限门扉 45 秒一镜到底"
+        "zh": "追赶驶离列车与无限门扉 45 秒一镜到底",
+        "zh-TW": "追趕駛離列車與無限門扉 45 秒一鏡到底"
       },
       "description": {
         "en": "45-second pure text-to-video unbroken single shot tracking a young woman sprinting through surreal doors to catch a departing train.",
-        "zh": "45 秒零参考图纯文生视频一镜到底：少女全力奔跑追赶驶离的列车，推开的每一扇门都通往新的空间。"
+        "zh": "45 秒零参考图纯文生视频一镜到底：少女全力奔跑追赶驶离的列车，推开的每一扇门都通往新的空间。",
+        "zh-TW": "45 秒零參考圖純文生影片一鏡到底：少女全力奔跑追趕駛離的列車，推開的每一扇門都通往新的空間。"
       },
       "category": "cinematic-story",
       "workflowMode": "text-generation",
@@ -1522,11 +1318,13 @@
       "slug": "anamorphic-handheld-action-choreography",
       "title": {
         "en": "Anamorphic Handheld Action One-Take",
-        "zh": "变形宽银幕手持动作长镜头编排"
+        "zh": "变形宽银幕手持动作长镜头编排",
+        "zh-TW": "變形寬銀幕手持動作長鏡頭編排"
       },
       "description": {
         "en": "45-second photoreal live-action handheld continuous take with anamorphic lens flares, practical lighting, and a 0.3s slow-motion beat.",
-        "zh": "45 秒写实真人电影变形宽银幕一镜到底，手持跟拍与 0.3 秒精准升格慢动作凸显高速动作编排。"
+        "zh": "45 秒写实真人电影变形宽银幕一镜到底，手持跟拍与 0.3 秒精准升格慢动作凸显高速动作编排。",
+        "zh-TW": "45 秒寫實真人電影變形寬銀幕一鏡到底，手持跟拍與 0.3 秒升格慢動作凸顯高速動作編排。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -1566,11 +1364,13 @@
       "slug": "snowy-old-town-christmas-delivery",
       "title": {
         "en": "The Christmas Delivery — Blue Hour One-Take",
-        "zh": "蓝调雪夜老城圣诞速递 45 秒连续镜头"
+        "zh": "蓝调雪夜老城圣诞速递 45 秒连续镜头",
+        "zh-TW": "藍調雪夜老城聖誕速遞 45 秒連續鏡頭"
       },
       "description": {
         "en": "45-second pure text-to-video continuous shot through a snowy old-town street at blue hour building toward a warm Christmas reveal.",
-        "zh": "45 秒纯文生视频电影感连续长镜头：漫步蓝调时刻飘雪老城街巷，最终汇聚于温暖的圣诞派送瞬间。"
+        "zh": "45 秒纯文生视频电影感连续长镜头：漫步蓝调时刻飘雪老城街巷，最终汇聚于温暖的圣诞派送瞬间。",
+        "zh-TW": "45 秒純文生影片電影感連續長鏡頭：漫步藍調時刻飄雪老城街巷，最終匯聚於溫暖的聖誕派送瞬間。"
       },
       "category": "cinematic-story",
       "workflowMode": "text-generation",
@@ -1610,11 +1410,13 @@
       "slug": "red-hoodie-skater-stylized-3d-anime",
       "title": {
         "en": "Red Hoodie Skater — Stylized 3D Anime",
-        "zh": "红卫衣耳机滑板少年 3D 风格化动画"
+        "zh": "红卫衣耳机滑板少年 3D 风格化动画",
+        "zh-TW": "紅帽 T 耳機滑板少年 3D 風格化動畫"
       },
       "description": {
         "en": "45-second stylized 3D anime sequence following a dark-haired boy in a vibrant red hoodie and headphones carving through the city.",
-        "zh": "45 秒风格化 3D 动漫长片片段：穿亮红连帽衫与耳机的滑板少年在都市街道穿梭跃动，光影色彩明艳。"
+        "zh": "45 秒风格化 3D 动漫长片片段：穿亮红连帽衫与耳机的滑板少年在都市街道穿梭跃动，光影色彩明艳。",
+        "zh-TW": "45 秒風格化 3D 動漫長片片段：穿亮紅連帽衫與耳機的滑板少年在都市街道穿梭躍動，光影色彩明豔。"
       },
       "category": "animation",
       "workflowMode": "text-generation",
@@ -1654,11 +1456,13 @@
       "slug": "backyard-milk-crate-launch-viral-fail",
       "title": {
         "en": "The Backyard Milk-Crate Launch — Handheld Clip",
-        "zh": "后院牛奶箱起飞搞笑手持手机短视频"
+        "zh": "后院牛奶箱起飞搞笑手持手机短视频",
+        "zh-TW": "後院牛奶箱起飛搞笑手持手機短片"
       },
       "description": {
         "en": "45-second raw handheld smartphone viral-fail comedy clip capturing unpolished amateur backyard stunt realism.",
-        "zh": "45 秒原生手机手持实拍感搞笑翻车短视频，粗糙纪实镜头与自然环境声还原真实社交媒体爆款质感。"
+        "zh": "45 秒原生手机手持实拍感搞笑翻车短视频，粗糙纪实镜头与自然环境声还原真实社交媒体爆款质感。",
+        "zh-TW": "45 秒手持手機實拍感搞笑翻車短片，粗糙紀實鏡頭與自然環境聲還原社群爆款短片質感。"
       },
       "category": "vlog",
       "workflowMode": "text-generation",
@@ -1698,11 +1502,13 @@
       "slug": "sensitibu-japanese-hiphop-rap-mv",
       "title": {
         "en": "Sensitibu — 45s Japanese Hip-Hop Rap MV",
-        "zh": "日语校园说唱组合 45 秒 Hip-Hop MV"
+        "zh": "日语校园说唱组合 45 秒 Hip-Hop MV",
+        "zh-TW": "日語校園饒舌組合 45 秒 Hip-Hop MV"
       },
       "description": {
         "en": "45-second energetic Japanese hip-hop music video featuring a male MC, female MC, and DJ trading verses, dance moves, and turntable scratches.",
-        "zh": "45 秒高能日语说唱音乐录影带，男女 MC 轮番饶舌对唱、利落齐舞与 DJ 搓碟原生音频同步生成。"
+        "zh": "45 秒高能日语说唱音乐录影带，男女 MC 轮番饶舌对唱、利落齐舞与 DJ 搓碟原生音频同步生成。",
+        "zh-TW": "45 秒日語饒舌音樂錄影帶，男女 MC 輪番饒舌對唱、俐落齊舞與 DJ 搓碟音軌同步呈現。"
       },
       "category": "music-video",
       "workflowMode": "image-to-video",
@@ -1740,59 +1546,16 @@
       }
     },
     {
-      "slug": "iphone-vertical-ugc-product-review",
-      "title": {
-        "en": "Vertical iPhone UGC Product Review Ad",
-        "zh": "iPhone 竖屏一镜到底 UGC 产品评测广告"
-      },
-      "description": {
-        "en": "15-second photorealistic vertical iPhone UGC product review commercial filmed in one continuous handheld take with natural speech.",
-        "zh": "15 秒写实竖屏 iPhone 手持一镜到底 UGC 产品带货口播广告，人物形象稳定、口型与自然语调贴合。"
-      },
-      "category": "brand-film",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
-      "duration": "15s",
-      "aspectRatio": "3:2",
-      "ingredients": [
-        "Text prompt",
-        "Start frame"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@heyitskevinai",
-        "url": "https://x.com/heyitskevinai/status/2132504916359102539"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-post",
-      "promptSourceUrls": [
-        "https://x.com/heyitskevinai/status/2132504916359102539"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/heyitskevinai/status/2132504916359102539"
-      ],
-      "prompt": "Create a 15-second photorealistic UGC product review video, filmed vertically on an iPhone in a single continuous shot.\n\nREFERENCES:\nUse Image 1 as the exact character reference. Preserve the person's facial identity, hairstyle, body proportions, clothing and accessories.\n\nUse Image 2 as the exact product reference. Preserve its shape, color, material, proportions, packaging, branding and every visible design detail.\n\nSCENE:\nA naturally lit, cozy walk-in closet with wooden shelves, hanging clothes and everyday personal belongings. Authentic lifestyle influencer aesthetic, soft daylight, realistic smartphone camera quality.\n\nCAMERA:\nFixed front-facing smartphone camera at eye level, medium waist-up framing. The creator faces the camera directly, holding the product prominently in one hand. Natural perspective, realistic autofocus and subtle exposure changes.\n\nPERFORMANCE & TIMELINE:\n\n0–3s — Hook\nThe creator immediately starts speaking to the camera with an engaging, pleasantly surprised expression. Hold the product close to the camera while naturally gesturing with the free hand.\n\n3–7s — Personal Experience\nPull the product slightly back toward the body. Maintain direct eye contact, expressive eyebrows, subtle head movements and natural conversational hand gestures. Communicate genuine enthusiasm, as if recommending something to a close friend.\n\n7–11s — Product Demonstration\nBring the product closer to the camera for a detailed view. Slowly rotate it, point to its distinctive features and demonstrate how it works. Synchronize each gesture naturally with the spoken dialogue.\n\n11–13s — Recommendation\nBring the product back to chest level. Finish the recommendation with a confident, friendly expression and a subtle smile.\n\n13–15s — Natural Ending\nNaturally interact with or use the product according to its intended purpose. React with a satisfied expression, briefly glance away and finish with a genuine smile.\n\nDIALOGUE:\n\"[INSERT YOUR SPOKEN SCRIPT HERE]\"\n\nAUDIO:\nNatural conversational speech with an engaging, authentic influencer voice. Match the language of the provided script. Deliver the dialogue with realistic pacing, emotional variation, subtle pauses and accurate lip synchronization.\n\nFinish speaking before the final product interaction. Include subtle environmental ambience and realistic product interaction sounds.\n\nSTYLE:\nAuthentic TikTok-style UGC content. Spontaneous, relatable and casually filmed. Natural skin texture, realistic hair movement, believable facial expressions and physically accurate hand-to-product interactions.\n\nCONSISTENCY:\nKeep the character and product identical to their reference images throughout the entire video, including close-ups. Adapt all product interactions to the actual product shown in Image 2.\n\nNo cuts, camera transitions, background music, subtitles, overlays, watermarks, beauty filters, exaggerated acting, identity drift or product deformation.\n\nOUTPUT:\n15 seconds, 3:4 aspect ratio, 720p.",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/iphone-vertical-ugc-product-review/video-1b079522ea0e04ec.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/iphone-vertical-ugc-product-review/poster-7d2f29834ca8e071.webp",
-        "format": "video/webm",
-        "videoBytes": 1795938,
-        "videoSha256": "1b079522ea0e04ec75d528496b1bec303b0818e9cbc9e79582f92c9de3897aa1",
-        "thumbnailBytes": 90842,
-        "thumbnailSha256": "7d2f29834ca8e0718766c1bec563116d91b46556a6f62fe9a6a10a6b09bbcef1",
-        "hasAudio": true
-      }
-    },
-    {
       "slug": "master-stops-student-sword-strike",
       "title": {
         "en": "Master Stops Student's Strongest Strike",
-        "zh": "师父纹丝不动化解徒弟全力一击"
+        "zh": "师父纹丝不动化解徒弟全力一击",
+        "zh-TW": "師父紋絲不動化解徒弟全力一擊"
       },
       "description": {
         "en": "30-second high-end 2D anime sword duel where a calm master deflects a student's all-out attack without taking a single step.",
-        "zh": "30 秒精致 2D 动漫剑道对决：徒弟倾尽全力猛攻，师父寸步未移仅轻沉剑锋便稳稳化解。"
+        "zh": "30 秒精致 2D 动漫剑道对决：徒弟倾尽全力猛攻，师父寸步未移仅轻沉剑锋便稳稳化解。",
+        "zh-TW": "30 秒細緻 2D 動漫劍道對決：徒弟傾盡全力猛攻，師父寸步未移僅輕沉劍鋒便穩穩化解。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -1832,11 +1595,13 @@
       "slug": "paycheck-collector-seinen-anime-brawl",
       "title": {
         "en": "She Came for Her Paycheck — Seinen Brawl",
-        "zh": "讨薪少女硬刚全场的青年向 45 秒格斗番"
+        "zh": "讨薪少女硬刚全场的青年向 45 秒格斗番",
+        "zh-TW": "討薪少女硬剛全場的青年向 45 秒格鬥番"
       },
       "description": {
         "en": "45-second grounded seinen TV anime fight sequence combining crisp character linework, realistic proportions, and blue lightning impact.",
-        "zh": "45 秒写实比例青年向 TV 动画格斗戏，利落线稿、紧凑近身博弈与压轴雷光反杀极具追番质感。"
+        "zh": "45 秒写实比例青年向 TV 动画格斗戏，利落线稿、紧凑近身博弈与压轴雷光反杀极具追番质感。",
+        "zh-TW": "45 秒寫實比例青年向 TV 動畫格鬥戲，俐落線稿、緊湊近身博弈與壓軸雷光反殺充滿追番質感。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -1877,11 +1642,13 @@
       "slug": "retro-puppet-pier-slapstick-comedy",
       "title": {
         "en": "Retro 3D Puppet Pier Slapstick Comedy",
-        "zh": "码头复古立体木偶 45 秒无对白荒诞闹剧"
+        "zh": "码头复古立体木偶 45 秒无对白荒诞闹剧",
+        "zh-TW": "碼頭復古立體木偶 45 秒無對白荒誕鬧劇"
       },
       "description": {
         "en": "45-second wordless retro stop-motion puppet slapstick comedy on a wooden pier featuring a uniformed bellhop and unexpected physical gags.",
-        "zh": "45 秒无对白复古立体木偶闹剧：码头木栈道上穿制服的壮汉行李员与老太太展开一本正经的荒诞喜剧。"
+        "zh": "45 秒无对白复古立体木偶闹剧：码头木栈道上穿制服的壮汉行李员与老太太展开一本正经的荒诞喜剧。",
+        "zh-TW": "45 秒無對白復古立體木偶鬧劇：碼頭木棧道上穿制服的壯漢行李員與老太太展開一本正經的荒誕喜劇。"
       },
       "category": "comedy",
       "workflowMode": "image-to-video",
@@ -1922,11 +1689,13 @@
       "slug": "arthurian-medieval-britain-historical-epic",
       "title": {
         "en": "Arthurian Medieval Britain Historical Epic",
-        "zh": "早期中世纪不列颠亚瑟王史诗五镜剪辑"
+        "zh": "早期中世纪不列颠亚瑟王史诗五镜剪辑",
+        "zh-TW": "早期中世紀不列顛亞瑟王史詩五鏡剪輯"
       },
       "description": {
         "en": "15-second grounded live-action historical epic set in early medieval Britain across five deliberate editorial hard cuts.",
-        "zh": "15 秒写实史诗历史电影片段，五个精准硬切镜头还原早期中世纪不列颠冷冽苍茫的亚瑟王氛围。"
+        "zh": "15 秒写实史诗历史电影片段，五个精准硬切镜头还原早期中世纪不列颠冷冽苍茫的亚瑟王氛围。",
+        "zh-TW": "15 秒寫實史詩歷史電影片段，五個硬切鏡頭還原早期中世紀不列顛冷冽蒼茫的亞瑟王氛圍。"
       },
       "category": "cinematic-story",
       "workflowMode": "text-generation",
@@ -1966,11 +1735,13 @@
       "slug": "floating-stone-arena-drum-duel",
       "title": {
         "en": "Floating Stone Arena — Oriental Fantasy Duel",
-        "zh": "浮空云垫石板擂台东方幻想手绘竞技"
+        "zh": "浮空云垫石板擂台东方幻想手绘竞技",
+        "zh-TW": "浮空雲墊石板擂台東方幻想手繪競技"
       },
       "description": {
         "en": "45-second wordless oriental fantasy hand-drawn animation in stone-white and vermilion on a cloud-cushioned floating duel arena.",
-        "zh": "45 秒石白与朱砂撞色东方幻想手绘动画，浮空石板擂台下铺满云垫，打擂与击鼓反转充满脑洞。"
+        "zh": "45 秒石白与朱砂撞色东方幻想手绘动画，浮空石板擂台下铺满云垫，打擂与击鼓反转充满脑洞。",
+        "zh-TW": "45 秒石白與硃砂撞色東方幻想手繪動畫，浮空石板擂台下鋪滿雲墊，打擂與擊鼓反轉充滿創意。"
       },
       "category": "fantasy",
       "workflowMode": "image-to-video",
@@ -2011,11 +1782,13 @@
       "slug": "splashed-color-ink-martial-arts-45s",
       "title": {
         "en": "Splashed-Color Oriental Ink Martial Arts",
-        "zh": "东方水墨泼彩 45 秒连续武打动画"
+        "zh": "东方水墨泼彩 45 秒连续武打动画",
+        "zh-TW": "東方水墨潑彩 45 秒連續武打動畫"
       },
       "description": {
         "en": "45-second continuous martial arts animation fusing traditional Chinese ink wash with vibrant splashed watercolor bursts from a single frame.",
-        "zh": "45 秒东方水墨泼彩连续武打动画，单张首帧锁定人物五官铠甲，动作随彩墨飞溅迸发出极强张力。"
+        "zh": "45 秒东方水墨泼彩连续武打动画，单张首帧锁定人物五官铠甲，动作随彩墨飞溅迸发出极强张力。",
+        "zh-TW": "45 秒東方水墨潑彩連續武打動畫，單張首幀鎖定人物五官鎧甲，動作隨彩墨飛濺迸發出強烈張力。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -2056,11 +1829,13 @@
       "slug": "dark-supernatural-anime-climax-battle",
       "title": {
         "en": "Dark Supernatural Anime Climactic Battle",
-        "zh": "36 秒暗黑超自然番剧高潮最终战"
+        "zh": "36 秒暗黑超自然番剧高潮最终战",
+        "zh-TW": "36 秒暗黑超自然番劇高潮最終戰"
       },
       "description": {
         "en": "36-second theatrical Japanese 2D hand-drawn supernatural action climax driven by a 12,000-character shot-by-shot prompt.",
-        "zh": "1.2 万字符超长分镜脚本驱动的 36 秒日系手绘暗黑超自然动漫高潮战，镜头切换与打击节奏极度紧凑。"
+        "zh": "1.2 万字符超长分镜脚本驱动的 36 秒日系手绘暗黑超自然动漫高潮战，镜头切换与打击节奏极度紧凑。",
+        "zh-TW": "1.2 萬字元超長分鏡腳本驅動的 36 秒日系手繪暗黑超自然動漫高潮戰，鏡頭切換與打擊節奏緊湊。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -2101,11 +1876,13 @@
       "slug": "snowy-christmas-night-anime-fight-edit",
       "title": {
         "en": "Snowy Christmas Night Anime Fight Edit",
-        "zh": "雪夜圣诞深蓝与金红光效动漫激战"
+        "zh": "雪夜圣诞深蓝与金红光效动漫激战",
+        "zh-TW": "雪夜聖誕深藍與金紅光效動漫激戰"
       },
       "description": {
         "en": "45-second moody 2D anime fight set on a snowy Christmas night with deep blue shadows pierced by gold, green, and red energy bursts.",
-        "zh": "45 秒圣诞雪夜氛围感 2D 动漫打斗，深蓝暗夜基底与金、绿、红高能光效碰撞出极速剪辑感。"
+        "zh": "45 秒圣诞雪夜氛围感 2D 动漫打斗，深蓝暗夜基底与金、绿、红高能光效碰撞出极速剪辑感。",
+        "zh-TW": "45 秒聖誕雪夜氛圍感 2D 動漫打鬥，深藍暗夜基底與金、綠、紅光效碰撞出明快剪輯感。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -2145,11 +1922,13 @@
       "slug": "wu-song-versus-tiger-jingyang-ridge",
       "title": {
         "en": "Wu Song vs. the Tiger on Jingyang Ridge",
-        "zh": "45 秒手绘二维水浒武松景阳冈打虎"
+        "zh": "45 秒手绘二维水浒武松景阳冈打虎",
+        "zh-TW": "45 秒手繪二維水滸武松景陽岡打虎"
       },
       "description": {
         "en": "45-second hand-drawn 2D ink-on-paper action short expanding a single dusk opening frame into Wu Song's continuous encounter with the tiger.",
-        "zh": "45 秒手绘 2D 粗纸水墨动作短片，从黄昏景阳冈单张首帧直出武松赤手空拳搏虎全过程与三色冲击帧。"
+        "zh": "45 秒手绘 2D 粗纸水墨动作短片，从黄昏景阳冈单张首帧直出武松赤手空拳搏虎全过程与三色冲击帧。",
+        "zh-TW": "45 秒手繪 2D 粗紙水墨動作短片，從黃昏景陽岡單張首幀直出武松赤手空拳搏虎全過程與三色衝擊幀。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -2190,11 +1969,13 @@
       "slug": "night-shift-diner-chef-anime-fight",
       "title": {
         "en": "Night Shift Diner Chef — Seinen Fight",
-        "zh": "别惹深夜食堂大厨：45 秒青年向格斗"
+        "zh": "别惹深夜食堂大厨：45 秒青年向格斗",
+        "zh-TW": "別惹深夜食堂大廚：45 秒青年向格鬥"
       },
       "description": {
         "en": "45-second grounded seinen anime action sequence inside a late-night diner where the unassuming cook handles an ambush effortlessly.",
-        "zh": "45 秒青年向写实比例动漫短片，深夜食堂温和厨师面对挑衅者行云流水反杀全场。"
+        "zh": "45 秒青年向写实比例动漫短片，深夜食堂温和厨师面对挑衅者行云流水反杀全场。",
+        "zh-TW": "45 秒青年向寫實比例動漫短片，深夜食堂溫和廚師面對挑釁者行雲流水反制全場。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -2235,11 +2016,13 @@
       "slug": "yuasa-style-orc-black-market-brawl",
       "title": {
         "en": "Yuasa-Style Fisheye Orc Black Market Fight",
-        "zh": "汤浅政明式 12mm 鱼眼兽人黑市狂气对战"
+        "zh": "汤浅政明式 12mm 鱼眼兽人黑市狂气对战",
+        "zh-TW": "湯淺政明式 12mm 魚眼獸人黑市狂氣對戰"
       },
       "description": {
         "en": "45-second wild action animation inspired by Masaaki Yuasa, combining 12mm extreme fisheye distortion, anti-gravity spins, and smear frames.",
-        "zh": "45 秒汤浅政明式狂气运镜动作动画：从中世纪兽人黑市无缝起动，12mm 极端鱼眼畸变与反重力长镜狂飙。"
+        "zh": "45 秒汤浅政明式狂气运镜动作动画：从中世纪兽人黑市无缝起动，12mm 极端鱼眼畸变与反重力长镜狂飙。",
+        "zh-TW": "45 秒湯淺政明式狂氣運鏡動作動畫：從中世紀獸人黑市無縫啟動，12mm 極端魚眼畸變與反重力長鏡狂飆。"
       },
       "category": "animation",
       "workflowMode": "image-to-video",
@@ -2280,11 +2063,13 @@
       "slug": "pampas-field-dual-swordswomen-duel",
       "title": {
         "en": "Pampas Field Dual Swordswomen Duel",
-        "zh": "芒草荒野双女剑客 45 秒不间断剑戟决战"
+        "zh": "芒草荒野双女剑客 45 秒不间断剑戟决战",
+        "zh-TW": "芒草荒野雙女劍客 45 秒不間斷劍戟決戰"
       },
       "description": {
         "en": "45-second non-stop hand-drawn 2D cel sword fight locked between opening and closing frames with zero dialogue or pause.",
-        "zh": "1.3 万字精细脚本驱动的 45 秒纯 2D 赛璐珞双女剑客不间断对决，首尾帧精准锁控从芒草荒野一路拼杀。"
+        "zh": "1.3 万字精细脚本驱动的 45 秒纯 2D 赛璐珞双女剑客不间断对决，首尾帧精准锁控从芒草荒野一路拼杀。",
+        "zh-TW": "1.3 萬字精細腳本驅動的 45 秒純 2D 賽璐珞雙女劍客不間斷對決，首尾幀鎖控從芒草荒野一路拼殺。"
       },
       "category": "cinematic-action",
       "workflowMode": "image-to-video",
@@ -2325,11 +2110,13 @@
       "slug": "college-volleyball-decisive-rally-anime",
       "title": {
         "en": "Decisive College Volleyball Rally Anime",
-        "zh": "10 秒剧场版高校排球决胜回合动画"
+        "zh": "10 秒剧场版高校排球决胜回合动画",
+        "zh-TW": "10 秒劇場版高校排球決勝回合動畫"
       },
       "description": {
         "en": "10-second theatrical 2D Japanese sports anime capturing one decisive indoor volleyball rally with sharp athletic anatomy and camera sweeps.",
-        "zh": "10 秒剧场版水准日系体育动画：完整呈现高校排球大赛一记高燃鱼跃救球、二传与扣杀决胜回合。"
+        "zh": "10 秒剧场版水准日系体育动画：完整呈现高校排球大赛一记高燃鱼跃救球、二传与扣杀决胜回合。",
+        "zh-TW": "10 秒劇場版水準日系體育動畫：完整呈現高校排球大賽一記魚躍救球、二傳與扣殺決勝回合。"
       },
       "category": "animation",
       "workflowMode": "text-generation",
@@ -2369,11 +2156,13 @@
       "slug": "wwe-raw-2010-shaky-ringside-parody",
       "title": {
         "en": "2010 TV Wrestling Broadcast Comedy Bout",
-        "zh": "2010 年电视摔角转播风搞笑擂台对决"
+        "zh": "2010 年电视摔角转播风搞笑擂台对决",
+        "zh-TW": "2010 年電視摔角轉播風搞笑擂台對決"
       },
       "description": {
         "en": "15-second 2010 live TV wrestling broadcast parody with blown-out arena lights, shaky ringside cameras, and loud canvas thumps.",
-        "zh": "15 秒 2010 年 WWE 直播镜头质感搞笑摔角对决：晃动擂台边机位、过曝场馆灯光与震撼摔垫音效。"
+        "zh": "15 秒 2010 年 WWE 直播镜头质感搞笑摔角对决：晃动擂台边机位、过曝场馆灯光与震撼摔垫音效。",
+        "zh-TW": "15 秒 2010 年 WWE 直播鏡頭質感搞笑摔角對決：晃動擂台邊機位、過曝場館燈光與震撼摔墊音效。"
       },
       "category": "performance",
       "workflowMode": "text-generation",
@@ -2413,11 +2202,13 @@
       "slug": "tv-anime-high-speed-blade-clash",
       "title": {
         "en": "TV Anime High-Speed Action Clash",
-        "zh": "TV 动画级高速刀光与冲击帧短镜"
+        "zh": "TV 动画级高速刀光与冲击帧短镜",
+        "zh-TW": "TV 動畫級高速刀光與衝擊幀短鏡"
       },
       "description": {
         "en": "3-second sharp Japanese TV action anime cut demonstrating clean line art, cel shading, speed lines, and dramatic impact frames.",
-        "zh": "3 秒日本现代 TV 动作番级高燃短镜，展示 Kling 4.5 极短片段下的锐利线稿、速度线与冲击帧爆发力。"
+        "zh": "3 秒日本现代 TV 动作番级高燃短镜，展示 Kling 4.5 极短片段下的锐利线稿、速度线与冲击帧爆发力。",
+        "zh-TW": "3 秒日本現代 TV 動作番級高燃短鏡，展現 Kling 4.5 在極短片段下的銳利線稿、速度線與衝擊幀張力。"
       },
       "category": "animation",
       "workflowMode": "text-generation",
@@ -2454,59 +2245,16 @@
       }
     },
     {
-      "slug": "ugc-creator-product-swap-commercial",
-      "title": {
-        "en": "AI UGC Creator & Product Ad Workflow",
-        "zh": "低成本 AI UGC 品牌带货短视频广告"
-      },
-      "description": {
-        "en": "15-second AI UGC social commercial demonstrating natural presenter gestures, facial expressions, and product focus without hiring an influencer.",
-        "zh": "15 秒社交媒体 UGC 品牌带货短视频模板，自然主播手势与产品展示一气呵成。"
-      },
-      "category": "brand-film",
-      "workflowMode": "image-to-video",
-      "mode": "image-to-video",
-      "duration": "15s",
-      "aspectRatio": "1:1",
-      "ingredients": [
-        "Text prompt",
-        "Start frame"
-      ],
-      "source": {
-        "kind": "x",
-        "name": "@heyitskevinai",
-        "url": "https://x.com/heyitskevinai/status/2132857951895572797"
-      },
-      "outputStatus": "source-verified",
-      "promptVisibility": "same-post",
-      "promptSourceUrls": [
-        "https://x.com/heyitskevinai/status/2132857951895572797"
-      ],
-      "modelEvidenceUrls": [
-        "https://x.com/heyitskevinai/status/2132857951895572797"
-      ],
-      "prompt": "Recreate Video 1 shot for shot, replacing the creator with the character from Image 1 and the product with the product from Image 2.\n\nPreserve the original actions, gestures, facial expressions, camera movements, transitions, pacing and editing rhythm.\n\nCreate a new realistic environment suitable for the character and product.\n\nKeep the original dialogue, vocal delivery and audio timing. Adapt product-specific details when necessary.\n\nStrictly maintain character identity and product appearance throughout. Ensure natural interactions, accurate lip-sync and authentic UGC aesthetics.\n\nMatch the original duration and aspect ratio. No text overlays or watermarks.\"\n\nit literally costs less than my breakfast.\n\nthank me later",
-      "rightsStatus": "source-attributed; redistribution-rights-not-verified",
-      "media": {
-        "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/ugc-creator-product-swap-commercial/video-9885f33a8d172653.webm",
-        "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/ugc-creator-product-swap-commercial/poster-b198cc0aa4aa481d.webp",
-        "format": "video/webm",
-        "videoBytes": 1888070,
-        "videoSha256": "9885f33a8d1726537962486aba3c327f4253a447bab1fcc6600b608eebd1b2a0",
-        "thumbnailBytes": 124702,
-        "thumbnailSha256": "b198cc0aa4aa481da5d9e1814d6373acd2fd66ede31d57aa5a9a01a7ae777610",
-        "hasAudio": true
-      }
-    },
-    {
       "slug": "omaha-beach-1944-giant-mechs",
       "title": {
         "en": "Omaha Beach 1944 — Alternate History Mechs",
-        "zh": "架空历史 1944 诺曼底海滩巨型蒸汽机甲"
+        "zh": "架空历史 1944 诺曼底海滩巨型蒸汽机甲",
+        "zh-TW": "架空歷史 1944 諾曼第海灘巨型蒸汽機甲"
       },
       "description": {
         "en": "12-second alternate-history war spectacle where 1944 landing craft charge toward towering piston-legged mechanical walkers.",
-        "zh": "12 秒架空历史战争奇观：1944 年诺曼底登陆艇冲向烟囱轰鸣、活塞巨足迈进的钢铁巨型机甲。"
+        "zh": "12 秒架空历史战争奇观：1944 年诺曼底登陆艇冲向烟囱轰鸣、活塞巨足迈进的钢铁巨型机甲。",
+        "zh-TW": "12 秒架空歷史戰爭奇觀：1944 年諾曼第登陸艇衝向煙囪轟鳴、活塞巨足邁進的鋼鐵巨型機甲。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -2546,11 +2294,13 @@
       "slug": "epic-45s-photoreal-war-battlefield",
       "title": {
         "en": "45s Epic Photorealistic War Film",
-        "zh": "45 秒宏大尺度写实战争电影长片片段"
+        "zh": "45 秒宏大尺度写实战争电影长片片段",
+        "zh-TW": "45 秒宏大尺度寫實戰爭電影長片片段"
       },
       "description": {
         "en": "45-second large-scale photorealistic war film sequence holding soldier anatomy, smoke physics, and battleground continuity.",
-        "zh": "45 秒宏大尺度写实战争电影片段，稳定保持士兵身形面容、爆炸烟尘物理与战场空间连贯性。"
+        "zh": "45 秒宏大尺度写实战争电影片段，稳定保持士兵身形面容、爆炸烟尘物理与战场空间连贯性。",
+        "zh-TW": "45 秒宏大尺度寫實戰爭電影片段，穩定維持士兵身形面容、爆炸煙塵物理與戰場空間連貫性。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -2590,11 +2340,13 @@
       "slug": "christmas-kitchen-elf-turkey-heist-45s",
       "title": {
         "en": "Christmas Kitchen Elf Turkey Heist (45s)",
-        "zh": "圣诞厨房小精灵偷火鸡 45 秒竖屏喜剧"
+        "zh": "圣诞厨房小精灵偷火鸡 45 秒竖屏喜剧",
+        "zh-TW": "聖誕廚房小精靈偷火雞 45 秒豎屏喜劇"
       },
       "description": {
         "en": "45-second vertical 9:16 photorealistic slapstick Christmas comedy in a fairy-lit kitchen using start and end frame anchoring.",
-        "zh": "45 秒 9:16 竖屏写实圣诞厨房喜剧：通过首尾帧锁定人物与温馨厨房，上演小精灵智偷火鸡大戏。"
+        "zh": "45 秒 9:16 竖屏写实圣诞厨房喜剧：通过首尾帧锁定人物与温馨厨房，上演小精灵智偷火鸡大戏。",
+        "zh-TW": "45 秒 9:16 豎屏寫實聖誕廚房喜劇：透過首尾幀鎖定人物與溫馨廚房，上演小精靈智偷火雞戲碼。"
       },
       "category": "comedy",
       "workflowMode": "image-to-video",
@@ -2635,11 +2387,13 @@
       "slug": "rainy-neon-rooftop-parkour-vertical",
       "title": {
         "en": "Rainy Neon Rooftop Parkour — Vertical Take",
-        "zh": "雨夜霓虹天台橙色跑鞋 40 秒竖屏跑酷"
+        "zh": "雨夜霓虹天台橙色跑鞋 40 秒竖屏跑酷",
+        "zh-TW": "雨夜霓虹天台橘色跑鞋 40 秒豎屏跑酷"
       },
       "description": {
         "en": "40-second continuous vertical night shot tracking a hooded runner in bright orange sneakers sprinting across rain-slick neon rooftops.",
-        "zh": "40 秒 9:16 竖屏连续跟拍：穿醒目橙色运动鞋的连帽跑者从起跑姿势弹射冲刺，飞跃雨夜霓虹都市天台。"
+        "zh": "40 秒 9:16 竖屏连续跟拍：穿醒目橙色运动鞋的连帽跑者从起跑姿势弹射冲刺，飞跃雨夜霓虹都市天台。",
+        "zh-TW": "40 秒 9:16 豎屏連續跟拍：穿醒目橘色運動鞋的連帽跑者從起跑姿勢彈射衝刺，飛躍雨夜霓虹都市天台。"
       },
       "category": "cinematic-action",
       "workflowMode": "text-generation",
@@ -2679,11 +2433,13 @@
       "slug": "christmas-kitchen-turkey-sneak-10s",
       "title": {
         "en": "Christmas Kitchen Turkey Sneak (10s Beat)",
-        "zh": "圣诞厨房 10 秒分秒节奏喜剧测试"
+        "zh": "圣诞厨房 10 秒分秒节奏喜剧测试",
+        "zh-TW": "聖誕廚房 10 秒分秒節奏喜劇測試"
       },
       "description": {
         "en": "10-second vertical comedy beat test timed cleanly in 3-second blocks (0–3s, 3–6s, 6–10s) to verify character blocking before scaling to 45s.",
-        "zh": "10 秒竖屏精准时间轴喜剧测试（0-3s/3-6s/6-10s），展示用短时长先验调度节奏再扩展至 45 秒的实用工作流。"
+        "zh": "10 秒竖屏精准时间轴喜剧测试（0-3s/3-6s/6-10s），展示用短时长先验调度节奏再扩展至 45 秒的实用工作流。",
+        "zh-TW": "10 秒豎屏時間軸喜劇測試（0-3s/3-6s/6-10s），示範先用短時長驗證調度節奏再擴展至 45 秒的工作流。"
       },
       "category": "comedy",
       "workflowMode": "image-to-video",

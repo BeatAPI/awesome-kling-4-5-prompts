@@ -2,11 +2,13 @@
   "slug": "epic-45s-photoreal-war-battlefield",
   "title": {
     "en": "45s Epic Photorealistic War Film",
-    "zh": "45 秒宏大尺度写实战争电影长片片段"
+    "zh": "45 秒宏大尺度写实战争电影长片片段",
+    "zh-TW": "45 秒宏大尺度寫實戰爭電影長片片段"
   },
   "description": {
     "en": "45-second large-scale photorealistic war film sequence holding soldier anatomy, smoke physics, and battleground continuity.",
-    "zh": "45 秒宏大尺度写实战争电影片段，稳定保持士兵身形面容、爆炸烟尘物理与战场空间连贯性。"
+    "zh": "45 秒宏大尺度写实战争电影片段，稳定保持士兵身形面容、爆炸烟尘物理与战场空间连贯性。",
+    "zh-TW": "45 秒宏大尺度寫實戰爭電影片段，穩定維持士兵身形面容、爆炸煙塵物理與戰場空間連貫性。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",

@@ -2,11 +2,13 @@
   "slug": "cel-shaded-aerial-anime-combat",
   "title": {
     "en": "Cel-Shaded 2D Aerial Anime Combat",
-    "zh": "纯 2D 赛璐珞剧场版 45 秒空中激战"
+    "zh": "纯 2D 赛璐珞剧场版 45 秒空中激战",
+    "zh-TW": "純 2D 賽璐珞劇場版 45 秒空中激戰"
   },
   "description": {
     "en": "45-second continuous 24fps hand-drawn 2D cel anime aerial combat sequence with expressive smear frames and flying debris.",
-    "zh": "45 秒连续 24fps 纯 2D 赛璐珞手绘空中激战，双层哑光阴影、残影帧与透视飞石碎屑张力十足。"
+    "zh": "45 秒连续 24fps 纯 2D 赛璐珞手绘空中激战，双层哑光阴影、残影帧与透视飞石碎屑张力十足。",
+    "zh-TW": "45 秒連續 24fps 純 2D 賽璐珞手繪空中激戰，雙層霧面陰影、殘影幀與透視飛石碎屑張力十足。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",

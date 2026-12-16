@@ -2,11 +2,13 @@
   "slug": "wwe-raw-2010-shaky-ringside-parody",
   "title": {
     "en": "2010 TV Wrestling Broadcast Comedy Bout",
-    "zh": "2010 年电视摔角转播风搞笑擂台对决"
+    "zh": "2010 年电视摔角转播风搞笑擂台对决",
+    "zh-TW": "2010 年電視摔角轉播風搞笑擂台對決"
   },
   "description": {
     "en": "15-second 2010 live TV wrestling broadcast parody with blown-out arena lights, shaky ringside cameras, and loud canvas thumps.",
-    "zh": "15 秒 2010 年 WWE 直播镜头质感搞笑摔角对决：晃动擂台边机位、过曝场馆灯光与震撼摔垫音效。"
+    "zh": "15 秒 2010 年 WWE 直播镜头质感搞笑摔角对决：晃动擂台边机位、过曝场馆灯光与震撼摔垫音效。",
+    "zh-TW": "15 秒 2010 年 WWE 直播鏡頭質感搞笑摔角對決：晃動擂台邊機位、過曝場館燈光與震撼摔墊音效。"
   },
   "category": "performance",
   "workflowMode": "text-generation",

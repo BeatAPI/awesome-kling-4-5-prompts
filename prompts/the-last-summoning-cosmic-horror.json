@@ -2,19 +2,23 @@
   "slug": "the-last-summoning-cosmic-horror",
   "title": {
     "en": "The Last Summoning — Cosmic Horror",
-    "zh": "《最终召唤》暗黑宇宙恐怖短片"
+    "zh": "《最终召唤》暗黑宇宙恐怖短片",
+    "zh-TW": "《最終召喚》暗黑宇宙恐怖短片"
   },
   "description": {
     "en": "45-second photorealistic dark fantasy and cosmic horror short shot with monumental scale and ARRI Alexa visual grammar.",
-    "zh": "45 秒写实暗黑奇幻与宇宙恐怖短片，超长导演级脚本把控宏大尺度与压迫感视听。"
+    "zh": "45 秒写实暗黑奇幻与宇宙恐怖短片，超长导演级脚本把控宏大尺度与压迫感视听。",
+    "zh-TW": "45 秒寫實暗黑奇幻與宇宙恐怖短片，超長導演級腳本掌控宏大尺度與壓迫感視聽。"
   },
   "category": "horror",
-  "workflowMode": "text-generation",
-  "mode": "text-to-video",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
   "duration": "45s",
   "aspectRatio": "16:9",
   "ingredients": [
-    "Text prompt"
+    "Reference image",
+    "45s dark fantasy script",
+    "Audio cues"
   ],
   "source": {
     "kind": "x",

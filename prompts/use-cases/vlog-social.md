@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — Vlog & Social
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
+[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)
 
 ## 1. Late for School — Comedy Anime Short
 
@@ -118,9 +118,11 @@ No random actions, no teleportation, no character redesign, no distorted anatomy
 
 </details>
 
+> **API length note:** Verbatim creator prompt (5,442 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/video-a978219a909069b7.webm)
 
-**Source:** [@forcemis](https://x.com/forcemis/status/2132706691263369601) · 45s · 16:9 · comedy
+**Source:** [@forcemis](https://x.com/forcemis/status/2132706691263369601) · 45s · 16:9 · text-to-video · comedy
 
 ---
 
@@ -150,7 +152,7 @@ title: The Backyard Milk-Crate Launch
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm)
 
-**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132845886837240293) · 45s · 16:9 · vlog
+**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132845886837240293) · 45s · 16:9 · text-to-video · vlog
 
 ---
 
@@ -181,7 +183,7 @@ title: The Backyard Milk-Crate Launch
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/video-db5659c25c053126.webm)
 
-**Source:** [@Adam38363368936](https://x.com/Adam38363368936/status/2132856256323076269) · 45s · 16:9 · comedy
+**Source:** [@Adam38363368936](https://x.com/Adam38363368936/status/2132856256323076269) · 45s · 16:9 · image-to-video (reference image) · comedy
 
 ---
 
@@ -210,7 +212,7 @@ title: The Backyard Milk-Crate Launch
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-elf-turkey-heist-45s/video-b88b9fb48a8b9db7.webm)
 
-**Source:** [@amynys](https://x.com/amynys/status/2132876890645922000) · 45s · 9:16 · comedy
+**Source:** [@amynys](https://x.com/amynys/status/2132876890645922000) · 45s · 9:16 · image-to-video (reference image) · comedy
 
 ---
 
@@ -236,6 +238,6 @@ What happens in the video:
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-turkey-sneak-10s/video-7e505765febeccf3.webm)
 
-**Source:** [@amynys](https://x.com/amynys/status/2132876884769743011) · 10s · 9:16 · comedy
+**Source:** [@amynys](https://x.com/amynys/status/2132876884769743011) · 10s · 9:16 · image-to-video (reference image) · comedy
 
 ---

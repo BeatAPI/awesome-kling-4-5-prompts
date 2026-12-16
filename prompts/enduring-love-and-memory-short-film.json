@@ -2,19 +2,23 @@
   "slug": "enduring-love-and-memory-short-film",
   "title": {
     "en": "Enduring Love & Memory — 45s Short Film",
-    "zh": "关于爱、记忆与善意的 45 秒电影短片"
+    "zh": "关于爱、记忆与善意的 45 秒电影短片",
+    "zh-TW": "關於愛、記憶與善意的 45 秒電影短片"
   },
   "description": {
     "en": "45-second live-action dramatic short film exploring memory, grief, and quiet human kindness across multi-shot emotional beats.",
-    "zh": "45 秒真人电影感情感短片，通过多段精细分镜传递持久的爱、回忆与不期而遇的人间善意。"
+    "zh": "45 秒真人电影感情感短片，通过多段精细分镜传递持久的爱、回忆与不期而遇的人间善意。",
+    "zh-TW": "45 秒真人電影感敘事短片，透過多段精細分鏡傳遞長久相伴的愛、回憶與不期而遇的人間善意。"
   },
   "category": "cinematic-story",
-  "workflowMode": "text-generation",
-  "mode": "text-to-video",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
   "duration": "45s",
   "aspectRatio": "16:9",
   "ingredients": [
-    "Text prompt"
+    "Reference image",
+    "45s live-action short script",
+    "Audio cues"
   ],
   "source": {
     "kind": "x",

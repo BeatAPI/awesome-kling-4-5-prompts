@@ -2,11 +2,13 @@
   "slug": "christmas-kitchen-turkey-sneak-10s",
   "title": {
     "en": "Christmas Kitchen Turkey Sneak (10s Beat)",
-    "zh": "圣诞厨房 10 秒分秒节奏喜剧测试"
+    "zh": "圣诞厨房 10 秒分秒节奏喜剧测试",
+    "zh-TW": "聖誕廚房 10 秒分秒節奏喜劇測試"
   },
   "description": {
     "en": "10-second vertical comedy beat test timed cleanly in 3-second blocks (0–3s, 3–6s, 6–10s) to verify character blocking before scaling to 45s.",
-    "zh": "10 秒竖屏精准时间轴喜剧测试（0-3s/3-6s/6-10s），展示用短时长先验调度节奏再扩展至 45 秒的实用工作流。"
+    "zh": "10 秒竖屏精准时间轴喜剧测试（0-3s/3-6s/6-10s），展示用短时长先验调度节奏再扩展至 45 秒的实用工作流。",
+    "zh-TW": "10 秒豎屏時間軸喜劇測試（0-3s/3-6s/6-10s），示範先用短時長驗證調度節奏再擴展至 45 秒的工作流。"
   },
   "category": "comedy",
   "workflowMode": "image-to-video",

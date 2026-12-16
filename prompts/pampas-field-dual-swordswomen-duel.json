@@ -2,11 +2,13 @@
   "slug": "pampas-field-dual-swordswomen-duel",
   "title": {
     "en": "Pampas Field Dual Swordswomen Duel",
-    "zh": "芒草荒野双女剑客 45 秒不间断剑戟决战"
+    "zh": "芒草荒野双女剑客 45 秒不间断剑戟决战",
+    "zh-TW": "芒草荒野雙女劍客 45 秒不間斷劍戟決戰"
   },
   "description": {
     "en": "45-second non-stop hand-drawn 2D cel sword fight locked between opening and closing frames with zero dialogue or pause.",
-    "zh": "1.3 万字精细脚本驱动的 45 秒纯 2D 赛璐珞双女剑客不间断对决，首尾帧精准锁控从芒草荒野一路拼杀。"
+    "zh": "1.3 万字精细脚本驱动的 45 秒纯 2D 赛璐珞双女剑客不间断对决，首尾帧精准锁控从芒草荒野一路拼杀。",
+    "zh-TW": "1.3 萬字精細腳本驅動的 45 秒純 2D 賽璐珞雙女劍客不間斷對決，首尾幀鎖控從芒草荒野一路拼殺。"
   },
   "category": "cinematic-action",
   "workflowMode": "image-to-video",

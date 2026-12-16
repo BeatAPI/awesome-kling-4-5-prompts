@@ -2,11 +2,13 @@
   "slug": "snowy-old-town-christmas-delivery",
   "title": {
     "en": "The Christmas Delivery — Blue Hour One-Take",
-    "zh": "蓝调雪夜老城圣诞速递 45 秒连续镜头"
+    "zh": "蓝调雪夜老城圣诞速递 45 秒连续镜头",
+    "zh-TW": "藍調雪夜老城聖誕速遞 45 秒連續鏡頭"
   },
   "description": {
     "en": "45-second pure text-to-video continuous shot through a snowy old-town street at blue hour building toward a warm Christmas reveal.",
-    "zh": "45 秒纯文生视频电影感连续长镜头：漫步蓝调时刻飘雪老城街巷，最终汇聚于温暖的圣诞派送瞬间。"
+    "zh": "45 秒纯文生视频电影感连续长镜头：漫步蓝调时刻飘雪老城街巷，最终汇聚于温暖的圣诞派送瞬间。",
+    "zh-TW": "45 秒純文生影片電影感連續長鏡頭：漫步藍調時刻飄雪老城街巷，最終匯聚於溫暖的聖誕派送瞬間。"
   },
   "category": "cinematic-story",
   "workflowMode": "text-generation",

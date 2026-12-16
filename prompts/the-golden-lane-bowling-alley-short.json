@@ -2,11 +2,13 @@
   "slug": "the-golden-lane-bowling-alley-short",
   "title": {
     "en": "The Golden Lane — 24-Shot Bowling Story",
-    "zh": "《黄金球道》24 镜头保龄球馆短片"
+    "zh": "《黄金球道》24 镜头保龄球馆短片",
+    "zh-TW": "《黃金球道》24 鏡頭保齡球館短片"
   },
   "description": {
     "en": "45-second multi-shot narrative set in a stylized bowling alley directed from a single opening frame across 24 timed beats.",
-    "zh": "由单张首帧延展出的 24 镜保龄球馆故事短片，角色与复古场景在高频剪辑中保持高度一致。"
+    "zh": "由单张首帧延展出的 24 镜保龄球馆故事短片，角色与复古场景在高频剪辑中保持高度一致。",
+    "zh-TW": "由單張首幀延展出的 24 鏡保齡球館故事短片，角色與復古場景在密集剪輯中保持一致。"
   },
   "category": "cinematic-story",
   "workflowMode": "image-to-video",

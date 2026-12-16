@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — horror
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. The Last Summoning — Cosmic Horror
 
@@ -306,9 +306,11 @@ The entire sequence is built around a progressive transfer of power. The necroma
 
 </details>
 
+> **API length note:** Verbatim creator prompt (13,318 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm)
 
-**Source:** [@techhalla](https://x.com/techhalla/status/2132687098834829537) · 45s · 16:9 · horror
+**Source:** [@techhalla](https://x.com/techhalla/status/2132687098834829537) · 45s · 16:9 · image-to-video (reference image) · horror
 
 ---
 
@@ -341,7 +343,7 @@ Suddenly, a knock at the door breaks the silence. Startled, she turns sharply to
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm)
 
-**Source:** [@misslaidlaw](https://x.com/misslaidlaw/status/2132597644942102734) · 20s · 16:9 · horror
+**Source:** [@misslaidlaw](https://x.com/misslaidlaw/status/2132597644942102734) · 20s · 16:9 · image-to-video (reference image) · horror
 
 ---
 
@@ -372,6 +374,6 @@ Only the six specified lines, each once, correct speaker and accurate lip sync. 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132657103387156487) · 45s · 16:9 · horror
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132657103387156487) · 45s · 16:9 · image-to-video (reference image) · horror
 
 ---

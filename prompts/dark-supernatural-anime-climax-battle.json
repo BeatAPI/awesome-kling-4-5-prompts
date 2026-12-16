@@ -2,11 +2,13 @@
   "slug": "dark-supernatural-anime-climax-battle",
   "title": {
     "en": "Dark Supernatural Anime Climactic Battle",
-    "zh": "36 秒暗黑超自然番剧高潮最终战"
+    "zh": "36 秒暗黑超自然番剧高潮最终战",
+    "zh-TW": "36 秒暗黑超自然番劇高潮最終戰"
   },
   "description": {
     "en": "36-second theatrical Japanese 2D hand-drawn supernatural action climax driven by a 12,000-character shot-by-shot prompt.",
-    "zh": "1.2 万字符超长分镜脚本驱动的 36 秒日系手绘暗黑超自然动漫高潮战，镜头切换与打击节奏极度紧凑。"
+    "zh": "1.2 万字符超长分镜脚本驱动的 36 秒日系手绘暗黑超自然动漫高潮战，镜头切换与打击节奏极度紧凑。",
+    "zh-TW": "1.2 萬字元超長分鏡腳本驅動的 36 秒日系手繪暗黑超自然動漫高潮戰，鏡頭切換與打擊節奏緊湊。"
   },
   "category": "cinematic-action",
   "workflowMode": "image-to-video",

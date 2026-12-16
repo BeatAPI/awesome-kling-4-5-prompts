@@ -1,30 +1,8 @@
 # Kling 4.5 Preview prompts — dialogue
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
-## 1. Rooftop Superpower Dialogue Scene
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/poster-5fe1e5ac0fdaa528.webp" alt="Rooftop Superpower Dialogue Scene video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and...</summary>
-
-~~~~text
-A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and says they will come when needed. The girl hovers up into the air and sees a large explosion in the city, she apologies and flies off. Epic action sequence, cutting every second to when she lands to see a group of enemies attacking a building.
-The fight is desperate, she is losing, she sees s flash of blue energy as her friend appears from the sky and defeatrs the enemies.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm)
-
-**Source:** [@jerrod_lew](https://x.com/jerrod_lew/status/2131492523864683001) · 33s · 16:9 · dialogue
-
----
-
-## 2. Rainy Evening Family Dinner Drama
+## 1. Rainy Evening Family Dinner Drama
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/poster-c1e561761f816672.webp" alt="Rainy Evening Family Dinner Drama video preview" width="700" />
@@ -68,14 +46,12 @@ LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a li
 [Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.
 
 [Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.
-
-2/2
 ~~~~
 
 </details>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm)
 
-**Source:** [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · 45s · 16:9 · dialogue
+**Source:** [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · 45s · 16:9 · text-to-video · dialogue
 
 ---

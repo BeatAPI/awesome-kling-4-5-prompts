@@ -2,11 +2,13 @@
   "slug": "late-for-school-comedy-anime-short",
   "title": {
     "en": "Late for School — Comedy Anime Short",
-    "zh": "《上学迟到》45 秒日系校园喜剧动画"
+    "zh": "《上学迟到》45 秒日系校园喜剧动画",
+    "zh-TW": "《上學遲到》45 秒日系校園喜劇動畫"
   },
   "description": {
     "en": "45-second hand-drawn Japanese comedy anime sprint to school with vibrant colors, expressive slapstick timing, and pure text-to-video generation.",
-    "zh": "45 秒纯文生视频日系校园喜剧动画，明快色彩与夸张肢体喜剧节奏全程高能。"
+    "zh": "45 秒纯文生视频日系校园喜剧动画，明快色彩与夸张肢体喜剧节奏全程高能。",
+    "zh-TW": "45 秒純文生影片日系校園喜劇動畫，明快色彩與誇張肢體喜劇節奏全程連貫。"
   },
   "category": "comedy",
   "workflowMode": "text-generation",

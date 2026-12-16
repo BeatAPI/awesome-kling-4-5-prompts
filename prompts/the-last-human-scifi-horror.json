@@ -2,11 +2,13 @@
   "slug": "the-last-human-scifi-horror",
   "title": {
     "en": "The Last Human — Sci-Fi Horror",
-    "zh": "《最后的人类》写实科幻恐怖短片"
+    "zh": "《最后的人类》写实科幻恐怖短片",
+    "zh-TW": "《最後的人類》寫實科幻恐怖短片"
   },
   "description": {
     "en": "45-second widescreen 24fps live-action sci-fi horror starting from an exact opening frame with deliberate hard cuts.",
-    "zh": "45 秒 16:9 24fps 真人写实科幻恐怖短片，精准承接首帧画面，以冷峻硬切推进压迫感剧情。"
+    "zh": "45 秒 16:9 24fps 真人写实科幻恐怖短片，精准承接首帧画面，以冷峻硬切推进压迫感剧情。",
+    "zh-TW": "45 秒 16:9 24fps 真人寫實科幻恐怖短片，承接首幀畫面，以冷峻硬切推進壓迫感劇情。"
   },
   "category": "horror",
   "workflowMode": "image-to-video",

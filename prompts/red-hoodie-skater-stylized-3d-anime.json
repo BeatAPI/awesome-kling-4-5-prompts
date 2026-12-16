@@ -2,11 +2,13 @@
   "slug": "red-hoodie-skater-stylized-3d-anime",
   "title": {
     "en": "Red Hoodie Skater — Stylized 3D Anime",
-    "zh": "红卫衣耳机滑板少年 3D 风格化动画"
+    "zh": "红卫衣耳机滑板少年 3D 风格化动画",
+    "zh-TW": "紅帽 T 耳機滑板少年 3D 風格化動畫"
   },
   "description": {
     "en": "45-second stylized 3D anime sequence following a dark-haired boy in a vibrant red hoodie and headphones carving through the city.",
-    "zh": "45 秒风格化 3D 动漫长片片段：穿亮红连帽衫与耳机的滑板少年在都市街道穿梭跃动，光影色彩明艳。"
+    "zh": "45 秒风格化 3D 动漫长片片段：穿亮红连帽衫与耳机的滑板少年在都市街道穿梭跃动，光影色彩明艳。",
+    "zh-TW": "45 秒風格化 3D 動漫長片片段：穿亮紅連帽衫與耳機的滑板少年在都市街道穿梭躍動，光影色彩明豔。"
   },
   "category": "animation",
   "workflowMode": "text-generation",

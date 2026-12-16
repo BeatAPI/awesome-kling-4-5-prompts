@@ -2,11 +2,13 @@
   "slug": "master-stops-student-sword-strike",
   "title": {
     "en": "Master Stops Student's Strongest Strike",
-    "zh": "师父纹丝不动化解徒弟全力一击"
+    "zh": "师父纹丝不动化解徒弟全力一击",
+    "zh-TW": "師父紋絲不動化解徒弟全力一擊"
   },
   "description": {
     "en": "30-second high-end 2D anime sword duel where a calm master deflects a student's all-out attack without taking a single step.",
-    "zh": "30 秒精致 2D 动漫剑道对决：徒弟倾尽全力猛攻，师父寸步未移仅轻沉剑锋便稳稳化解。"
+    "zh": "30 秒精致 2D 动漫剑道对决：徒弟倾尽全力猛攻，师父寸步未移仅轻沉剑锋便稳稳化解。",
+    "zh-TW": "30 秒細緻 2D 動漫劍道對決：徒弟傾盡全力猛攻，師父寸步未移僅輕沉劍鋒便穩穩化解。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",

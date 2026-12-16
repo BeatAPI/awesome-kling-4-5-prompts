@@ -4,16 +4,18 @@
 
 # Awesome Kling 4.5 Prompts
 
-Source-backed **Kling 4.5 Preview** video prompts with playable WebM examples (preserving native stereo audio) and original creator attribution, curated by [BeatAPI](https://beatapi.io).
+Source-backed **Kling 4.5 Preview** video prompts with playable WebM examples (preserving each source clip's audio track) and original creator attribution, curated by [BeatAPI](https://beatapi.io).
 
-**[Browse the live prompt gallery](https://beatapi.io/kling-4-5-prompts)** ·
+**[Browse the full prompt index](./prompts/README.md)** ·
 **[Use Kling 4.5 via API](https://beatapi.io/kling-4.5-api)** ·
 **[中文说明](./README.zh-CN.md)** ·
 **[Contribute a prompt](https://github.com/BeatAPI/awesome-kling-4-5-prompts/issues/new?template=prompt.yml)**
 
 ## Quick guide
 
-**Direct the 45s timeline → Iterate in 480p Draft Mode → Lock native audio & dialogue.** Kling 4.5 Preview generates up to 45 seconds of continuous 1080p video in one pass with synced stereo music, SFX, and lip-synced speech across 26+ languages. Screen pacing cheaply at 480p (`$0.049/s` on BeatAPI), then promote the winning take directly to 1080p (`$0.1576/s`).
+**Direct the 45s timeline → Iterate in 480p Draft Mode → Lock audio & dialogue cues.** Kling 4.5 Preview generates up to 45 seconds of continuous 1080p video in one pass with synced music, SFX, and lip-synced speech across 18+ languages. Screen pacing cheaply at 480p (`$0.392` for 8s on BeatAPI), then promote the winning take directly to 1080p (`$1.2608` for 8s).
+
+> **API prompt limit (5,000 chars):** Creator scripts are preserved verbatim below for study. The Kling 4.5 Preview API accepts up to **5,000 characters per request** — trim or split longer scripts by shot before sending to the API.
 
 [What is Kling 4.5 Preview? (Guide & Pricing)](https://beatapi.io/blog/what-is-kling-4-5-preview) ·
 [Kling 4.5 Preview vs HappyWan](https://beatapi.io/blog/kling-4-5-preview-vs-happywan) ·
@@ -64,162 +66,63 @@ AUDIO: Epic sci-fi orchestral music, mechanical locking sounds, hydraulic moveme
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm)
 
-**Source:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935) · 45s · 16:9 · cinematic action
+**Source:** [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132544359795146935) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
-### 2. Momo Lights the Christmas Town
+### 2. Crimson Thunder — 2D Anime Fight
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/momo-christmas-lights-winter-story/video-6f88beea220d7b8a.webm">
-  <img src="./assets/readme-previews/momo-christmas-lights-winter-story.webp" alt="Momo Lights the Christmas Town video preview" width="700" />
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm">
+  <img src="./assets/readme-previews/crimson-thunder-theatrical-anime-fight.webp" alt="Crimson Thunder — 2D Anime Fight video preview" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。 【絵と時間】...</summary>
+<summary><strong>Prompt</strong> — TITLE: CRIMSON THUNDER DURATION: 45 seconds ASPECT RATIO: 16:9 Premium hand-drawn Japanese 2D action anime, theatrical animation quality, exceptional sakuga, intricate character...</summary>
 
 ~~~~text
-冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。
+TITLE: CRIMSON THUNDER
 
-【絵と時間】
-輪郭線をほぼ使わず、大きな不揃いの色面を重ねる。乾いた平筆の掠れ、角の欠け、頬の丸い一刷毛。冬の光が当たる面は絵具を置かず紙の乳白を残す。雪の坂に青鼠の三角屋根が重なる小さな街。低い石壁、色違いの板戸、黒い街灯。同じ街が部屋の窓から見え、路地の先の並木が石畳の広場へ続く。遠景は粉雪の白に溶ける。橙の室内、桃色の夕暮れ、薄紫、群青の夜へ段階的に移る。夜にも雪の反射と灯りの芯に同じ紙の白。光を全体にぼかさない。
-24fpsの作画設計。基本は三コマ打ち、同じ絵を3フレーム保持して次の新しい絵へ飛ぶ。1秒につき基本8枚の異なる絵を見せる。ゆっくりした動きは絵と絵の間隔を狭く、速い動きは大きく飛ばす。加速や素早い身振りでは2フレームごとに絵を替える。飛び出しと点灯の瞬間だけ毎フレーム描き替える。新しい絵ごとにシルエット、髪の束、布の陰、白く抜く形、筆跡の位置まで描き直す。微細なパカつきは残し、明度全体は安定。一枚絵のパーツを引き伸ばす動き、貼り付いた質感、滑らかな中割り補間、残像ぼかし、写実CGを避ける。
+DURATION: 45 seconds
+ASPECT RATIO: 16:9
 
-【登場人物】
-モモ＝開始画右の小人。淡い桃髪を後ろで一つに結び、珊瑚色の肌、丸い頬、太い黒の半目。くすみ青のセーターと青緑の縞パンツ。外ではその上に藍の短いコート、白縁の朱赤い帽子、焦茶の短靴。ふさの根と耳は隠さない。無精だが手つきは正確。
-エルフはモモ一人だけ。二頭身で大人の膝丈、耳は開始画どおり上の縁だけが短く尖り、先端と耳たぶは柔らかく丸い。帽子の下にも同じ小さな珊瑚色の耳を見せる。翼なしで飛ぶ。人間は丸耳で地面に立つ。深緑のコートを着た父は七頭身。水色のニット帽と黄色いミトンの子は四頭身でモモの倍以上の背丈。父子は同じ服のまま。
+Premium hand-drawn Japanese 2D action anime, theatrical animation quality, exceptional sakuga, intricate character designs, sharp expressive linework, dramatic cel shading, hand-painted environments and spectacular elemental effects.
 
-【反復する形】
-本に挟める赤い二つ折りカードが一枚。立体絵本と同じ簡単な紙の仕掛け。開くと折り目を支点に紙のサンタが起き、畳むと平らになる。紙の白い切り口を残す。カードの外に本物のサンタは現れない。挟んだら本は閉じたまま。モモは返事をしない。
-魔法はページをめくる癖と同じ手首の返し。人差し指を下げる、下からすくう、返した手を止める。その後で一粒だけ光が離れる。空を飛ぶ間は両足が地面を離れ、止まっても宙に留まる。子どもの真似だけ光は出ない。
-飛行は近景ほど速く流れ、遠い屋根はほぼ残す。急加速とカメラの振りだけ、細い乾いた平筆を何本か素早く引く。先細りと掠れの位置を絵ごとに描き直し、顔の輪郭は読ませる。線は画面の縁に短く現れ、減速で断ち切る。近くの瓦や柱の形そのものを一瞬だけ乾いた筆の細い流線に描き替え、次の絵で長さや掠れを変える。
+Two warriors confront each other on the rooftop of an ancient Japanese fortress during a violent thunderstorm.
 
-【撮影と作画】
-全14カット。CUTの頭でだけ画を切り替える。一つのカット内はすべて地続きの芝居。固定カメラの区間は構図を保つ。区間は冒頭からの通算秒。時刻の横の「3フレームごと」などは新しい絵に切り替える間隔。各動作は指定区間の中で演じる。動きを止めた部分は同じ絵を保つ。効果の時刻は同じ画に筆線や光を重ねる短い時間。時刻も指示も画面には出さない。左右は画面基準。
-飛び出しは左手前。次は背後から奥へ追い、空中ブレーキで右へ振る。右下に飛んだ一粒の光を追って右へ並走し、並木で正面奥へ進む。室内の窓に見えた雪の街を通って、同じ広場にたどり着く。
+The first warrior is a young swordsman with messy black hair, a torn black kimono with crimson details and a katana surrounded by red lightning.
 
-[ 0–3秒 ] CUT 01　窓辺の読書
-〈0–0.458秒・3フレームごと〉横からの全身。モモは頭を右、足を左にして寝そべり、左を向く。開始画から動かさない。白い冬の昼下がり。橙の窓枠、霞む水色の家、手前にカップと本。右のソファでモモが赤茶の本を胸の上に開いている。黒い半目と長い横の構図を保つ。
-〈0.458–1.625秒・3フレームごと〉カメラ固定。手首と半目を同時に見せる。人差し指で頁の角を下からすくい、手首を軽く返す。紙の裏の白が一瞬頬を照らす。頁の音に窓の方から鈴が重なる。後の魔法の原型。
-〈1.625–2.167秒・2フレームごと〉窓から胸元まで一画面に収める。左上の窓の隙間から小さな朱赤の二つ折りカードが風に乗って入り、ひとひら返って右下へ。モモは目だけで追う。
-　効果 1.708–2.083秒　紙の後ろに左上へ尾を引く桃色の細い掠れ。
-〈2.167–3秒〉カメラ固定。カードは本の上端をかすめ、胸と見開きの手前の縁の間に平たく落ちる。青い胸元が少し沈む。胸元が沈んだところでカードと体が静止し、赤い表紙の四隅を見せる。
+His opponent is a tall silver-haired female warrior wearing elegant white and indigo battle armor, wielding a long sword charged with blue electricity.
 
-[ 3–6.25秒 ] CUT 02　頭頂越しのお願い
-〈3–3.542秒・2フレームごと〉寝たままの頭頂越しに、わずかに見下ろす。枕側から足元を見る。手前右下に寝たままの桃髪の頭頂だけを大きく入れる。中央やや左に開いた本。その手前の赤いカードが自ら開く。内側は無地の乳白。画面右には実際の窓と冬の街が見える。
-〈3.542–4.417秒・3フレームごと〉頭頂と窓を残して固定。折り目を支点に、赤い帽子と白ひげの厚紙のサンタがモモの方へ起きる。根元に白い折り足。サンタの周りは無地。
-　効果 3.583–3.792秒　折り足に小さな赤茶の影。
-〈4.417–5.417秒・3フレームごと〉指の先と実景の窓を同じ画に置く。紙のサンタは顔を画面右に振り、片腕を水平に伸ばす。指先の延長に窓の外の青い三角屋根が並ぶ。指を止める。街の絵をカードに描かない。
-〈5.417–6.25秒・3フレームごと〉画角を保つ。腕を戻し、手前のモモに向き直る。両手を合わせて深く一礼。赤帽の先が下がったところを見せる。
+0–7 SECONDS:
+Extreme close-ups of their eyes, rain dripping from their faces, fingers tightening around sword handles. The camera travels rapidly between them at ground level. Lightning illuminates the fortress. Both warriors suddenly disappear from their positions.
 
-[ 6.25–10.417秒 ] CUT 03　本越しの無反応
-〈6.25–7.417秒・3フレームごと〉本の側から顔への切り返し。枕の高さを保つ。足元から枕側を見る。左手前に本とカード、その上に紙のサンタの背中と赤帽。中央やや右奥に寝転ぶモモの顔がほぼ正面から斜めに見える。両目を残す。ため息一つ、枕へ沈む。
-〈7.417–8.167秒・2フレームごと〉左前の本と右奥の顔を保つ。モモが指の腹で紙のサンタの背を押す。折り目でぱたりと平らになり、カードを二つに閉じる。奥の顔は無表情。
-〈8.167–8.833秒・3フレームごと〉本の縁が手に隠れない。畳んだカードを読みかけの頁に挟む。本の白い小口から、朱赤のカードの角が小さな三角に一つだけのぞく。
-〈8.833–9.417秒・2フレームごと〉左手前に表紙。カメラ固定。返事もせず両表紙を閉じる。紙の角は同じ位置からのぞく。本と顔を重ねない。ぱたん、という低い音。
-〈9.417–10.417秒〉左手前の本と右奥の両目を同時に見せ、目の芝居は止める。中からくぐもったサンタの鼻声。本が胸の上で二度、小さく持ち上がって戻る。挟まった赤い紙の角も一緒に揺れる。モモは振り向かず半目のまま無反応。
-　効果 9.5–10.208秒　表紙の縁に短い震え線を二度。
+7–17 SECONDS:
+Explosive high-speed sword combat across the rooftop. Rapid parries, spinning attacks, precise evasions and powerful counterattacks. Red and blue electrical trails follow every blade movement. Roof tiles explode into the air. Dynamic tracking shots, dramatic foreshortening, aggressive perspective changes and hand-drawn speed lines.
 
-[ 10.417–16.083秒 ] CUT 04　窓の外
-〈10.417–11.042秒〉開いた窓の外から室内を見返す。最初は人物のいない静止画。外から家に正対して右へ約30度、窓台の高さ。窓の面をやや左に向け、窓は画面右、左手前を空ける。奥に橙のソファの背、窓縁の内側に朱赤の帽子。モモは下縁に隠れる。鼻声が風の音に消える。
-〈11.042–12.167秒・3フレームごと〉窓枠を固定。起きる動きと袖を通す動きが重なる。本は下に残す。外を向いて起き上がりながら藍のコートに腕を通す。桃髪、半目、肩の順にのぞき、顔の横の袖口から指が出る。一つののろい伸び。
-〈12.167–12.917秒・2フレームごと〉窓の外から固定。帽子を取る両手を入れる。窓縁の朱赤い帽子を両手でずぼっとかぶる。白い縁が両目を覆い鼻先で止まる。先端だけが遅れる。
-〈12.917–13.542秒〉同じ画で一拍。前が見えない。両手と顔は動かさず、帽子の先だけが遅れて一度垂れ、そのまま一拍。窓の外は夕桃色。
-〈13.542–14.333秒・3フレームごと〉目の高さで固定。右の人差し指で縁を押し上げる。いつもの半目が現れ、桃髪の隙間から先が少し尖った小さな耳がのぞく。視線だけ左手前へ。
-〈14.333–15.5秒〉帽子から手を離す。窓枠を動かさない。すぐその場で深く沈む。足は窓枠の下に隠れ、下縁の上には半目と赤帽だけ。左手前へ身を傾けて、深く縮んだ姿勢で一瞬静止してから飛ぶ。
-〈15.5–15.875秒〉カメラはまだ窓に残す。右奥から左手前へ飛び、遠近で急に大きくなる。窓台に乗る中間姿勢を挟まず、沈んだ位置から一気に外へ。蹴り出す瞬間だけ毎フレーム描き替える。空中で初めて短靴が見え、赤帽がレンズの左脇で大きくなる。
-　効果 15.583–15.833秒　赤帽の尾を右へ引く朱の掠れた一筆。
-〈15.875–16.083秒・2フレームごと〉レンズの左を通過した後に遅れて急パン。左端へ抜けたモモを追って左へ一振り。窓枠とカーテンが右へ飛び、白い空が全画面を覆う瞬間に切る。
-　効果 15.875–16.083秒　朱と乳白の細い筆線が画面の上下を右へ走る。
+17–27 SECONDS:
+The female warrior launches her opponent into the air. He rotates backward, lands against a vertical tower wall and immediately pushes himself forward. Both collide above the fortress courtyard. The camera performs a spectacular orbit around their intersecting blades. Brief slow motion reveals individual raindrops suspended around them.
 
-[ 16.083–19.25秒 ] CUT 05　背後から追走
-〈16.083–17.125秒・2フレームごと〉三人称の背面追走。左への抜けを奥行き方向の突進につなぐ。モモを下中央にとどめ、近い屋根が迫る速さで前進を見せる。白から雪屋根の上へ。手前下中央に腹ばいで飛ぶモモの背、赤帽と手前に伸びる両靴。背後の少し上から同速で追う。進行はほぼ正面、消失点だけ少し左。屋根すれすれを飛び、瓦の継ぎ目が奥から手前へ開く。
-　効果 16.167–17.042秒　屋根の青白い放射状の筆線が消失点から左右の下隅へ。
-〈17.125–17.75秒・2フレームごと〉前進しながら背後でレンズを下に振る。屋根の縁を越えたモモが、向かい合う二棟の間の細い路地へ斜め下に飛び込む。両側に外壁と張り出した軒。頭上へ軒が抜け、足下に雪の石畳。モモの背を見失わない。
-　効果 17.125–17.667秒　左右の壁に沿い薄紫と青灰の掠れが手前へ放射。
-〈17.75–18.625秒・2フレームごと〉背中を追うまま、道が開いた瞬間に低い位置からあおる。路地の出口で視界が広がる。石畳の大通りを正面やや左奥へ進みながら上昇。右手の街灯を先に追い越し、次の灯りは左下へ。奥の屋根は淡い紫に霞む。
-　効果 17.792–18.542秒　近い街灯の琥珀と雪の白が両端を斜め下へ走る筆線。
-〈18.625–19.25秒・2フレームごと〉かかとを出す反動で上体を反らす。カメラの向きが変わる間もモモを見失わない。軒の高さ。両かかとを進行方向へ突き出し、膝を曲げ、両腕を開いて急停止。カメラは慣性でモモの左脇を追い越しつつ右へ振り、背中から横顔まで回り込む。モモを画面左に残し、右奥に扉の列。右の家並みへ目と右手を向ける。
-　効果 18.625–19.042秒　右パンで背景だけに左へ払う筆線。停止で断つ。
+27–38 SECONDS:
+Both warriors unleash their elemental techniques. Crimson lightning forms a gigantic serpentine energy silhouette around the male warrior, while blue electricity expands into enormous luminous wings behind the female warrior. They accelerate toward each other, tearing through the rain. Abstract black-and-white impact frames, explosive color inversion and enormous concentric shockwaves.
 
-[ 19.25–23.833秒 ] CUT 06　四軒から並木へ
-〈19.25–20.083秒〉軒の高さから手越しに見下ろす。通りから並木の先までカットを割らずに進む。モモの視線に寄せた軽い俯瞰へ切る。画面左手前に藍の袖と右手を大きく入れる。人差し指を低く下げて一度止める。その先の右奥に一軒目の木の玄関。暗い家々がさらに右へ続く。指から並木の先まで一続き。
-〈20.083–20.458秒・2フレームごと〉手の位置は画面左に固定。指先だけ右上へすくう。手首だけ返して指先を上げ、ぴたり。返しの最後に金の一粒が指先に生まれる。右の一軒目を隠さない。
-　効果 20.333–20.458秒　左の指先に乳白と金の点。
-〈20.458–20.833秒・2フレームごと〉右下へ降りながら、画面の主役を指先から粒へ渡す。金の粒が右下へ飛び出す。レンズも粒と一緒に右奥へ降り、一軒目の玄関へ急接近。手が左外へ消えたあとは、広場の大モミに着くまでモモは映らない。
-　効果 20.458–20.833秒　金の粒の後ろに細い弧、枠の掠れは左上へ。
-〈20.833–21.208秒・2フレームごと〉扉の高さまで寄り、そのまま右へ並走。ここから四軒は9フレームずつ等間隔。青い扉の中央。金の点を緑の葉と朱の蝶結びがくるりと囲む。リースは扉に残り、カメラが右へ走ると戸口ごと左へ去る。
-　効果 20.833–21.125秒　輪の白い照りと左へ流れる戸枠の筆線。
-〈21.208–21.583秒・2フレームごと〉粒を追う速さを保つ。二軒目の赤茶の板戸。粒がかすめて緑の輪が弾む。白い石柱が手前を左へ速く、奥の屋根はゆっくり流れる。
-　効果 21.208–21.5秒　石柱の縁を左へ払う乳白の筆線。
-〈21.583–21.958秒・2フレームごと〉粒は右三分の一に保つ。三軒目の深緑の扉にもリースが付く。金の粒は画面右寄りを先行。カメラは一軒ごとに止めない。
-　効果 21.583–21.875秒　赤い結び目の跳ねと左向きの短い掠れ。
-〈21.958–22.333秒・2フレームごと〉右へ走りながらレンズを少し上に振る。最後の白い扉に四つ目。朱のリボンが跳ね、その先の少し離れた街路樹へ粒が飛び移る。次はもう家がない。
-　効果 22–22.333秒　リボンの朱を一筆、金の粒が右上へ弧を引く。
-〈22.333–22.833秒・3フレームごと〉一番手前の枝から、並木道の奥へ視線を渡す。最初の裸木の枝先に琥珀の小さな電球が順々に点く。右へ走ってきたカメラは道のカーブに沿って滑らかに正面へ向き、並木の中へ入る。
-　効果 22.333–22.792秒　枝先の白抜きの点、左右に開く青い放射筆線。
-〈22.833–23.833秒・3フレームごと〉道の中心を前進。両側の近い枝が左右へ大きく開く。並木の両側をイルミネーションが手前から奥へ走る。近い枝が両端へ抜け、先に石畳の広場。飾りのない大モミを中央に捉える。ここまで光だけを追う。
-　効果 22.833–23.583秒　手前の枝先だけに金と群青の短い放射筆線、広場で消す。
+38–45 SECONDS:
+Their swords collide in a devastating final impact. A gigantic electrical explosion illuminates the entire mountain landscape. Silence follows. The camera slowly approaches the two warriors standing back to back on the damaged rooftop, their swords lowered, electricity fading from their blades.
 
-[ 23.833–25.583秒 ] CUT 07　螺旋上昇
-〈23.833–24.708秒・2フレームごと〉低い位置から上へ振り始める。幹を画面中央に保つ。大モミの根元に切る。ここで初めて赤帽のモモが左から再登場。手前を左から右に横切り、右の枝の裏へ入り、左からまた現れる。小さな身体が幹を螺旋状に巻きながら上昇。赤いリボンと金の鈴が軌道に残る。
-　効果 23.917–24.667秒　赤帽の後ろに左下へ抜ける朱と白の掠れた筆線。
-〈24.708–25.583秒・2フレームごと〉同じ向きでもう一周。梢の手前まで勢いを保つ。手前では毎回左から右へ。モモより一拍遅れて電飾が螺旋を描いて点く。カメラは幹を軸に上へ振り、先端で減速。モモが梢の左側に着いて止まる。空は群青。
-　効果 24.708–25.333秒　両端の枝を下へ払う青緑の筆線、上で短く消す。
+VISUAL DIRECTION:
+Authentic hand-drawn 2D anime throughout. Fluid full-body animation, expressive poses, spectacular sakuga choreography, detailed atmospheric backgrounds, strong silhouettes, cinematic composition, animated debris, smear frames and carefully timed impact frames.
 
-[ 25.583–28.958秒 ] CUT 08　梢と星
-〈25.583–26.458秒・3フレームごと〉梢のアップに切る。左に右向きで既に浮いているモモ。中央やや右に大モミの細い梢。画面手前下から、光を放たない淡いクリーム色の厚紙の五芒星がすうっと浮き、遠ざかって少し小さくなる。最上枝の真上、わずかに隙間を残して止まる。
-　効果 25.667–26.208秒　手前の星の下縁に淡い紙の掠れ、発光はまだない。
-〈26.458–27.208秒〉モモの手と星と梢を同じ画で固定。モモは左で体の位置を保ち、右腕だけを星へ伸ばす。人差し指を水平に向けたところで手も止まる。右に無点灯の星、すぐ下に梢。星の位置と大きさを止める。音楽も止まる。
-〈27.208–27.667秒・2フレームごと〉指の付け根と未点灯の星が見えるまま。カメラを動かさず手首だけ返す。本の頁を返すあの手つきで指先だけをすくい上げる。梢の真上の星がふわりと最上枝に収まる。返しを終えた指先から光が一つ飛ぶ。
-　効果 27.458–27.667秒　細い金の点が右へ渡り星の中心に触れる。
-〈27.667–28.958秒〉星を軸にする。光が触れた瞬間だけ毎フレーム描き替える。星の芯が紙の白になり、五つの角へ明かりが満ちる。カメラが引き始めるときは2フレームごとに絵を替え、減速したら3フレームごとに戻す。光る梢の左でモモは片手を上げたまま。雪を載せた枝に琥珀の照り返し。
-　効果 27.667–27.917秒　芯を白抜き、角の先に短い放射状の金の筆線。
+Maintain exact character designs, costumes, weapons and elemental colors throughout.
 
-[ 28.958–30.25秒 ] CUT 09　父子の背中
-〈28.958–29.833秒・3フレームごと〉父子を含む広い絵から、さらにゆっくり後退。広場の引きへ切る。中央奥に星を頂く大ツリー。手前左に背の高い父、右に水色ニット帽の子、さらに右端に小さな鉢。二人の後ろ姿を紺のシルエットと細い金の縁で見せる。子が両手をぱっと上げ、父も片腕を上げて喜ぶ。星を画面中央上に保ってゆっくり引く。
-〈29.833–30.25秒・2フレームごと〉後退を続ける。上げた手から視線を右へ送る。子は上げた右ミトンをモモと同じ形にし、すぐ右にある鉢植えへくるりと頭と肩を向ける。父の背中も画面左に残す。顔は見せない。
+Only two characters. No dialogue, subtitles, logos or text. No photorealism, no 3D CGI appearance, no video game aesthetic.
 
-[ 30.25–34.583秒 ] CUT 10　つかない？
-〈30.25–31.375秒・3フレームごと〉父子の正面側に切り替わり、鉢と子の左右が入れ替わる。子の目の高さで寄り、顔を右、鉢を左下に固定。父子の前へ切り返す。左下に素焼き鉢と三段の枝の小さなモミ。右にはしゃがんだ子の左向きの顔。木は立った子の膝丈。左の暗い梢を見つめる。父の顔は画面外。子の目と梢を同じ画に残す。
-〈31.375–32.25秒・3フレームごと〉同じ高さ。子の顔から左の梢までを見せる。子は右から左へ黄色い右ミトンを差し出し、梢の少し下で手首を下げる。期待に口が小さく開く。顔と梢の間にミトンひとつ分の隙間。
-〈32.25–32.875秒・2フレームごと〉ミトンを左上へすくう。顔と手と木の三つを残す。左の木へ向けたままモモのように手首をくいっと上げる。枝には触れない。目を見開き、手を止める。
-〈32.875–33.458秒〉画角固定。梢もミトンも動かさず、点くはずの時間を空ける。何も飛ばない。星も効果音もない。右の子は期待の表情のまま、左の暗い梢をじっと見る。
-〈33.458–34.583秒・3フレームごと〉暗いままの梢を残し、右の子の反応を待つ。一度まばたき、片眉が上がる。小さく首を傾げ、ミトンの先が少し下がる。口をすぼめる。左の暗い枝先まで一枚の画に入れ続ける。
-
-[ 34.583–37.292秒 ] CUT 11　右へ振り向く
-〈34.583–35秒・3フレームごと〉空を背景に短く左へ追う。低い空に切る。画面左へ帰りかけるモモの全身。背景の大部分は群青、下端に大モミの枝先と家の軒が少しだけ見える。足元は宙。
-　効果 34.625–34.875秒　帽子の後ろに右へ流れる極細の白い掠れ。
-〈35–35.917秒・3フレームごと〉追走を止め、振り向く先の右を空ける。耳が動く。身体の勢いは左へ残し、肩越しに画面右下を振り向く。さっきのミトンを見つけ、低い空で静止。モモは画面左。
-〈35.917–36.542秒〉浮いたままの横顔と手を入れる。胸も右へ向ける。枝の陰から子に気づかれないように、右腕を右下の鉢へ向ける。手首を一度下げ、その構えで一瞬動きを止める。
-〈36.542–37.292秒・2フレームごと〉指の返しを見届けて右下へ振る。左のモモが指をくいっと上に返す。金の一粒だけが右下へ弧を描く。カメラは遅れて右下へ追い、モモは左外に残る。
-　効果 36.792–37.292秒　粒の背後へ金の掠れ、振りで背景に左上へ抜ける筆線。
-
-[ 37.292–41.292秒 ] CUT 12　父子の笑顔
-〈37.292–37.792秒・3フレームごと〉子の目の高さで寄った先ほどの画より広く、視点を高くする。光の進行は右下のままつなぐ。モモの高さから少し見下ろす。左の鉢の底と雪面、中央の子の両手、右端の深緑の袖までを入れる。左上から金の粒が右下へ入り、左の梢に小さな五芒星がふわっと灯る。子の頬と毛糸が白く縁取られる。
-　効果 37.292–37.792秒　小さな星の芯が乳白に、雪に金の一刷毛。
-〈37.792–38.542秒〉左の星と中央の目を同じ俯瞰で保つ。中央の子の肩がびくっと上がる。目が丸くなり口をわずかに開いたまま、左の星を見て動きが止まる。まだ笑わない。
-〈38.542–39.417秒・3フレームごと〉鉢と星を左に残す。視線の移りを追って手元だけに切らない。子の視線だけが星から自分の右ミトンへ落ちる。手首をゆっくり裏返し、掌を不思議そうに見る。父の袖は右側。
-〈39.417–40.292秒・3フレームごと〉父へ目が上がるのを合図に右へ画角を広げながら引く。子が右上の父を見上げ、ぱっと笑顔になる。左手で父の深緑の袖を引き、右手は左の星を指す。ここでカメラが引き、右の父の顔が入る。
-　効果 39.583–39.833秒　引き際に袖の縁だけ短い緑の掠れ。
-〈40.292–41.292秒・3フレームごと〉左に小さな星、中央に子、右に父を置く。父は膝を折って子の高さまで顔を下ろす。左の鉢をちらりと見て、子と目を合わせて笑い返す。子の笑顔も残す。二人の笑い声を次の画へつなぐ。
-
-[ 41.292–43.292秒 ] CUT 13　口角と帰り道
-〈41.292–41.792秒〉右手前を向くモモの顔のアップ。カメラ固定。父子の笑い声でモモの顔へ切る。顔は中央やや左、右手前を向く斜め正面。目線は右下。赤帽の白い縁と桃髪、丸い頬、閉じた口まで大きく入れる。いつもの半目のまま、口元も動かさずに一拍受ける。
-〈41.792–42.542秒・3フレームごと〉寄りを保つ。口角以外の顔は前の絵をそのまま使う。閉じた口の見えている端だけがほんの少し上がる。目の形、まぶた、瞳、眉、頬、頭、帽子は前の絵を保つ。目で笑わない。父子には見せない小さな喜び。
-〈42.542–43.292秒・3フレームごと〉向き直るのに合わせ少しだけ左へ送る。小さな笑みを残したまま視線を左奥へ。顔、肩、背の順に帰る方向へ向き直る。赤帽の先だけが遅れて右へ振れる。左奥へ身体を傾け飛び始めるところで切る。飛び去り切らない。
-　効果 43–43.208秒　赤帽の先だけ右へ朱の短い掠れ。
-
-[ 43.292–45秒 ] CUT 14　ふたつの星
-〈43.292–45秒〉広場全体のロング。固定。動くのは粉雪だけ。広場の全景へ。中央奥に巨大なモミの木の全身と頂の大きな星。左手前には素焼き鉢の小さなモミと小さな星。すぐ右で父と子が寄り添う。星を重ねず両方くっきり。並木の電飾と、リースのある家々の軒の小さな灯りが広場を囲む。雪面に細長い金の反射。群青の空、遠景の白い霞。二音の鈴と降る雪で終わる。
-
-【音】
-台詞、歌詞、ナレーション、字幕、ロゴ、読める文字なし。閉じた本から漏れるサンタの低い鼻声は言葉として聞き取れない。紙の擦れと小さな鈴から始まり、夜の街で木琴と弦の短いワルツ。四軒のリースに一音ずつ。大きな星の直前に静寂。大きな星に澄んだ和音。子の空振りは無音。小さな星には同じ和音のいちばん高い音を一つだけ、そっと鳴らす。子の笑いに父の低く柔らかな笑い声が重なり、モモの横顔まで残る。最後は鈴の二音。音を消しても指の動きと目線で因果がわかる。
+AUDIO:
+Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cinematic Japanese percussion and orchestral action music synchronized with the choreography.
 ~~~~
 
 </details>
 
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/momo-christmas-lights-winter-story/video-6f88beea220d7b8a.webm)
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm)
 
-**Source:** [@craftcapitallab](https://x.com/craftcapitallab/status/2132943787391615367) · 45s · 1:1 · animation
+**Source:** [@Artedeingenio](https://x.com/Artedeingenio/status/2132758545770680358) · 45s · 16:9 · text-to-video · cinematic action
 
 ---
 ### 3. Tabby Cat Ramen Stall on a Rainy Night
@@ -239,7 +142,7 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/video-d03dbe2f0c53ec05.webm)
 
-**Source:** [@minchoi](https://x.com/minchoi/status/2132517559983276157) · 45s · 16:9 · animation
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517559983276157) · 45s · 16:9 · text-to-video · animation
 
 ---
 ### 4. Ink-Wash Wuxia Martial Arts Fight
@@ -285,7 +188,7 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/ink-wash-wuxia-fog-hill-style-fight/video-34aafd865d16bb6e.webm)
 
-**Source:** [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) · 45s · 16:9 · cinematic action
+**Source:** [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) · 45s · 16:9 · image-to-video (reference image) · cinematic action
 
 ---
 ### 5. Neon Tokyo Muscle Car Night Chase
@@ -305,7 +208,7 @@ A single unbroken shot: a red vintage muscle car races through neon-lit Tokyo st
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/neon-tokyo-vintage-muscle-car-chase/video-403e624132b21fd4.webm)
 
-**Source:** [@twetsfyp](https://x.com/twetsfyp/status/2132895167401390476) · 45s · 16:9 · cinematic action
+**Source:** [@twetsfyp](https://x.com/twetsfyp/status/2132895167401390476) · 45s · 16:9 · text-to-video · cinematic action
 
 ---
 ### 6. The Painting That Escaped
@@ -345,7 +248,7 @@ Audio: subtle gallery footfalls, cloth and creaking wood, breeze in grass, crisp
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132648498818638126) · 45s · 16:9 · fantasy
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132648498818638126) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
 ### 7. 1980s Vaporwave Musical Fantasy
@@ -744,58 +647,18 @@ The single strand of white horsehair is the only evidence that the experience wa
 The final cassette click leaves us with a simple possibility.
 
 She still has an entire other side to listen to.
-
-Enjoy! 🤘
 ~~~~
 
 </details>
+
+> **API length note:** Verbatim creator prompt (16,139 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/vaporwave-coming-of-age-musical-fantasy/video-081233addfe2e56e.webm)
 
-**Source:** [@techhalla](https://x.com/techhalla/status/2132623978258923588) · 43s · 16:9 · music video
+**Source:** [@techhalla](https://x.com/techhalla/status/2132623978258923588) · 43s · 16:9 · image-to-video (reference image) · music video
 
 ---
-### 8. Ukiyo-e Ronin vs. Nine-Tailed Fox
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/video-97168fef3835608d.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/poster-7547a85cad1c947f.webp" alt="Ukiyo-e Ronin vs. Nine-Tailed Fox video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。...</summary>
-
-~~~~text
-45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。
-
-始终是原画的浮世绘锦绘，细劲的墨线有刀刻的顿挫，靛青夜色，朱砂桥栏，象牙白狐毛，浅金月亮，纸纤维和云母细金粉。浪花像一簇簇弯曲的白爪，近处看得见每根线。日本剧场动画高密度原画，极端透视，大开大合的动作剪影，快到极点才有一两张手绘拖影，下一张落点清楚，衣袖和发梢迟一拍甩过来。前景栏柱疾掠，中景人物锐利，远处月亮几乎不动。只跟随这一位成年黑发高马尾浪人，靛蓝白鹤纹羽织，米白袴，一线银光。唯一对手是戴金色狐面的成年九尾狐妖，红花白衣，九条白色朱尖长尾，尾尖生蓝焰。地点始终是神社前跨水的朱漆拱桥。空中一轮圆月，桥下有月亮的倒影。
-
-0至3秒。首帧左下浪人向右上腾起，右上狐妖同时俯冲，第一瞬间金面迅速逼近，红花大袖盖过镜头。切桥侧，两道身影在满月前闪电交叉，银色弧光撞开扇面般的狐火，蓝焰骤然向两边溅开。浪人的后摆拍在镜头前，木板一声闷响。
-
-3至10秒。机位几乎贴着桥板倒退，浪人落地滑出数尺，木屑飞过三根桥柱。朱尖白尾一道接一道紧追着他砸下，他侧身疾掠，翻越朱栏，回旋跃上桥心。切桥外大远景，随他转身一道青碧水弧横扫，满屏白尾散成红色纸符。一张纸符飘到水上，却被吸进月亮的倒影，整圈水纹猛地向内收缩，水月复圆，九尾从月中轰然再起！
-
-10至16秒。狐妖乘着白尾贴桥追来。桥外平行高速跟拍全身，浪人踏着朱栏一路疾奔，栏柱在身后逐根炸开。切浪人背后，镜头紧贴白鹤纹，随他从两道交织的白尾间穿出，上方金色狐面迎面压下。突然刹住，白袴和长发继续甩向前。
-
-16至24秒。垂直顶拍，朱桥像一道红线，九条白尾盘成巨大漩涡，依次合拢。靛蓝身影在缝隙里连续两次折返，画出一个尖锐的之字，第二道碧浪拔地成环，白尾顷刻散尽。切侧面，两拍之内水月第二次复圆，九尾从桥下翻上来，一股巨浪将浪人整个推离栏杆！跟着他直落桥下，金面一闪映在水月正中。
-
-24至32秒。极低侧面，浪人触水，借势一路飞掠，连续水花在身后次第炸开。切正面深远全景，朱桥上空白尾隆起成遮天的巨狐轮廓，两点金瞳睁开，蓝焰自尾尖一路燎来，整座桥陷进它的影子。镜头飞快后退，浪人迎着巨影冲去，水里的倒影同时逼近。白浪就要盖过他。
-
-32至36秒。切浪人的眼睛。他的目光突然从上方移到脚下。风声一下抽空。发梢上一滴水坠下。切水面极近景，清清楚楚看见金色狐面悬在圆月倒影里。世界安静，只剩水滴落在金面眉间，发出一声极近的嗒。
-
-36至41秒。水滴接触的一刹那，爆发全片最快的一闪。贴水侧面全身，浪人化作靛蓝长笔触瞬间越过月影。两张凌厉黑白手绘冲击帧，黑纸上一道斜白线，白纸上狐面黑影出现一道裂纹。立即回彩色顶拍，水月分成两个错开的金色半圆。静一瞬，两面巨大的碧蓝水墙才向左右轰然掀起。沿这道开口仰看，天上的月亮依然完整，九尾蓝焰从根到梢齐齐熄灭，红花白衣化作万点飞花，一只雪白的灵狐从金色面具里脱出，轻盈升向右上方月光。
-
-41至45秒。金面翻转着落在朱桥木板上，近景，清脆弹一下。镜头随涌来的水浪迅速拉开，浪人从桥外跃回桥心，青金水弧自左下卷过夜空，围住满月，白狐在右上。飞起的浪花、红梅和衣角仍在运动中，正好抵达尾帧的构图，直接结束。
-
-只有与画面紧密同步的现场音效，空间开阔。风切、纸符振翅、木板受力、潮水倒吸、布料猎猎，滴水后短促锐响，迟到半拍的巨浪轰鸣，最后听清面具碰木与水花散落。无配乐，无说话，无歌唱，无字幕和题字。不出现鲜血、伤口、额外人物。避免写实三维感、幻灯推拉、图像溶变、重复慢动作、大团炫光遮挡人物。
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/ukiyo-e-ronin-versus-nine-tailed-fox/video-97168fef3835608d.webm)
-
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132761462506663976) · 45s · 9:16 · fantasy
-
----
-### 9. The Last Summoning — Cosmic Horror
+### 8. The Last Summoning — Cosmic Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp" alt="The Last Summoning — Cosmic Horror video preview" width="700" />
@@ -1099,89 +962,14 @@ The entire sequence is built around a progressive transfer of power. The necroma
 
 </details>
 
+> **API length note:** Verbatim creator prompt (13,318 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm)
 
-**Source:** [@techhalla](https://x.com/techhalla/status/2132687098834829537) · 45s · 16:9 · horror
+**Source:** [@techhalla](https://x.com/techhalla/status/2132687098834829537) · 45s · 16:9 · image-to-video (reference image) · horror
 
 ---
-### 10. Rooftop Superpower Dialogue Scene
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/poster-5fe1e5ac0fdaa528.webp" alt="Rooftop Superpower Dialogue Scene video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and...</summary>
-
-~~~~text
-A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and says they will come when needed. The girl hovers up into the air and sees a large explosion in the city, she apologies and flies off. Epic action sequence, cutting every second to when she lands to see a group of enemies attacking a building.
-The fight is desperate, she is losing, she sees s flash of blue energy as her friend appears from the sky and defeatrs the enemies.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm)
-
-**Source:** [@jerrod_lew](https://x.com/jerrod_lew/status/2131492523864683001) · 33s · 16:9 · dialogue
-
----
-### 11. Crimson Thunder — 2D Anime Fight
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/poster-cc23acb92974b767.webp" alt="Crimson Thunder — 2D Anime Fight video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — TITLE: CRIMSON THUNDER DURATION: 45 seconds ASPECT RATIO: 16:9 Premium hand-drawn Japanese 2D action anime, theatrical animation quality, exceptional sakuga, intricate character...</summary>
-
-~~~~text
-TITLE: CRIMSON THUNDER
-
-DURATION: 45 seconds
-ASPECT RATIO: 16:9
-
-Premium hand-drawn Japanese 2D action anime, theatrical animation quality, exceptional sakuga, intricate character designs, sharp expressive linework, dramatic cel shading, hand-painted environments and spectacular elemental effects.
-
-Two warriors confront each other on the rooftop of an ancient Japanese fortress during a violent thunderstorm.
-
-The first warrior is a young swordsman with messy black hair, a torn black kimono with crimson details and a katana surrounded by red lightning.
-
-His opponent is a tall silver-haired female warrior wearing elegant white and indigo battle armor, wielding a long sword charged with blue electricity.
-
-0–7 SECONDS:
-Extreme close-ups of their eyes, rain dripping from their faces, fingers tightening around sword handles. The camera travels rapidly between them at ground level. Lightning illuminates the fortress. Both warriors suddenly disappear from their positions.
-
-7–17 SECONDS:
-Explosive high-speed sword combat across the rooftop. Rapid parries, spinning attacks, precise evasions and powerful counterattacks. Red and blue electrical trails follow every blade movement. Roof tiles explode into the air. Dynamic tracking shots, dramatic foreshortening, aggressive perspective changes and hand-drawn speed lines.
-
-17–27 SECONDS:
-The female warrior launches her opponent into the air. He rotates backward, lands against a vertical tower wall and immediately pushes himself forward. Both collide above the fortress courtyard. The camera performs a spectacular orbit around their intersecting blades. Brief slow motion reveals individual raindrops suspended around them.
-
-27–38 SECONDS:
-Both warriors unleash their elemental techniques. Crimson lightning forms a gigantic serpentine energy silhouette around the male warrior, while blue electricity expands into enormous luminous wings behind the female warrior. They accelerate toward each other, tearing through the rain. Abstract black-and-white impact frames, explosive color inversion and enormous concentric shockwaves.
-
-38–45 SECONDS:
-Their swords collide in a devastating final impact. A gigantic electrical explosion illuminates the entire mountain landscape. Silence follows. The camera slowly approaches the two warriors standing back to back on the damaged rooftop, their swords lowered, electricity fading from their blades.
-
-VISUAL DIRECTION:
-Authentic hand-drawn 2D anime throughout. Fluid full-body animation, expressive poses, spectacular sakuga choreography, detailed atmospheric backgrounds, strong silhouettes, cinematic composition, animated debris, smear frames and carefully timed impact frames.
-
-Maintain exact character designs, costumes, weapons and elemental colors throughout.
-
-Only two characters. No dialogue, subtitles, logos or text. No photorealism, no 3D CGI appearance, no video game aesthetic.
-
-AUDIO:
-Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cinematic Japanese percussion and orchestral action music synchronized with the choreography.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm)
-
-**Source:** [@Artedeingenio](https://x.com/Artedeingenio/status/2132758545770680358) · 45s · 16:9 · cinematic action
-
----
-### 12. North Yorkshire Lifeboat Station One-Take
+### 9. North Yorkshire Lifeboat Station One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video preview" width="700" />
@@ -1216,10 +1004,10 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm)
 
-**Source:** [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · 45s · 16:9 · cinematic story
+**Source:** [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
-### 13. Rainy Stone Bridge Wuxia Duel
+### 10. Rainy Stone Bridge Wuxia Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-stone-bridge-wuxia-duel/video-84e925caa7b24b1e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-stone-bridge-wuxia-duel/poster-d4b06e788f3fa76c.webp" alt="Rainy Stone Bridge Wuxia Duel video preview" width="700" />
@@ -1256,10 +1044,10 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-stone-bridge-wuxia-duel/video-84e925caa7b24b1e.webm)
 
-**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132689606764003782) · 30s · 16:9 · cinematic action
+**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132689606764003782) · 30s · 16:9 · text-to-video · cinematic action
 
 ---
-### 14. Gothic Bedroom Hand & Book Monologue
+### 11. Gothic Bedroom Hand & Book Monologue
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/poster-65590bfe7112c9d5.webp" alt="Gothic Bedroom Hand &amp; Book Monologue video preview" width="700" />
@@ -1288,10 +1076,10 @@ Suddenly, a knock at the door breaks the silence. Startled, she turns sharply to
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm)
 
-**Source:** [@misslaidlaw](https://x.com/misslaidlaw/status/2132597644942102734) · 20s · 16:9 · horror
+**Source:** [@misslaidlaw](https://x.com/misslaidlaw/status/2132597644942102734) · 20s · 16:9 · image-to-video (reference image) · horror
 
 ---
-### 15. Enduring Love & Memory — 45s Short Film
+### 12. Enduring Love & Memory — 45s Short Film
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory — 45s Short Film video preview" width="700" />
@@ -1573,12 +1361,14 @@ The second spoon should communicate that sometimes the kindest thing a person ca
 
 </details>
 
+> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638236510142650) · 45s · 16:9 · cinematic story
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638236510142650) · 45s · 16:9 · image-to-video (reference image) · cinematic story
 
 ---
-### 16. The Last Human — Sci-Fi Horror
+### 13. The Last Human — Sci-Fi Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human — Sci-Fi Horror video preview" width="700" />
@@ -1605,10 +1395,10 @@ Only the six specified lines, each once, correct speaker and accurate lip sync. 
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm)
 
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132657103387156487) · 45s · 16:9 · horror
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132657103387156487) · 45s · 16:9 · image-to-video (reference image) · horror
 
 ---
-### 17. Rainy Evening Family Dinner Drama
+### 14. Rainy Evening Family Dinner Drama
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/poster-c1e561761f816672.webp" alt="Rainy Evening Family Dinner Drama video preview" width="700" />
@@ -1652,18 +1442,16 @@ LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a li
 [Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.
 
 [Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.
-
-2/2
 ~~~~
 
 </details>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm)
 
-**Source:** [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · 45s · 16:9 · dialogue
+**Source:** [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · 45s · 16:9 · text-to-video · dialogue
 
 ---
-### 18. Late for School — Comedy Anime Short
+### 15. Late for School — Comedy Anime Short
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/video-a978219a909069b7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/poster-68440423c27603f7.webp" alt="Late for School — Comedy Anime Short video preview" width="700" />
@@ -1779,12 +1567,14 @@ No random actions, no teleportation, no character redesign, no distorted anatomy
 
 </details>
 
+> **API length note:** Verbatim creator prompt (5,442 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/video-a978219a909069b7.webm)
 
-**Source:** [@forcemis](https://x.com/forcemis/status/2132706691263369601) · 45s · 16:9 · comedy
+**Source:** [@forcemis](https://x.com/forcemis/status/2132706691263369601) · 45s · 16:9 · text-to-video · comedy
 
 ---
-### 19. Cel-Shaded 2D Aerial Anime Combat
+### 16. Cel-Shaded 2D Aerial Anime Combat
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/poster-1f29d663f3ebdba2.webp" alt="Cel-Shaded 2D Aerial Anime Combat video preview" width="700" />
@@ -1827,10 +1617,10 @@ No random actions, no teleportation, no character redesign, no distorted anatomy
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm)
 
-**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132850668272808276) · 45s · 16:9 · cinematic action
+**Source:** [@zhouluobo](https://x.com/zhouluobo/status/2132850668272808276) · 45s · 16:9 · text-to-video · cinematic action
 
 ---
-### 20. The Golden Lane — 24-Shot Bowling Story
+### 17. The Golden Lane — 24-Shot Bowling Story
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane — 24-Shot Bowling Story video preview" width="700" />
@@ -1885,12 +1675,14 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 </details>
 
+> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm)
 
-**Source:** [@kojomojoworld](https://x.com/kojomojoworld/status/2132827680605192511) · 45s · 16:9 · cinematic story
+**Source:** [@kojomojoworld](https://x.com/kojomojoworld/status/2132827680605192511) · 45s · 16:9 · image-to-video (reference image) · cinematic story
 
 ---
-### 21. Theatrical Dark Fantasy Anime Sequence
+### 18. Theatrical Dark Fantasy Anime Sequence
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/poster-301ab06ae5468b35.webp" alt="Theatrical Dark Fantasy Anime Sequence video preview" width="700" />
@@ -2076,12 +1868,14 @@ The finished result must feel like a scene from a professionally directed, high-
 
 </details>
 
+> **API length note:** Verbatim creator prompt (5,589 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm)
 
-**Source:** [@rushh_sol](https://x.com/rushh_sol/status/2132959956580356171) · 29s · 3:2 · fantasy
+**Source:** [@rushh_sol](https://x.com/rushh_sol/status/2132959956580356171) · 29s · 3:2 · text-to-video · fantasy
 
 ---
-### 22. Vertical MMA Octagon Sports Anime
+### 19. Vertical MMA Octagon Sports Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/vertical-mma-octagon-sports-anime/video-409df0df77fafceb.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/vertical-mma-octagon-sports-anime/poster-d984ae7a7d00991e.webp" alt="Vertical MMA Octagon Sports Anime video preview" width="700" />
@@ -2128,10 +1922,10 @@ The finished result must feel like a scene from a professionally directed, high-
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/vertical-mma-octagon-sports-anime/video-409df0df77fafceb.webm)
 
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · 45s · 9:16 · cinematic action
+**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · 45s · 9:16 · image-to-video (reference image) · cinematic action
 
 ---
-### 23. Early-2000s Seinen Editorial — Woman in Red
+### 20. Early-2000s Seinen Editorial — Woman in Red
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/poster-0f0e818cbe5b3502.webp" alt="Early-2000s Seinen Editorial — Woman in Red video preview" width="700" />
@@ -2295,12 +2089,14 @@ action_visual: Red dusts off her hands with two brisk swipes, flicks her hair ba
 
 </details>
 
+> **API length note:** Verbatim creator prompt (9,647 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm)
 
-**Source:** [@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2132989510199710039) · 45s · 16:9 · brand film
+**Source:** [@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2132989510199710039) · 45s · 16:9 · image-to-video (reference image) · brand film
 
 ---
-### 24. Final Second — Hand-Drawn Basketball Climax
+### 21. Final Second — Hand-Drawn Basketball Climax
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/video-42cd1afd13cb1834.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/poster-b6a0d2416693c5fb.webp" alt="Final Second — Hand-Drawn Basketball Climax video preview" width="700" />
@@ -2331,74 +2127,16 @@ action_visual: Red dusts off her hands with two brisk swipes, flicks her hair ba
 39–42秒。切回主角举着右手落定，身后替补席一整排人几乎同时跳起，他愣半拍，猛地握拳仰天怒吼，队友从画面两侧冲来抱住他，镜头快速拉开，沸腾的全场收尾。让庆祝完整落在结尾。
 
 声音随运动同步：球鞋吱声、呼吸、砰砰运球、铁圈震响。第一回合扣篮时一阵短欢呼；第二回合最后出手前声音突然抽空，离手后终场蜂鸣，穿网清脆一响随后整场爆发。不要对白、解说、旁白或歌词。精准手球接触与自然重力，篮球不能穿透球员与篮板。只画球衣号码，不出现标题、字幕、额外文字、画外记分图层或水印。无真人感、无三维塑料感、无漫画分屏，避免重复回放。
-使用V7 生成一版出来
 ~~~~
 
 </details>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/video-42cd1afd13cb1834.webm)
 
-**Source:** [@berryxia](https://x.com/berryxia/status/2132706147828384061) · 42s · 16:9 · animation
+**Source:** [@berryxia](https://x.com/berryxia/status/2132706147828384061) · 42s · 16:9 · text-to-video · animation
 
 ---
-### 25. Chongqing Near-Future Action Chase
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/video-120b40e320de662f.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/poster-63447b476eb94833.webp" alt="Chongqing Near-Future Action Chase video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — High-octane near-future action chase in Chongqing, 45 seconds, 16:9, 24 fps, photoreal cinematic look. START FRAME • The start frame is the exact opening image of the video. Begin...</summary>
-
-~~~~text
-High-octane near-future action chase in Chongqing, 45 seconds, 16:9, 24 fps, photoreal cinematic look.
-START FRAME
-• The start frame is the exact opening image of the video. Begin precisely on it: same framing, same pose, same light.
-• It defines the protagonist (face, hair, build, dark worn jacket, grey shirt, dark trousers, boots) and the world: Chongqing's dense vertical city with stacked towers, steel footbridges, scaffolding, stairways, crowded street-food stalls, wet ground, warm hazy golden backlight cutting through smoke and dust. Keep his identity and this light, palette and texture throughout.
-WORLD
-• Same Chongqing as the start frame, set only a few years from now. It is essentially the real city: worn concrete, rusty railings, tangled cables, laundry, steam from food stalls, a few warm neon signs like in the start frame. The future shows only through rare, discreet details: a small delivery drone passing between buildings, a thin LED strip on a stall, a compact holographic menu floating above one food counter.
-• The streets, alleys and market are packed with people: vendors, shoppers, delivery riders, kids, elderly locals. The crowd reacts to every action: screaming, scattering, ducking behind stalls, filming on phones.
-THE ASSAILANTS (six, each visually distinct, with realistic, understated augmentations)
-• Assailant 1: a matte steel-and-carbon prosthetic right arm, partly hidden under a rolled-up sleeve, heavier than a normal arm.
-• Assailant 2: wiry and fast, a small red optical lens replacing one eye, reinforced leg braces for powerful jumps.
-• Assailants 3 and 4: twins in plain dark streetwear, thin faint lines of light under the skin of their forearms and jaw, barely visible.
-• Assailant 5: a short retractable metal blade sliding out of a compact housing on his forearm.
-• Assailant 6: the biggest, matte metal plating at the back of his neck under his collar, with a small port glowing faintly.
-SHOTS
-• [0–4 s] From the start frame: low-angle handheld shot, the protagonist sprinting down the alley toward camera, panting, eyes wide. The camera runs backward in front of him, shaking hard. Behind him, the crowd is shoved aside as the six assailants burst through.
-• [4–8 s] Snap pan as he cuts into the crowded market. He vaults over a fruit stall; crates, oranges and plastic stools fly. Camera tilted low at ground level as fruit rolls past the lens. People scream and scatter.
-• [8–13 s] FIGHT 1. Assailant 1 corners him between two stalls and swings the prosthetic fist; the protagonist ducks and the fist smashes a stall table in half in a burst of splinters. He answers with an elbow to the jaw, a knee to the ribs and a low sweep, slamming him down onto a stack of plastic stools. Assailant 1 stays down.
-• [13–17 s] He sprints into a narrow alley hung with laundry and steam. Assailant 2 drops from the scaffolding above and lands a flying kick to his chest. The protagonist crashes into a metal shutter with a heavy clang. Top-down angle from the scaffolding, then a crash-in to his face: split lip, gasping.
-• [17–22 s] FIGHT 2. Fast exchange of martial-arts strikes, blocks and kicks. He takes a hard punch to the face, staggers, then rips a loose steel pipe from the scaffolding, blocks a kick with it and spins into a heel kick that sends Assailant 2 through a hanging tarp. Down.
-• [22–29 s] FIGHT 3 AND 4, THE TWO-ON-ONE ALLEY. In a very narrow alley, Assailant 3 blocks the front and Assailant 4 the back. He is trapped between them. He yanks down a rack of drying laundry onto Assailant 3, blinding him, then runs up the wall and kicks off it into Assailant 4. As both charge at once, he drops flat at the last instant: Assailant 3's punch lands full in Assailant 4's face. He springs up and smashes their heads together. The faint lines under their skin flicker out as they collapse on top of each other. Camera tight and claustrophobic, the walls brushing the lens.
-• [29–35 s] FIGHT 5. Back out in the crowded market street. Assailant 5 slides out his forearm blade and slashes. The protagonist grabs a large steel wok from a food stall and uses it as a shield: sparks fly off the metal on each strike. He bashes the wok into Assailant 5's head with a loud gong, then shoulder-charges him through a tower of stacked crates. Down.
-• [35–41 s] FIGHT 6. Assailant 6 grabs him by the throat from behind and lifts him off the ground, then slams him onto the hood of a parked delivery tricycle. The protagonist, choking, gropes for a dangling live electrical cable above the stall and jams it into the port at the back of Assailant 6's neck. A burst of electric sparks; the giant convulses and crashes to the ground like a falling tree.
-• [41–45 s] Low-angle handheld shot circling slowly around the protagonist as he stands in the middle of the market, chest heaving, bruised, wiping his split lip with the back of his hand. The crowd stares from behind the stalls in silence. All six assailants lie scattered on the ground. He turns and limps away into the golden haze.
-CAMERA
-• Shoulder-mounted handheld throughout, very aggressive and very shaky: snap pans, crash zooms, the camera running with the action and getting hit by debris.
-• Bold, dynamic angles: ground-level shots with objects flying past the lens, steep low angles under the punches, top-down shots from scaffolding, dutch tilts, tight shots through foreground crowds and stall frames.
-• Despite the shake, each key strike and each assailant's fall stays readable in frame. Fast cuts between angles, no slow motion.
-AUDIO
-• No music.
-• Heavy, physical sound design: bone-crunching punches and kicks, the dull metallic thud of the prosthetic arm, a faint mechanical whir from the augmentations, electric crackle and sparks, wood splintering, crates collapsing, the wok gong.
-• The protagonist's ragged breathing and grunts; the assailants' snarls.
-• Dense city ambience: crowd screams, vendors shouting in unintelligible Mandarin, scooter horns, a delivery drone passing once, water dripping, steam hissing, footsteps splashing on wet ground.
-CONSTRAINTS
-• Keep the protagonist's face and outfit consistent with the start frame in every shot; keep each assailant's augmentation consistent from his first appearance to his fall.
-• Stay close to the real Chongqing look of the start frame: warm golden haze, concrete and rust. Do not turn it into heavy cyberpunk: no neon overload, no giant holograms, no blue-purple sci-fi palette, no glowing chrome bodies.
-• No gore, no blood spray, no severed limbs: impact is shown through sparks, debris and a split lip only.
-• No readable text, logos, subtitles or watermarks anywhere; signs show only abstract shapes. No garbled characters.
-• No music, no slow motion, no morphing bodies, no extra limbs, no warping hands during the fights.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/chongqing-near-future-action-chase/video-120b40e320de662f.webm)
-
-**Source:** [@steftranquillin](https://x.com/steftranquillin/status/2131425184020099537) · 45s · 16:9 · cinematic action
-
----
-### 26. Chinese Mythology — Jiang Ziya Final Battle
+### 22. Chinese Mythology — Jiang Ziya Final Battle
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/video-9dc06bd35487d4d6.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/poster-93a692486ffd1931.webp" alt="Chinese Mythology — Jiang Ziya Final Battle video preview" width="700" />
@@ -2438,10 +2176,10 @@ CONSTRAINTS
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/video-9dc06bd35487d4d6.webm)
 
-**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · 42s · 9:16 · fantasy
+**Source:** [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · 42s · 9:16 · image-to-video (reference image) · fantasy
 
 ---
-### 27. Nami Prism Fujita — The Sunlight Weaver
+### 23. Nami Prism Fujita — The Sunlight Weaver
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/poster-6afaeb1f094eb8af.webp" alt="Nami Prism Fujita — The Sunlight Weaver video preview" width="700" />
@@ -2472,1103 +2210,14 @@ SOUND BED, whole piece: roaring coastal train wheels on steel, rushing sea wind,
 
 </details>
 
+> **API length note:** Verbatim creator prompt (6,319 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm)
 
-**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132996372869833148) · 45s · 16:9 · fantasy
+**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132996372869833148) · 45s · 16:9 · image-to-video (reference image) · fantasy
 
 ---
-### 28. Manga Illustrations to 45s Anime Fight
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/video-1f8b0f3373c37448.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/poster-63bd20501b4ca704.webp" alt="Manga Illustrations to 45s Anime Fight video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 01 — Manga generation prompt Create a cinematic Japanese action manga sequence featuring a duel between a water mage and a light mage in an ancient flooded Japanese temple...</summary>
-
-~~~~text
-01 — Manga generation prompt
-Create a cinematic Japanese action manga sequence featuring a duel between a water mage and a light mage in an ancient flooded Japanese temple courtyard. An enormous engraved bronze bell hangs above the water, perfectly reflected beneath it.
-The water mage is a young woman with a sharp black bob, sleeveless black martial arts uniform and bandaged forearms. The light mage is a young man with messy white hair, an open white high-collared coat and black fingerless gloves.
-Compose three vertical manga panels separated by diagonal black borders. Use dramatic camera angles, extreme facial close-ups, expressive anatomy, intricate hand-drawn ink strokes, crosshatching, screentone shading, explosive speed lines and cinematic composition. Pure black and white. No text or speech bubbles. 16:9.
-
-02 — Anime animation prompt
-Transform the manga reference into a cinematic, full-color Japanese action anime with expressive frame-by-frame animation, dynamic camera movements, detailed cel shading, dramatic lighting and physically convincing water effects.
-Maintain identical characters throughout. Deep indigo nighttime atmosphere, warm temple lanterns, reflective rainwater and brilliant golden light magic.
-00–09s: Both mages face each other beneath the enormous bell. The white-haired mage adjusts his gloves and smirks. The water mage calmly raises her eyes.
-09–18s: Golden energy concentrates between his fingertips. He launches forward at incredible speed, splitting the flooded courtyard into two enormous walls of water.
-18–27s: The water mage rotates her wrist. A colossal dragon formed entirely from water emerges behind her. The light mage bursts through its jaws in an explosion of suspended droplets.
-27–36s: Extreme slow motion. His fingertips approach the bronze bell without touching it. He smiles confidently. She looks down and smiles.
-36–45s: She gently touches the bell's reflection in the water. A circular ripple expands. Match cut to the real bell vibrating before he can reach it. He falls to his knees in disbelief. She raises one wet finger and smiles.
-Cinematic sound effects, rain, electricity, rushing water and one deep temple bell. No dialogue, music, subtitles or text.
-Settings: Kling 4.5 Preview · 1080p · 16:9 · 45 seconds.
-The original video was generated in five nine-second sequences and edited together. This is the consolidated prompt.
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/manga-panels-to-anime-fight-openart/video-1f8b0f3373c37448.webm)
-
-**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638873675354459) · 45s · 9:16 · animation
-
----
-### 29. Tianmen Mountain Kaiju Disaster Trailer
-
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/video-32f0b0f876cfe3d6.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/poster-e61bebbf4b6ac473.webp" alt="Tianmen Mountain Kaiju Disaster Trailer video preview" width="700" />
-</a>
-
-<details>
-<summary><strong>Prompt</strong> — 创作一部总时长56秒、16:9横屏、24fps、1920×1080的原创写实重工业科幻灾难动作电影预告片《天门·觉醒》 中国张家界天门山国家森林公园，天门洞景区，一场突如其来的巨大怪兽灾难 一只身披黑色岩石甲壳、头部长有巨大弯角、面部拥有冰蓝色发光复眼的泰坦级巨兽，从暴雨与浓雾笼罩的天门洞中出现，向下方游客广场逼近 普通游客惊恐奔逃...</summary>
-
-~~~~text
-创作一部总时长56秒、16:9横屏、24fps、1920×1080的原创写实重工业科幻灾难动作电影预告片《天门·觉醒》
-
-中国张家界天门山国家森林公园，天门洞景区，一场突如其来的巨大怪兽灾难
-
-一只身披黑色岩石甲壳、头部长有巨大弯角、面部拥有冰蓝色发光复眼的泰坦级巨兽，从暴雨与浓雾笼罩的天门洞中出现，向下方游客广场逼近
-
-普通游客惊恐奔逃
-
-两架大型重型运输直升机从山谷云层中穿出，吊运一台80米高的黑色重型人形机甲抵达现场机甲脱离吊索，从空中急速坠落，在游客撤离之后重重降落于天门洞前方广场
-
-两名人类驾驶员通过双人神经同步驾驶舱操控巨型机甲，与岩石怪兽展开极其沉重、暴力、真实而具有物理冲击力的近身搏斗
-
-机甲一度受到怪兽猛烈反击，被击退至悬崖边缘，随后重新稳住身体，利用怪兽的冲锋惯性完成反摔最终机甲右臂展开蓝白色能量结构，释放强烈的科幻能量光束，击倒巨型怪兽
-
-战斗结束，黑色机甲独自伫立在暴雨与云雾笼罩的天门洞前
-
-整部影片采用真实人类目击视角、院线电影摄影、多机位动态动作摄影、高空航拍、驾驶舱内部摄影与巨型机械结构特写交叉剪辑
-
-强调真实世界中人类、建筑、自然山体与巨型机械、生物之间极其悬殊的物理尺度
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【01｜统一世界观与环境设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-全片发生在同一座真实的中国张家界天门山天门洞景区
-
-严格参考图2的天门洞正面结构与图3的高空地形结构
-
-一座极其巨大、高耸、垂直的自然石灰岩山体矗立在翻滚的云海之上，山体中央存在一个高而狭长、顶部不规则的天然贯穿式巨大石拱洞
-
-天门洞不是人工建筑，不是城市大门，不是规则圆形拱门
-
-巨大的天然岩石拱洞顶部与两侧保留不规则的岩层断面、自然侵蚀结构、深色潮湿岩石、绿色植被与岩石缝隙
-
-999级陡峭石质天梯从天门洞底部一直延伸至下方的游客广场
-
-天梯中间有浅色石质扶手，两侧存在中国传统景区亭子、灰色石质栏杆、步行道路、密集的森林植被
-
-山体一侧存在从岩壁高处流淌下来的细长瀑布
-
-山谷外围是层层叠叠的中国南方山地地貌、峭壁、峡谷与流动云海
-
-全片保持同一天气、同一时间
-
-白天，阴天，极度阴沉的天空，厚重的积雨云，持续的暴雨，山体周围存在层层叠叠的低空白色浓雾
-
-地面石板完全湿润，存在大量浅层积水，石阶上雨水持续向下流动
-
-雨水在机甲金属外壳上形成真实的连续水流，在怪兽巨大岩石甲片之间形成细小瀑布
-
-远景山体受到空气透视影响逐渐消失于苍白云雾中
-
-近景具有真实、密集但不遮挡主体的雨滴，部分雨水附着在摄影镜头表面
-
-巨大角色的运动能够真实扰动周围雨水、云层、树木、碎石与积水
-
-全程禁止突然改变天气，禁止出现晴朗蓝天、日落、夜晚或其他城市环境
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【02｜巨型机甲外观锁定】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-严格按照参考图1中黑色工业重型机甲的造型生成
-
-全片始终只有一台黑色人形巨型机甲
-
-高度80米，具有极其沉重、宽厚、坚固的工业机械外观
-
-整体轮廓为宽阔方形肩部、相对紧凑的机械头部、强壮厚重的上半身、窄腰结构、粗壮机械前臂以及修长而具有稳定承重感的机械双腿
-
-身体由大量深黑色、石墨黑色、深枪灰色的几何硬表面装甲板组成
-
-真实厚重的多层复合金属装甲，表面具有工业磨砂质感、局部湿润反光、轻微使用磨损、金属拼接缝、检修结构、散热开口与装甲板之间的机械层次
-
-肩甲呈现大面积方形几何结构
-
-肩部具有暖橙色矩形信号灯与小型橙色发光区域
-
-机械头部相对身体较小，紧凑坚固，黑色金属面罩，横向单条橙色视觉传感器
-
-胸口中央具有唯一、清晰、向下指向的倒三角形橙色发光能源反应堆
-
-绝对禁止圆形反应堆
-
-肘部、腰部、膝盖与脚踝之间具有深色机械关节、可活动的金属连接结构和真实的工业机械运动层次
-
-外露结构具有明显的工程机械重量感
-
-机械手掌由五根厚重的独立金属手指组成，具有明确的指节结构
-
-机甲不能呈现轻薄的超级英雄紧身装甲外观，不能出现塑料玩具质感，不能出现鲜艳的红蓝配色
-
-全片所有镜头保持完全相同的头部、面罩、肩甲、胸口、手臂和腿部结构
-
-战斗过程中允许出现合理的装甲损伤与表面刮痕，但不能改变机甲身份和主体轮廓
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【03｜岩石怪兽外观锁定】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-严格按照参考图4中的怪兽概念设定进行真实电影生物化
-
-全片只有一只巨型岩石怪兽
-
-高度约85米，身体比机甲更加宽厚，重心略微前倾，具有极其强壮的肩背肌肉与粗壮的岩石前臂
-
-怪兽全身覆盖深炭灰色、玄武岩色、黑曜石色的不规则天然岩石状生物甲壳
-
-岩石不是简单贴在皮肤上的碎石，而是由生物组织自然生长形成的巨大角质甲片
-
-甲片之间存在深色肌肉、湿润皮肤、粗糙褶皱与暗灰紫色软组织
-
-头部两侧具有一对极其巨大的深黑色弯曲巨角
-
-巨角具有不规则岩石纹理和自然磨损边缘
-
-肩部与后背生长大量突出身体轮廓的黑曜石岩刺，形成极具威胁性的背部剪影
-
-面部紧凑凶狠，数颗冰蓝色发光眼睛隐藏在粗糙岩石结构之间
-
-眼睛发出克制、锐利的冷蓝色光线，不产生大面积霓虹光污染
-
-巨大的下颚，真实的怪兽口腔与粗壮牙齿
-
-怪兽呼吸沉重，肩部肌肉伴随呼吸缓慢起伏
-
-咆哮时颈部收紧，胸腔膨胀，头部抬起，大量雨水与口腔水汽向外甩出
-
-怪兽具有真实的生物骨骼、肌肉运动与庞大身体惯性
-
-禁止卡通化，禁止手绘描边，禁止光滑橡胶皮肤，禁止改变怪兽巨角数量、眼睛颜色与肩部岩石结构
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【04｜人类角色与驾驶舱】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-所有普通游客为真实东亚游客，穿着深灰色、黑色、低饱和度蓝色、透明或浅色防水雨衣，撑着各种深色雨伞
-
-游客行为自然，不摆拍
-
-游客面对灾难时表现出短暂迟疑、仰望、震惊、尖叫、转身和逃跑的连续反应
-
-重点人物：
-
-一名约7岁的东亚小女孩，黑色头发，身穿鲜明但不过度饱和的黄色连帽防水雨衣，怀中紧紧抱着一只浅棕色毛绒小熊
-
-她在暴雨中抬头仰望巨大的黑色阴影，神情惊恐，张嘴尖叫
-
-一名成年东亚男性游客，短黑发，穿深灰色防水冲锋衣、黑色长裤
-
-他从女孩身旁迅速弯腰，将女孩连同她怀中的小熊一起抱起，转身狂奔离开危险区域
-
-全程保护女孩安全
-
-驾驶员严格按照参考图6与参考图7的服装和身份设定
-
-两名成年驾驶员穿着黑白相间的分片式重工业外骨骼驾驶服
-
-黑色贴身机械关节层、白色硬质胸甲、肩部装甲、机械手套、重型机械靴与黑色头部防护装备
-
-驾驶员A始终位于左侧，驾驶员B始终位于右侧
-
-驾驶舱严格按照参考图8
-
-巨大的黑暗圆柱形工业机械舱室，两名驾驶员并排站立于独立圆形机械动作捕捉踏板之上
-
-两名驾驶员身后分别连接多轴工业机械支架，前臂与机械操控装置同步联动
-
-顶部充满复杂的机械臂、金属导轨、承重框架、粗重黑色线缆与管道
-
-舱内存在冷白色工作灯、局部暖橙色仪表灯和低亮度状态指示灯
-
-驾驶舱不是干净明亮的太空飞船内饰，而是一个真实、厚重、狭窄、充满机械结构与使用痕迹的工业操作空间
-
-两名驾驶员采用全身体感同步操控方式，迈步、转身、屈膝、挥拳与外部机甲运动保持动作一致
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【05｜巨物绝对物理尺度】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-严格保持人类与巨物之间的绝对比例
-
-机甲高度80米
-怪兽高度85米
-成年游客身高1.7米
-黄色雨衣女孩身高约1.2米
-
-机甲约等于47个正常成年人叠加的高度
-
-机甲单个脚掌长度约14米
-机甲脚背高度约6米
-机甲膝盖距离地面约25米
-
-一名普通游客站在机甲脚边，头顶远低于机械脚踝
-
-一座两层景区建筑只达到机甲脚部附近
-
-巨大的机甲装甲板具有整面建筑外墙的尺寸
-
-机甲与怪兽不能因为镜头变化而突然缩小
-
-在游客的第一人称近距离视角中，机甲与怪兽绝对无法轻松完整地出现在画面内
-
-摄影机优先拍摄巨大的脚掌、小腿、局部前臂、遮挡天空的躯干以及远处隐入雨雾中的头部
-
-只有高空航拍、远距离山谷大全景和极端低角度仰拍才能展示完整巨型角色
-
-通过前景雨伞、游客、石栏杆、树木、亭子、石阶、建筑与巨大角色同框建立稳定尺度
-
-禁止模型玩具感、微缩摄影感和普通人穿着机械服表演的感觉
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【06｜完整56秒分镜与时间控制】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-【镜头01｜00.00–04.13秒】
-游客目击，手机手持第一人称
-
-影片直接从真实普通游客拍摄的横屏手机录像开始
-
-摄影机位于成年人约1.65米的视线高度，使用手机后置广角镜头
-
-前景是撑着雨伞、穿着雨衣的游客背影，湿润的石质广场、灰白色栏杆与被雨水冲刷的石阶
-
-画面中央远处是被大面积浓雾笼罩的张家界天门洞
-
-摄影机略微向上仰拍，存在轻微不规律的手部抖动
-
-游客们原本正常行走
-
-突然，远处山谷传来沉重的低频轰鸣
-
-前方游客纷纷停下脚步，向天门洞方向抬头
-
-拍摄者本能地将手机快速抬高
-
-镜头短暂失焦，自动曝光发生变化
-
-天门洞内部翻滚的浓雾中，一个极其庞大、漆黑、头部长角的生物轮廓逐渐显现
-
-怪兽巨大的身体短暂遮挡洞口的白色天空
-
-前景人类与远处巨兽形成令人窒息的尺度对比
-
-【镜头02｜04.13–05.71秒】
-怪兽面部亮相
-
-硬切至电影级长焦镜头
-
-低角度仰拍怪兽头部与肩部，长焦压缩巨大山体与怪兽之间的距离
-
-巨大的双角划开白色浓雾，肩膀与后背布满黑色岩石骨刺
-
-冰蓝色复眼穿透深色雨幕
-
-怪兽低下头，注视着下方游客
-
-雨水沿巨大角质结构和岩石甲壳边缘不断倾泻
-
-怪兽张开嘴，发出沉重低频咆哮
-
-摄影机轻微向后震动
-
-【镜头03｜05.71–07.00秒】
-怪兽巨足践踏石阶
-
-贴地极低机位超广角
-
-摄影机距离湿润石阶表面约20厘米
-
-前景是雨滴不断击打石板与积水形成的波纹
-
-一只巨大无比的深黑色岩石脚掌从画面顶部迅速压下
-
-脚掌重重踩在石阶上
-
-接触瞬间石阶局部破碎，积水向画面两侧猛烈喷射，大量岩石碎片跳起
-
-摄影机出现一次突然、短促的垂直震动
-
-低频撞击声与画面同步
-
-【镜头04｜07.00–09.21秒】
-游客惊恐逃命
-
-切回普通游客手机第一人称横屏录像
-
-摄影机快速向后移动，构图倾斜，手持抖动明显增加
-
-前方人群突然向摄影机方向奔逃
-
-有人回头仰望，有人放弃雨伞，有人紧紧拉住同行者
-
-黑色雨伞、游客肩膀与雨衣不断从镜头前方掠过，形成短暂遮挡
-
-远处巨大怪兽仍然从天门洞方向逼近
-
-摄影机在奔跑中快速回头拍摄，表现真实的恐惧、失衡与呼吸惯性
-
-保留真实手机自动曝光和短暂对焦失败
-
-不出现手机界面，不出现手机边框
-
-【镜头05｜09.21–11.13秒】
-双直升机运输机甲
-
-突然硬切至高空电影航拍大全景
-
-摄影机位于天门山云层上方，以约60度斜俯拍角度穿过低空流动白云
-
-两架深灰色重型双旋翼运输直升机出现在画面中
-
-严格只有两架直升机
-
-两架直升机一左一右保持编队飞行，通过粗重绷紧的钢索共同悬吊同一台巨大的黑色人形机甲
-
-机甲头部低垂，双臂自然下垂，双脚完全悬空
-
-黑色装甲表面被暴雨冲刷，橙色肩灯在白色云雾中隐约闪烁
-
-下方是极其遥远的天门洞游客广场与密集天梯
-
-游客如同细小的黑色移动颗粒
-
-直升机旋翼扰动云雾，形成真实的下洗气流
-
-摄影机与运输编队保持同方向移动，具有沉重航拍稳定器惯性
-
-【镜头06｜11.13–12.54秒】
-机甲吊钩脱离
-
-硬切至机甲肩部上方的机械近距离特写
-
-画面中可以清楚看见湿润的金属肩甲、粗重钢索、运输挂点和巨大机械吊钩
-
-运输固定结构解除
-
-左右吊钩先后离开机甲肩部挂点
-
-原本绷紧的钢索突然失去张力，快速向上收回
-
-细密雨滴因为机械瞬间运动向外甩出
-
-清晰的两次金属脱扣声
-
-机甲与直升机彻底分离
-
-【镜头07｜12.54–14.04秒】
-钢铁巨人自由下坠
-
-高空俯拍跟随摄影
-
-摄影机位于机甲头顶斜后方，向下俯视
-
-两架直升机留在上方
-
-黑色巨型机甲在重力作用下迅速向广场坠落
-
-摄影机跟随机甲向下运动，机甲肩甲、头部和胸部占据画面主要区域
-
-雨滴在高速运动中形成具有方向性的运动模糊
-
-下方地面快速接近
-
-机甲双腿开始调整为落地缓冲姿态
-
-强调自由落体的速度、重力与极端重量
-
-禁止悬浮滑翔
-
-【镜头08｜14.04–16.71秒】
-黄色雨衣女孩获救
-
-突然切至地面人类尺度摄影
-
-一名穿黄色连帽雨衣的小女孩站在暴雨中的景区广场外围
-
-女孩怀中抱着浅棕色毛绒小熊
-
-她抬头望向天空，巨大的黑色阴影迅速覆盖地面
-
-女孩睁大眼睛，张嘴尖叫
-
-身穿深灰色冲锋衣的成年男性游客从旁边冲入画面，迅速弯腰，用双臂将女孩连同她怀里的小熊一起抱离地面
-
-成年男性将女孩紧紧护在胸前，转身向远离广场中央的方向迅速奔跑
-
-女孩双腿离开地面，身体随成年游客奔跑产生自然惯性
-
-摄影机以人物胸口高度短距离跟随移动
-
-背景人群慌乱撤离，雨水和脚步溅起的水花飞向镜头
-
-【镜头09｜16.71–18.38秒】
-机甲重重落地
-
-极端低角度18mm电影超广角
-
-摄影机靠近广场积水表面
-
-巨大的黑色机械脚掌从画面上方急速落下，遮挡大部分天空
-
-机甲落在已经撤空的广场中央
-
-落地前极短暂降低背景声音
-
-下一瞬间，巨大的金属脚掌重重砸入积水
-
-地面剧烈震动，石板产生裂纹，机甲脚踝和膝部机械关节深度压缩，厚重装甲因惯性产生细微错动
-
-大量积水形成环形高大水墙向四周爆开
-
-巨量白色水雾扑向摄影机，几乎吞没整个画面
-
-摄影机发生一次强烈方向性震动，随后迅速恢复
-
-声音为极低频金属坠地声、岩石破裂声和巨大水浪声
-
-禁止火球爆炸
-
-【镜头10｜18.38–20.29秒】
-机甲抬头
-
-水雾逐渐散开
-
-切至巨型机甲正面低角度近景
-
-摄影机缓慢向上移动，沿着湿润的方形肩甲和胸部装甲来到机甲头部
-
-黑色厚重机甲从落地缓冲姿态中逐渐站稳
-
-胸口倒三角形橙色能源反应堆持续发亮
-
-肩部矩形橙色灯光穿过暴雨
-
-紧凑的机械头部缓慢抬起，横向橙色视觉传感器朝向远处怪兽
-
-装甲缝隙中释放少量白色水汽
-
-摄影机略微推进，强调机甲第一次正式进入战斗状态
-
-【镜头11｜20.29–22.00秒】
-巨物逼近
-
-侧面中远景
-
-机甲与怪兽在天门洞前方形成清晰的对峙关系
-
-怪兽俯下身体，突然向前加速冲锋
-
-巨大的岩石前臂伴随奔跑运动
-
-机甲迈出沉重一步
-
-金属脚掌踏入积水，水浪沿脚掌周围喷出
-
-机甲降低身体重心，腰部开始旋转，右侧肩部向后移动
-
-摄影机低机位快速侧向跟随
-
-战斗即将爆发
-
-【镜头12｜22.00–24.00秒】
-驾驶舱同步挥拳
-
-动作匹配硬切至黑暗的双人同步驾驶舱
-
-35mm中景，两名黑白外骨骼驾驶员并排站立
-
-两人同时向前迈步，压低重心，扭转肩膀与腰部
-
-机械踏板跟随脚部运动，前臂连接的机械支架同步转动
-
-两名驾驶员同时将右拳向后拉开
-
-驾驶员身体突然向前爆发，发出一声短促有力的发力喊声：
-
-“呀！”
-
-两名驾驶员同步挥出右拳
-
-在拳头即将完成动作之前切回外部巨型机甲
-
-【镜头13｜24.00–27.00秒】
-钢铁重拳命中怪兽
-
-外景侧面动作摄影
-
-机甲延续驾驶员上一镜头的出拳方向
-
-机械腰部旋转，肩部装甲向前推进，巨大的黑色金属拳头突然加速
-
-摄影机短距离跟随拳头运动
-
-金属拳头清晰、直接、猛烈地击中岩石怪兽的面部甲壳
-
-碰撞瞬间发生一次极短促的速度变化
-
-拳头与岩石甲壳之间的雨水被瞬间挤压，向四周爆开
-
-怪兽面部岩石甲片局部碎裂，大量深灰色岩石碎块沿受力方向飞出
-
-怪兽头部首先猛烈向侧面偏转，随后颈部、肩膀与上半身因为巨大惯性失去平衡
-
-怪兽脚掌向后滑动，地面被踏碎
-
-机甲拳头完成攻击后与怪兽身体分离
-
-避免拳头停留在怪兽面部，避免持续推搡
-
-强调明确接触点、爆发速度与受力反馈
-
-【镜头14｜27.00–30.00秒】
-怪兽反击
-
-怪兽被重击后迅速重新调整身体重心
-
-它借助上半身的旋转惯性，突然挥动巨大的岩石前臂
-
-摄影机从怪兽侧面快速跟随
-
-岩石前臂重重撞击黑色机甲的肩部与上半身
-
-碰撞瞬间，金属装甲迸发大量真实的橙黄色火花
-
-机甲肩部先向后偏移，随后头部、胸部与整个上半身被猛烈推向后方
-
-机甲双脚失去稳定，机械脚掌在地面滑动，积水向两侧爆开
-
-快速插入游客地面仰拍视角
-
-巨大的黑色金属躯干从人类头顶掠过，短暂遮挡天空，巨大阴影覆盖画面
-
-摄影机出现本能的躲避动作
-
-【镜头15｜30.00–32.00秒】
-机甲撞山
-
-硬切至距离战斗区域较远的山谷固定大全景
-
-清楚展现天门洞、垂直岩壁、怪兽与机甲之间的空间关系
-
-巨型黑色机甲受到反击后向后失衡
-
-背部与肩部重重撞击天门洞旁边的巨大自然岩壁
-
-山体局部崩落
-
-大块岩石从撞击区域脱离，向下滚落，灰白色岩尘与暴雨水雾混合扩散
-
-摄影机在撞击瞬间产生短促的远距离震动
-
-沉重撞击声在整个山谷中形成漫长回响
-
-【镜头16｜32.00–35.00秒】
-驾驶舱震荡
-
-利用机甲撞山的动作直接匹配切入驾驶舱
-
-整个驾驶舱猛烈震动倾斜
-
-两名驾驶员因为惯性同时向后侧失去平衡
-
-连接身体的机械支架随之剧烈运动，顶部线缆晃动，微小金属颗粒掉落
-
-舱内工作灯短暂闪烁
-
-两名驾驶员发出短促的受力喘息声
-
-他们屈膝、踏稳身体，重新控制机械平台
-
-摄影机近距离拍摄两人的动作与机械关节之间的同步运动
-
-表现真实的身体重量与机械反馈
-
-【镜头17｜35.00–38.00秒】
-悬崖绝境
-
-外景悬崖侧面摄影
-
-巨大黑色机甲被迫后退至湿滑的岩石平台边缘
-
-机甲身后是深不可测、被白色云海完全覆盖的山谷
-
-巨大的机械脚掌沿着碎裂的岩石边缘向后滑动
-
-一部分岩石从机甲脚下断裂，坠入下方浓雾
-
-机甲迅速降低身体重心，利用一侧机械手臂抓住或支撑旁边的巨大岩石结构
-
-机械手指收紧，岩石边缘出现裂纹与碎屑
-
-机甲在即将失去平衡时重新稳住身体
-
-怪兽继续向前逼近
-
-【镜头18｜38.00–42.00秒】
-借力反摔
-
-怪兽突然向机甲发动下一次冲撞
-
-机甲没有继续向后退
-
-机甲迅速转动腰部与肩部，侧身避开怪兽主要的冲撞方向
-
-利用自身巨大的机械手臂控制怪兽上半身，双腿稳稳压住地面
-
-机甲借助怪兽向前冲锋的惯性完成大幅度身体旋转
-
-怪兽巨大的岩石身体失去平衡，被反向甩过机甲身体侧面
-
-摄影机从悬崖侧拍切换至高角度俯拍
-
-怪兽庞大的身体翻转，肩膀与背部首先砸向岩石平台
-
-大面积积水、岩石碎片和湿润灰尘爆开
-
-怪兽沿地面沉重滚动，最终撞入岩石碎屑之中
-
-机甲因为反作用力向前迈出一步，重新调整身体平衡
-
-整个反摔过程具有明确的重心转移、惯性与身体重量
-
-【镜头19｜42.00–46.00秒】
-怪兽再次冲锋
-
-短暂降低复杂的战斗声音
-
-快速插入不到一秒的机械握拳特写，机械手指逐渐收紧，雨水从金属指缝之间被挤出
-
-切回倒地的岩石怪兽
-
-巨大的岩石前臂撑住地面
-
-怪兽缓慢抬起头，冰蓝色眼睛重新穿透烟尘与雨雾
-
-岩石碎块从肩部和背部滑落
-
-怪兽突然张开嘴发出愤怒咆哮
-
-身体迅速发力，从地面重新站起
-
-低机位向后移动跟拍怪兽迎面冲锋
-
-怪兽越来越接近摄影机，肩部骨刺与巨大弯角不断扩大，制造强烈压迫感
-
-【镜头20｜46.00–48.00秒】
-右臂能量觉醒
-
-严格以参考图5的右臂能量状态为标准
-
-机甲右臂机械结构特写
-
-深黑色机械装甲沿着原有结构发生分层展开
-
-装甲缝隙之间逐渐亮起极其明亮的蓝白色科幻能量
-
-细密的蓝色电弧沿机械结构表面跳动
-
-能源亮度迅速增强，蓝白色光线照亮黑色装甲表面的雨滴与水流
-
-周围雨水在强烈能量作用下形成白色蒸汽
-
-摄影机紧贴右臂进行短距离动态推进
-
-保持胸口倒三角能源核心为橙色，形成橙色与蓝白色之间的冷暖对比
-
-只有右臂进入特殊能量形态，左臂保持原有黑色机械装甲
-
-【镜头21｜48.00–51.00秒】
-最终反击
-
-切至侧面中远景，同时展现黑色机甲与迎面冲来的巨大岩石怪兽
-
-机甲双腿稳住地面，身体略微向前倾斜
-
-右臂前方爆发出极其明亮的蓝白色科幻能量光束
-
-蓝白色强光穿过暴雨与浓雾，照亮整个天门洞附近的山谷
-
-光束清晰命中怪兽躯干
-
-怪兽胸部首先受到巨大冲击，随后上半身向后倾倒
-
-蓝色电弧沿着岩石甲壳表面扩散
-
-大量岩石碎块、白色水蒸气与雨水从碰撞中心向外喷射
-
-怪兽向前冲锋的动作被突然中断
-
-庞大的身体失去平衡，被强烈的视觉能量冲击向后推离
-
-摄影机保持足够远的距离，清楚展示机甲右臂、蓝色能量与怪兽之间的完整空间关系
-
-禁止双拳环形冲击波
-
-禁止全身突然改变颜色
-
-【镜头22｜51.00–54.00秒】
-巨兽倒下
-
-低机位侧面摄影
-
-巨大的岩石怪兽失去支撑，身体向后沉重倒下
-
-肩背岩石甲片与地面发生第一次碰撞
-
-随后整个身体轰然砸落
-
-地面受到巨大震动，积水和岩石碎屑大面积向四周扩散
-
-庞大的怪兽身体沿地面短距离滑动，最终停止
-
-蓝白色电弧逐渐消失
-
-前景是倒地的岩石怪兽，远处黑色机甲仍然站立
-
-机甲右臂的强烈蓝光逐渐降低
-
-暴雨持续落下
-
-声音逐渐从剧烈撞击恢复为低沉的机械运转声与雨声
-
-【镜头23｜54.00–56.00秒】
-天门守护者
-
-切至极高空山谷大全景
-
-摄影机缓慢向后拉远
-
-画面完整展示巨大天然天门洞、垂直山体、999级石阶、湿润森林、翻滚的云海与被暴雨覆盖的游客广场
-
-黑色巨型机甲静静伫立在天门洞前方的巨大岩石平台上
-
-倒地的怪兽已经失去行动能力
-
-机甲不再进行新的战斗动作
-
-肩部的微弱橙色灯光在灰暗天地之间持续闪烁
-
-云雾缓慢流动，雨水持续冲刷金属表面
-
-摄影机保持沉稳、克制、具有史诗感的大远景构图
-
-雨声与低沉的机械余音渐弱
-
-画面自然淡出
-
-影片结束
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【07｜统一电影摄影语言】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-整体采用照片级写实院线电影摄影
-
-真实大型实景摄影与高质量电影视觉特效融合
-
-ARRI Alexa 35电影摄影机质感，Cooke Anamorphic/i变形宽银幕镜头光学特征，24fps电影运动感，180度快门角度
-
-18mm超广角：
-用于游客贴地仰拍、机甲落地、巨型脚掌与前景人类尺度关系
-
-24mm广角：
-用于天门洞空间建立、高空航拍、两架直升机运输与巨物大全景
-
-35mm电影镜头：
-用于机甲与怪兽近距离交锋、动态跟拍与双人驾驶舱中景
-
-50mm标准镜头：
-用于游客逃离、人物救援与动作衔接
-
-85mm中长焦：
-用于小女孩表情、驾驶员身体反应、机械关节与局部装甲细节
-
-100mm微距：
-用于吊钩脱离、机械手指、金属表面雨水与能源细节
-
-135mm长焦：
-用于怪兽从浓雾中出现、远距离山体空间压缩与巨大角色面部特写
-
-电影摄影机具有真实的物理质量、运动阻尼、惯性与光学特征
-
-摄像机运动克制，允许自然的轻微手持感
-
-禁止无意义的高速360度环绕运镜
-
-禁止摄影机穿过巨型角色身体
-
-禁止全片使用平滑漂浮的游戏摄影机
-
-所有角度变化均通过真实多机位剪辑完成
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【08｜统一电影调色与光影】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-整体采用极具真实感的冷色调重工业科幻灾难电影美学
-
-主色彩为：
-
-深冷钢青色 #42515A
-湿润石板灰 #2C343B
-深邃蓝黑色 #1A1F24
-机械能源橙 #E88C38
-冷蓝电弧色 #53A2D8
-
-低饱和度森林绿色，乳白色阴天天空
-
-山体呈现冷灰色与灰绿色
-
-黑色机甲与黑色岩石怪兽通过不同材质、表面反射、边缘光和颜色层次进行区分
-
-机甲金属装甲具有冷银蓝色边缘高光、真实金属反射和细密表面磨损
-
-怪兽具有粗糙、低反射、深灰紫色天然岩石纹理
-
-湿润岩石表面存在自然水膜反光
-
-天空作为巨大的柔性自然光源
-
-大面积逆光与顶部漫射光勾勒巨型主体轮廓
-
-保留深邃而丰富的暗部细节
-
-柔和的高光滚降，不产生死白过曝
-
-局部暖橙色能源灯与冰蓝色生物眼睛形成视觉焦点
-
-最终能量爆发时，蓝白色光线必须真实照亮附近雨滴、金属装甲、地面、怪兽岩石与山体
-
-丰富的全局光照、环境遮蔽、真实物理材质与大气散射
-
-细腻35mm电影胶片颗粒，轻微变形镜头光晕，自然镜头边缘畸变，真实景深和方向性运动模糊
-
-禁止过度锐化，禁止HDR塑料感，禁止廉价电子游戏画面
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【09｜巨物动作与打击物理设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-所有巨型角色必须具有建筑级重量与真实运动惯性
-
-动作采用非匀速运动
-
-蓄力缓慢、爆发突然、接触短促、受力明确、惯性延续、稳定恢复
-
-每一次攻击至少具有以下连续视觉过程：
-
-第一阶段：
-身体重心调整，肩膀与腰部参与蓄力
-
-第二阶段：
-动作突然加速，攻击部位具有真实方向性的运动模糊
-
-第三阶段：
-明确展示拳头、前臂与受击部位发生实际接触
-
-第四阶段：
-受力部位首先发生明显的偏移，接着带动身体其他部分失去平衡
-
-第五阶段：
-碰撞产生自然的环境反馈，包括水雾、碎石、金属火花、岩石崩落和地面震动
-
-第六阶段：
-巨大的身体继续受到惯性作用，通过额外迈步、调整重心或碰撞障碍物结束动作
-
-攻击必须产生可见的结果
-
-禁止双方长时间原地推搡
-
-禁止角色没有接触便突然飞离
-
-禁止拳头穿过身体
-
-禁止机械手臂与怪兽身体融合
-
-禁止两个角色同时以相同速度缓慢移动
-
-禁止全程慢动作
-
-最强烈的碰撞可以存在非常短暂的速度变化，但必须立即恢复真实运动速度
-
-摄影机震动只发生在落地、重拳命中、撞击岩壁与怪兽倒地等关键瞬间
-
-水雾和碎石不能长时间遮挡主体，必须让观众看清攻击的起因、接触点与结果
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【10｜剪辑与转场设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-保持真实电影预告片的快速剪辑节奏
-
-使用普通游客的第一人称手机录像建立真实感
-
-使用低角度仰拍与高空远景反复强调巨大尺度
-
-使用驾驶舱操控动作与外部机甲动作进行平行动作匹配
-
-游客仰望方向匹配怪兽现身
-
-怪兽巨足践踏匹配游客奔逃
-
-游客奔逃硬切高空直升机运输
-
-肩部挂钩解除匹配机甲自由下坠
-
-小女孩仰望匹配巨大机械脚掌落地
-
-落地水雾匹配机甲正面抬头
-
-驾驶员挥拳匹配机甲挥拳
-
-机甲撞击岩壁匹配驾驶舱剧烈震动
-
-驾驶员重新稳住身体匹配机甲悬崖止滑
-
-机械握拳匹配右臂能量蓄积
-
-蓝白色能量强光匹配怪兽受击倒地
-
-近距离倒地画面切换最终天门山高空大全景
-
-大部分镜头采用干净硬切
-
-保留动作连续性，避免过度花哨的数字特效转场
-
-禁止旋转画面、翻页转场、廉价缩放转场、故障特效与多重曝光
-
-禁止角色通过变形方式转换为其他角色
-
-禁止连续叠化造成的重影
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【11｜电影声音与环境音设计】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-真实、具有电影空间感的立体声声音设计
-
-以连续的暴雨、山谷风声、远处雷声与环境混响作为全片声音基础
-
-开场保留游客手机录音的临场感
-
-能够听见雨滴撞击雨伞、游客模糊交谈、惊叫、慌乱脚步与急促呼吸
-
-怪兽出现时加入极其低沉、具有巨大胸腔共鸣的生物咆哮，声音在巨大山谷内产生自然长回声
-
-怪兽每一次踏地具有低频冲击、岩石挤压、水花爆开与碎石落地的复合声音
-
-直升机出现时，旋翼轰鸣逐渐接管声音空间
-
-吊钩解除具有两次清晰、短促、沉重的机械脱扣声
-
-机甲下坠过程中空气呼啸迅速增强
-
-落地与重击之前极短暂降低环境声音，制造听觉反差
-
-机甲落地声音由深沉的低频冲击、厚重金属压缩、地面破裂、水墙爆发与山谷混响组成
-
-驾驶舱内部声音与外景明显不同
-
-驾驶舱环境具有空间压缩感、机械伺服运动声、液压装置声、金属支架联动声与驾驶员的呼吸声
-
-约第23秒，驾驶员同步挥拳时出现一声短促的成年男性发力喊叫：
-
-“呀！”
-
-除此以外不增加明确的对白
-
-近身交锋时突出攻击前的空气呼啸声、碰撞瞬间的低频金属重击、岩石碎裂与受击后的余音
-
-机甲撞山后，声音短暂变得沉闷，突出驾驶舱内的冲击与身体喘息
-
-右臂充能阶段逐渐建立高频电弧声与低频机械共振
-
-最终蓝白色能量爆发时，声音迅速扩展，具有强烈的动态冲击和宽阔山谷混响
-
-怪兽倒地时出现最后一次沉重低频撞击
-
-结尾所有激烈声音迅速减弱，只留下持续的雨声、远处机械引擎低鸣与缓慢消散的低沉管弦乐余韵
-
-配乐具有紧迫的低音弦乐、低沉管弦乐与重型打击乐质感，始终服从于现场环境声与清晰的战斗音效，不掩盖关键碰撞
-
-无旁白，无演唱，无歌词
-
-━━━━━━━━━━━━━━━━━━━━━━━━
-【12｜严格禁止事项】
-━━━━━━━━━━━━━━━━━━━━━━━━
-
-禁止卡通风格
-禁止二次元风格
-禁止手绘概念艺术画面
-禁止廉价3D游戏CG
-禁止塑料玩具质感
-禁止微缩模型摄影感
-禁止摄影棚纯色背景
-禁止展示资产图的排版与文字
-禁止多视图拼图
-禁止机甲主体颜色变化
-禁止圆形胸部反应堆
-禁止新增机甲
-禁止新增怪兽
-禁止怪兽巨角数量变化
-禁止怪兽变成其他物种
-禁止机甲长出额外手臂
-禁止角色身体融合与穿模
-禁止驾驶员人数发生变化
-禁止左右驾驶员交换位置
-禁止机械手指数量异常
-禁止人物比例与巨物比例失真
-禁止两架直升机变成一架或三架
-禁止吊钩没有脱离机甲便突然消失
-禁止机甲悬浮缓慢降落
-禁止巨型角色轻飘飘移动
-禁止缺少重量反馈的格斗
-禁止长时间无意义的原地互相推搡
-禁止全程慢动作
-禁止持续摇晃摄影机
-禁止用爆炸烟雾遮挡所有关键动作
-禁止把右臂能量改为双拳环形能量波
-禁止突然切换到其他城市
-禁止出现额外交通工具与无关角色
-禁止手机拍摄界面
-禁止画面字幕
-禁止品牌标志
-禁止水印
-禁止片名文字
-禁止中文或英文乱码
-禁止画面上下黑边
-
-最终输出一部完整56秒的真实电影级科幻灾难动作预告片
-
-整个故事必须从普通游客目击巨大怪兽开始，以巨型黑色机甲守护天门山的雨中高空远景结束
-
-保持角色、地理空间、天气、光影、材质、物理尺度与故事动作的高度连续性
-
-每一个镜头都应当具有明确的叙事目的、真实的摄影机存在感、强烈的巨物压迫感以及具有可信重量的物理运动
-~~~~
-
-</details>
-
-[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/tianmen-mountain-kaiju-disaster-trailer/video-32f0b0f876cfe3d6.webm)
-
-**Source:** [@Jackywine](https://x.com/Jackywine/status/2133012191196664244) · 14s · 16:9 · cinematic action
-
----
-### 30. The Liquid Memory Aqueducts of Zaghouan
+### 24. The Liquid Memory Aqueducts of Zaghouan
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/poster-72764663c19fdb4b.webp" alt="The Liquid Memory Aqueducts of Zaghouan video preview" width="700" />
@@ -3593,11 +2242,240 @@ title: The Liquid Memory Aqueducts of Zaghouan
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm)
 
-**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132813926173753416) · 45s · 21:9 · fantasy
+**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132813926173753416) · 45s · 21:9 · text-to-video · fantasy
+
+---
+### 25. Moonlit Rooftop Katana Draw Sakuga
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/moonlit-rooftop-katana-draw-sakuga/video-cb537073c22dc528.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/moonlit-rooftop-katana-draw-sakuga/poster-f4ce40d25ef1813c.webp" alt="Moonlit Rooftop Katana Draw Sakuga video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — 日本剧场版高燃 2D 手绘作画动作番质感（ufotable 与 MAPPA 级别凌厉线条、高对比银白月光边缘光、流体刀光特效与细腻赛璐珞光影，严禁变成 3D 塑料建模，全程无任何字幕、文字或水印）。严格锁定首帧主角五官与穿搭一致性。开启层次分明的原生同步音频：高燃疾奏的现代和风摇滚弦乐鼓点 + 疾风呼啸声、踏瓦疾跑声、清脆金属拔刀出鞘与收刀咔哒声 +...</summary>
+
+~~~~text
+日本剧场版高燃 2D 手绘作画动作番质感（ufotable 与 MAPPA 级别凌厉线条、高对比银白月光边缘光、流体刀光特效与细腻赛璐珞光影，严禁变成 3D 塑料建模，全程无任何字幕、文字或水印）。严格锁定首帧主角五官与穿搭一致性。开启层次分明的原生同步音频：高燃疾奏的现代和风摇滚弦乐鼓点 + 疾风呼啸声、踏瓦疾跑声、清脆金属拔刀出鞘与收刀咔哒声 + 结尾角色清脆帅气的中文台词。严格按四段镜头顺序拍摄：
+
+• 00:00–00:05｜镜头1（低机位高速跟拍 → 踏飞檐腾空跃入满月）：贴近青瓦屋脊侧面低角度高速跟拍主角极速冲刺，冲至屋脊顶端飞檐翘角瞬间猛力踏瓦跃入背后巨大的银白满月正中央； 
+• 00:05–00:11｜镜头2（满月逆光拔刀特写 → 360度空中环绕斩击）：跃至最高点急速推近并做 360 度空中环绕，手部按鞘拔出寒光长刀，凌空旋身挥出冰蓝色弧形剑气斩开流云； 
+• 00:11–00:16｜镜头3（高空大俯冲追拍落地 → 飞檐滑行急刹）：顺剑光大角度高空俯冲追随落向对面古楼屋顶（脚下展开灯火古城纵深全景），单手撑瓦滑行擦出青蓝微光稳稳刹停； 
+• 00:16–00:20｜镜头4（推近半身特写收刀入鞘 + 回眸台词）：推近半身特写，手腕一翻将长刀推回刀鞘“咔哒”锁合，回眸直视镜头微笑说：“镜头跟紧点，好戏才刚开始。”
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/moonlit-rooftop-katana-draw-sakuga/video-cb537073c22dc528.webm)
+
+**Source:** [@CrazyKaomei](https://x.com/CrazyKaomei/status/2132741513516089743) · 20s · 16:9 · image-to-video (reference image) · cinematic action
+
+---
+### 26. She Found Out His Secret — 35mm Thriller
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret — 35mm Thriller video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
+
+~~~~text
+FORMAT
+Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film look, realistic proportions, real skin with pores, real fabric fibres. Horizontal 16:9, 20 seconds, 24 fps. Eleven shots joined by hard cuts, then a cut to black. No slow motion, no text, no captions, no music.
+
+REALISM
+Hollywood live-action realism, like a scene from a real supernatural comedy film. A real cosy home at night lit by warm table lamps. The ghosts are the only visual effect, done like high-end film VFX: semi-transparent glowing figures of the real actors with their real faces.
+
+PHYSICS RULE
+One unusual element: the ghosts. His ghost is a semi-transparent glowing pale-blue copy of him; her ghost is a semi-transparent glowing pink copy of her. Ghosts float, fly and pass through solid things. Everything else follows real physics.
+
+CHARACTERS
+HIM: man about 30, wavy medium-length brown hair, light stubble. Black zip hoodie, dark jeans. His body lies still on his back on the rug the whole time. HIS GHOST: the same man as a glowing pale-blue figure.
+HER: woman about 25, wavy dark-blonde hair in a high messy bun with a pink scrunchie, light freckles, grey-blue eyes. Slim figure with round hips. A pink zip hoodie over a white top, skin-tight light-grey leggings, barefoot. HER GHOST: the same woman as a glowing pink figure holding a black cast-iron frying pan in her RIGHT hand and a wooden scrub brush in her LEFT hand.
+
+ENVIRONMENT
+A cosy living room at night: a shaggy beige rug, a low glass coffee table with a small corked bottle of glowing green liquid, a beige sofa with pink cushions, warm table lamps, a window with dark-blue night outside. A narrow hallway with white wainscoting leads to a dark bedroom.
+
+TIMELINE
+0.0 to 3.0 s: he lies still on the rug. She kneels over him, crying. His blue ghost slowly sits up out of his body and sits beside her, sad and guilty. She never sees him.
+3.0 to 4.5 s: low close shot: his phone lies face down next to his hand. Her hand picks it up; the ghost's hands reach for it and pass right through.
+4.5 to 7.6 s: she reads the screen, stunned. The ghost peeks over her shoulder in panic, then bites his fingernails, caught.
+7.6 to 11.1 s: extreme close-up of her face: the tears turn into a furious glare, then a slow murderous side-eye.
+11.1 to 12.6 s: she uncorks the glowing green bottle, drinks it all in one go and tips backward out of the frame.
+12.6 to 14.0 s: the empty room, then her glowing pink ghost rises toward the camera, frying pan in her RIGHT hand, scrub brush in her LEFT, furious.
+14.0 to 15.0 s: close-up of his ghost: eyes snap open, he screams in terror and launches into the air.
+15.0 to 17.0 s: his ghost flies horizontally like a superman from LEFT to RIGHT across the living room, her pink ghost right behind him with the pan raised.
+17.0 to 17.7 s: camera flies behind her down the hallway.
+17.7 to 18.7 s: he is cornered, hands up, screaming; she swoops in and swings the pan back over her head.
+18.7 to 20.0 s: hard cut to black before the pan lands.
+
+AUDIO
+Natural sound only, no music. Her sobbing, an airy whoosh as his ghost rises, the cork popping, gulping, a shimmer as her ghost appears, her angry growl, his scream, fast whooshing, the pan swinging, silence.
+
+NEGATIVE CONSTRAINTS
+No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, no text on the phone screen, no text, no logos, no music, no extra people, no faces or outfits changing between shots.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm)
+
+**Source:** [@Primee32](https://x.com/Primee32/status/2132943060371992705) · 20s · 16:9 · text-to-video · cinematic story
+
+---
+### 27. Fire Seeds — Painterly Forest Anime Duel
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds — Painterly Forest Anime Duel video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines,...</summary>
+
+~~~~text
+Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
+KEY LIGHT, every shot: pale gold dawn light in shafts through the giant trees, orange firelight as the second source whenever fire is on screen.
+PERFORMANCE: big readable anime acting. Every face and body changes within its shot; nobody stands posed.
+SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds scattering.
+[0-3s] Continue the clash: Ashur's fire wave rolls at Elowen; she spins and her vines whip up and slap the flames aside, splashing fire across the moss, where a black pinecone pops in the heat. SFX: roaring fire, vine crack, a sharp pop.
+[3-6s] Cut to a tracking shot. Ashur hurls three fireballs; Elowen vaults over a fallen log and a vine catches her mid-air and swings her clear. SFX: whooshing fireballs, explosions behind her.
+[6-9s] Cut to a medium shot. Her vines lash at Ashur and he burns them to ash mid-air. ACTING: he laughs, arms wide. Ashur, mocking: "Everything you grow, I burn." SFX: hissing ash.
+[9-13s] Cut to a wide shot. He stamps the ground and a ring of fire races across the forest floor; Elowen is driven back against a giant trunk as her vines wither. ACTING: she shields her face, eyes squeezed shut. SFX: a rushing wall of flame.
+[13-16s] Cut to a low shot. A whip of fire knocks her off her feet and she lands hard on the scorched moss. SFX: a heavy thud, a gasp.
+[16-19s] Cut to a close-up at ground level beside her face. A blackened pinecone pops open in the heat, its scales flaring and glowing green seeds spilling out. ACTING: her pained face turns to realization, then a slow smile. SFX: a crisp pop, a soft chime.
+[19-22s] Cut to a medium shot. She rises and opens her arms toward him. ACTING: a calm, daring look. Elowen, softly: "Then burn it all." SFX: fire crackle.
+[22-26s] Cut to a wide shot. Furious, Ashur unleashes his biggest firestorm and the whole forest floor goes up in flames around them. Camera orbits him a half turn. ACTING: he roars, braids blazing. SFX: a huge roar of fire.
+[26-30s] Cut to a top-down shot. Across the burning floor, thousands of pinecones crack open at once and glowing green seeds spray upward like sparks. SFX: a rapid chorus of pops.
+[30-34s] Cut to a low wide shot. Elowen slams both palms to the ground; green light surges outward and saplings shoot up through the flames everywhere, growing into young trees in seconds. SFX: deep creaking growth, wood groaning.
+[34-38s] Cut to a medium shot. Twisting young trunks wrap around Ashur and lift him high off the ground as his flames snuff out in hissing steam. ACTING: his face goes from rage to stunned disbelief. SFX: steam hiss, creaking wood.
+[38-45s] Cut to a low wide shot that pushes in slowly and settles on the end frame: smoke drifting through gold shafts of dawn, Ashur held high and bound in twisting trunks, Elowen standing on a root facing him, hair blowing. ACTING: she looks up at him with a small serene smile. Elowen, gently: "Thank you for the fire." SFX: birds returning, a soft breeze, embers fading.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm)
+
+**Source:** [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · 45s · 16:9 · image-to-video (reference image) · fantasy
+
+---
+### 28. Endless Train Doors — 45s Continuous Shot
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors — 45s Continuous Shot video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
+
+~~~~text
+One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through opens onto a different place. The feeling of the whole: LENA starts out frightened that she is too late; each place tries to stop LENA and LENA gets through by a hair; in the desert LENA runs for her life; LENA reaches the train with nothing left, and the train takes LENA away into the dark. No words are spoken. Before THE GUESTS, LENA is the only person seen, and the red bus is the only vehicle.
+
+LOOK: large-format colour film with very fine grain, shot on a wide lens that stays close to LENA. Everything from LENA to the far distance is sharp. Contrast is rich, with deep blacks and bright whites that keep their detail. Colour is bold and simple: each place has one colour of its own, and LENA's scarlet coat is in every place. Lamps and lit windows are clean and hard-edged, with no flare or halo.
+
+CAMERA: one camera carried by an operator who runs with LENA at the height of LENA's shoulders, never further from LENA than one long step until 37.5 seconds, except in the desert side run. From 0 to 1.5 seconds the camera runs backward ahead of LENA. From 1.5 seconds on, the camera runs one step behind LENA's right shoulder and looks the way LENA runs, so that LENA's back is in the left half of the frame and the door LENA is running to is in the frame ahead, just to the right of LENA's head, growing with every stride. After 1.5 seconds the camera never runs ahead of LENA and never looks back at LENA's face, except in the desert, where the camera runs beside LENA and sees LENA from the side. LENA never looks into the lens. The camera bumps and sways with the running.
+
+THE DOORS, the rule for the five doors on the ground (THE TRAIN DOOR shares only the one leaf, the one handle on the right, the left-hand hinges and LENA's right hand, and the camera never goes through THE TRAIN DOOR): every door is exactly one door leaf, the size of an ordinary house door, in one door frame, with its sill at ground level, set in a wall taller and wider than the door. Every door is a solid, weathered thing that has stood in its place since long before LENA arrived. No door ever appears, fades in, forms or grows: each door is already standing in its place, small and clear in the distance, in the very first frame of its place, is already seen through the doorway before it, and stays in the frame, in the same spot on the ground, until LENA goes through it. LENA sees each door at once and runs to it. Only THE GREEN DOOR is behind the camera at first: when the camera turns at 1.5 seconds, THE GREEN DOOR is already standing, shut, at the end of the alley. Every door is shut until LENA opens it. Every door has exactly one handle: one lever handle on the right-hand edge of the door as LENA faces the door, at the height of LENA's hip. Every door has its hinges on its left-hand edge. LENA opens every door in the same way: LENA runs straight at the door, LENA's right hand pushes the lever handle down and pushes the door away from LENA; the door swings away on its left-hand hinges until it stands wide open at the left side of the doorway; LENA runs through without slowing; the camera goes through one step behind LENA, so that the two sides of the door frame sweep past the left and right edges of the lens; and that door is left behind. Before LENA reaches each door, the weather of the next place is already coming out from under the door onto LENA, and when the door swings open the whole of the next place, with its own door far off in it, is seen through the doorway before LENA is through.
+
+LENA: LENA is 22 and must be on that train. LENA runs like someone never taught to run: all out, a little wild, quick to recover from a slip. Light golden-brown skin, a heart-shaped face with round cheeks and a small pointed chin, wide-set almond-shaped dark brown eyes, thick straight dark eyebrows, a small straight nose, a full mouth. Straight black hair cut to the shoulders with a short fringe. Slim and small. A bright scarlet wool coat to the knee, open and flying, over a white shirt and black trousers; white running shoes; a brown leather satchel on a strap across the body, resting on the left hip. LENA's face, hair and clothes stay exactly the same in every place; each place only adds to LENA: pine needles, snow, water, sand. The pine needles stay in LENA's hair to the end.
+
+THE RAPTORS, six animals, seen only in the desert: six raptor dinosaurs, the fast hunting dinosaurs of dinosaur films. Each raptor is as tall as LENA at the head and twice as long as LENA from snout to tail tip, and runs on two strong back legs with its body level, a long stiff tail straight out behind, two small clawed arms at the chest, one large curved claw on each foot, and a long narrow head with yellow eyes and small sharp teeth. Scaly skin with no feathers, the colour of dry sand with dark brown stripes. The lead raptor is the largest and darkest.
+
+THE GUESTS, twelve people, seen only inside the last car of the train, all in the evening dress of the 1920s and all merry. Nearest the door: THE MAN IN WHITE, 40, pale skin, slick dark hair, a thin moustache, a white dinner jacket and black bow tie, a champagne glass in his right hand, loose-limbed and delighted by everything; THE WOMAN IN SILVER, 30, brown skin, short waved black hair under a band with one white feather, a silver beaded dress and a long string of pearls, who dances as she walks. Behind these two, ten more guests in tailcoats and beaded dresses dance in gold light.
+
+FIRST FRAME: already in motion: LENA sprints straight toward the lens down a narrow alley of dark wet brick, mid-stride, hair flying, mouth open for breath, right of centre in the frame, eyes passing the right side of the lens toward something far ahead, with the camera running backward a step ahead of LENA.
+
+0 to 4 seconds, THE ALLEY. A narrow alley between two high blank walls of dark grey brick, wet cobblestones, a strip of grey overcast sky; cool flat grey light. The alley ends in a brick wall as high as the side walls, and in the middle of that wall is THE GREEN DOOR, one plain wooden door painted dark green with one brass lever handle on its right-hand edge, shut, with a line of gold sunlight along its bottom edge. From 0 to 1.5 seconds the camera runs backward ahead of LENA and sees LENA's face: brows drawn up and together, eyes passing the right side of the lens, gasping with each stride, late and frightened, shoes throwing water from the puddles. At 1.5 seconds LENA runs past the right side of the camera and the camera swings round to the right and falls in one step behind LENA's right shoulder. From 1.5 to 3.5 seconds the camera runs behind LENA toward THE GREEN DOOR at the end of the alley; dry pine needles blow out from under THE GREEN DOOR across the wet cobbles; LENA sees the gold light and runs harder toward it. At 3.5 seconds LENA opens THE GREEN DOOR by its one lever and THE GREEN DOOR swings away to the left. Through the doorway: a steep forest of tall pines in low gold sun, and at the bottom of the slope, small and white between the trunks, a frosted white door in a mossy stone wall. LENA and the camera run through.
+
+4 to 10.5 seconds, THE FOREST. A steep slope of tall straight pine trunks going down ahead, brown needles underfoot, low gold sun slanting between the trunks from the left. Straight ahead at the bottom of the slope, about twenty-five running steps from the green doorway, between two pines, stands a wall of mossy stone, and in the middle of that wall is THE WHITE DOOR, one plain wooden door painted white and covered in frost, with one iron lever handle on its right-hand edge, shut. THE WHITE DOOR is in the frame from the first frame of the forest to the last. From 4 to 5.5 seconds the camera runs one step behind LENA's right shoulder, downhill; LENA, startled to be in a forest, sees THE WHITE DOOR below and runs down at it with long sliding strides. At 5.5 seconds there is a loud crack: ahead and to the left, halfway between LENA and THE WHITE DOOR, one tall pine leans and falls across LENA's path from left to right, and comes to rest propped on a boulder at the right of the path, at the height of LENA's chest; THE WHITE DOOR is still seen under the fallen trunk. From 5.5 to 7.5 seconds LENA, with no time to stop, drops onto her right hip and slides feet first on the needles under the fallen trunk, with the satchel held up on her left side; LENA's face stays downhill and only the back of LENA's head is seen; the camera drops low and slides under the trunk one step behind LENA, and the bark passes just above the lens. From 7.5 to 9 seconds LENA pushes off the ground with her right hand and is up and running downhill again without a pause, with pine needles caught in her black hair and on the back of the scarlet coat; the camera rises to shoulder height and stays one step behind LENA's right shoulder. LENA does not turn round or look back: LENA's face stays toward THE WHITE DOOR, and LENA's one breathless laugh of disbelief is heard from behind. THE WHITE DOOR is now six steps ahead. From 9 to 10.5 seconds snow blows out from under THE WHITE DOOR, LENA's breath turns to white vapour and snowflakes land on the scarlet coat; LENA opens THE WHITE DOOR by its one lever and THE WHITE DOOR swings away to the left. Through the doorway: a flat white frozen lake in a blizzard, and far out on the ice a small black hut with a blue door. LENA and the camera run through.
+
+10.5 to 17 seconds, THE FROZEN LAKE. A wide flat sheet of grey-white ice under a white sky, snow driving across from the left, flat blue-white light; snow settles on LENA's hair and coat. Straight ahead, about twenty-five running steps from the white doorway, stands a small hut of black tarred planks, dark and clear through the snow; its front wall is a little wider and taller than the door and has nothing in it but THE BLUE DOOR, one door of planks painted blue with one iron lever handle on its right-hand edge, shut, with warm orange light along its bottom edge. The hut and THE BLUE DOOR are in the frame from the first frame of the lake to the last. From 10.5 to 12.5 seconds LENA's shoes skid, LENA's arms fly out, and LENA catches her balance and runs on at the hut with short quick steps, grim now. From 12.5 to 14 seconds, with a sound like a gunshot, one black crack races in from the left edge of the frame across the ice, passes under LENA's feet and splits the ice between LENA and the hut into wide flat plates with black water between; LENA cries out and flinches, and has no room to stop. From 14 to 15.5 seconds LENA, frightened and committed, jumps from one plate to the next, two jumps, and each plate dips and rocks under LENA's landing; the camera crosses one step behind LENA. From 15.5 to 17 seconds LENA is on solid ice and the hut is close; LENA reaches for the warm light under THE BLUE DOOR with relief. LENA opens THE BLUE DOOR by its one lever and THE BLUE DOOR swings away to the left. Through the doorway: a flooded city street at night in heavy rain, and at the far end of the street a yellow door with white light blazing round its edges. LENA and the camera run through.
+
+17 to 24 seconds, THE FLOODED STREET. A straight city street at night with black water over the road as deep as LENA's ankles, heavy warm rain, and dark buildings on both sides that are blank walls at street level with blue-lit windows above. Warm orange street lamps stand along the right side of the street and are reflected in the water. The street runs straight for about twenty-five running steps and ends at a cross street; on the far side of the cross street, facing LENA and closing the view, is one flat shop front, and in the middle of the shop front is THE YELLOW DOOR, one plain wooden door painted yellow with one steel lever handle on its right-hand edge, shut. Blinding white sunlight shines along all four edges of THE YELLOW DOOR, so that THE YELLOW DOOR is a bright outlined rectangle at the end of the street from the first frame of the street to the last. From 17 to 20 seconds LENA pushes on toward THE YELLOW DOOR, tiring, and every stride throws up a sheet of water. At 20 seconds a horn sounds behind LENA and LENA flinches and braces without looking back. From 20 to 22.5 seconds one red city bus comes into the frame from the left edge and passes close on LENA's left, moving the same way as LENA, its windows steamed up. The wave from the bus, as high as LENA's waist, breaks across LENA; LENA staggers two steps to the right, keeps her feet and runs on faster with a shout, angry now. The red bus drives on to the end of the street, turns left into the cross street and is gone behind the left-hand buildings. From 22.5 to 24 seconds THE YELLOW DOOR is close; dry sand trickles out from under THE YELLOW DOOR into the black water; LENA squints at the glare and gives one short gasping laugh. LENA opens THE YELLOW DOOR by its one lever and THE YELLOW DOOR swings away to the left. Through the doorway: flat pale sand under a white noon sun, a tall dune to the left, and ahead to the right a pale concrete wall with a dark grey door in it. LENA and the camera run through.
+
+24 to 33 seconds, THE DESERT. Pale gold sand under a hard white sun straight overhead and a deep blue sky; short black shadows; a hot wind. LENA comes out onto a wide flat floor of sand. To the left of the yellow doorway, at the left edge of the frame, about twenty running steps away, a tall dune rises, and its crest cuts the sky. Ahead and to the right of the yellow doorway, in the right half of the frame, about twenty-five running steps away across the flat sand, stands a wall of pale concrete with its face toward LENA and a short black shadow at its foot, and in the middle of that wall is THE GREY DOOR, one plain steel door painted dark grey with one bright brass lever handle on its right-hand edge, shut, with white steam leaking from under it. The concrete wall and THE GREY DOOR are in the frame, hard-edged and solid in the sun, from the first frame of the desert to the last. From 24 to 26 seconds the camera runs one step behind LENA's right shoulder; LENA runs straight out onto the sand, squinting, left hand up to shade her eyes, and sees THE GREY DOOR ahead to the right. From 26 to 27.5 seconds there is a chorus of screeches: THE RAPTORS, all six, heads low and jaws open, come over the crest of the dune and run into the frame from the left edge, straight at LENA from LENA's left, closing fast, sand flying from their feet. LENA jolts with fright, digs both heels in and skids to a stop in a spray of sand with her arms flung wide; the camera pulls up one step behind LENA's right shoulder. From 27.5 to 28.5 seconds LENA screams, a long raw scream, turns to her right on her right foot, away from THE RAPTORS, which puts THE RAPTORS behind LENA and THE GREY DOOR straight ahead of LENA, and runs for THE GREY DOOR flat out. The camera swings to the right with LENA but does not go behind LENA: the camera now runs on LENA's right side, about ten steps away and a little behind LENA, looking forward and across. From 28.5 to 31.5 seconds the camera sees LENA whole from the side in the middle of the frame, running from left to right, with THE RAPTORS at the left and the concrete wall square across LENA's path at the right, the face of THE GREY DOOR seen at a slant: LENA's face is in profile, eyes wide and fixed on THE GREY DOOR, mouth open in a scream, hair and scarlet coat streaming back, sand kicking up behind her shoes. At 30 seconds LENA looks back once over her left shoulder, the shoulder away from the camera, sees how close THE RAPTORS are and screams again. Behind LENA, in the left half of the frame, THE RAPTORS run after LENA from left to right in a loose pack, heads low and jaws open, and gain on LENA: at 28.5 seconds the lead raptor is ten steps behind LENA, and at 31.5 seconds the lead raptor is three steps behind LENA and snaps at the flying hem of the scarlet coat and misses. At the right of the frame the concrete wall and THE GREY DOOR grow larger. From 31.5 to 33 seconds the camera falls in one step behind LENA's right shoulder and THE GREY DOOR fills the frame ahead; the snout of the lead raptor comes into the left edge of the frame beside the camera, jaws clacking; a train whistle sounds from behind THE GREY DOOR. LENA, sobbing for breath, opens THE GREY DOOR by its one lever and THE GREY DOOR swings away to the left. Through the doorway: a railway platform at blue dusk, a dark green train rolling away with one round gold window in its back door, and at the far end of the station the round black mouth of a tunnel. LENA and the camera run through, and THE GREY DOOR slams shut behind the camera, heard and not seen; THE RAPTORS are left behind and are not seen or heard again.
+
+33 to 45 seconds, THE STATION. A long empty stone railway platform under a high roof of iron and glass at blue dusk, lit by warm round lamps on iron posts along the right side, with white steam drifting across; the platform has no doors and nobody stands on it. The rails run along the left edge of the platform, straight ahead, to the far end of the station, where a wall of dark stone rises to the roof; the rails go into THE TUNNEL, one round tunnel mouth in the middle of that stone wall, completely black inside. THE TUNNEL is seen ahead past the train from the first frame of the station, and again from 41 seconds. A dark green passenger train of the age of steam is on the rails along the left edge of the platform, already rolling away from the camera toward THE TUNNEL and gathering speed; its engine and front cars are already inside THE TUNNEL. The sides of its cars are rows of lit windows, which are not seen from straight behind and throw no light inside THE TUNNEL. THE LAST CAR is the very last car of the train. The back end of THE LAST CAR is a small open balcony with a brass handrail; on the platform side of the balcony there is one step and a gap in the brass handrail above the step. The back wall of THE LAST CAR, behind the balcony, is plain dark green panelling, and in the middle of that back wall is THE TRAIN DOOR, one narrow wooden door painted dark green with one brass lever handle on its right-hand edge and one round glass window in the middle of the door at the height of a head, shut. The round window glows warm gold from the party inside, and the shadows of dancers cross the round window. The round window is the only light on the back of the train, and THE TRAIN DOOR and its gold round window are in the frame from the first frame of the station. From 33 to 36 seconds the camera runs one step behind LENA's right shoulder; LENA comes through the grey doorway at a dead run with the back of THE LAST CAR fifteen steps ahead and pulling away; LENA sprints along the platform with everything LENA has left, a sob of effort in every breath, and closes on the balcony. From 36 to 37.5 seconds LENA draws level with the step, reaches out with her left hand, catches the brass handrail and, with a cry of effort, jumps; both of LENA's shoes land on the step and LENA steps up through the gap onto the floor of the balcony, staggers and catches herself on the handrail, keeping her back to the camera; the camera stays on the platform, running. From 37.5 to 39.5 seconds the camera leaves the platform: the camera drifts left off the edge of the platform and glides above the rails, straight behind THE LAST CAR and three steps behind the balcony, at the height of LENA's shoulders, moving with the train and looking straight at its back wall. LENA crosses the balcony in two unsteady steps, opens THE TRAIN DOOR by its one lever, and THE TRAIN DOOR swings away into the car on its left-hand hinges. Gold light pours out over LENA and the balcony. Through the doorway: a bright saloon car with crystal lamps, gold wallpaper, where THE GUESTS dance and laugh with champagne glasses raised. From 39.5 to 41 seconds LENA steps through the doorway into the gold light, soaked, sandy, pine needles still in her hair, laughing and gasping with relief, seen from behind. THE MAN IN WHITE, on the right inside the doorway, turns to LENA, laughs and lifts his glass; THE WOMAN IN SILVER, on the left, takes LENA's left hand and draws LENA in among the dancers. The train lurches as it gathers speed, and the lurch swings THE TRAIN DOOR shut on its hinges, closing LENA and THE GUESTS inside. Now only the round window is lit on the back of THE LAST CAR, warm gold. The camera slows. From 41 to 45 seconds the camera stops above the rails at the end of the platform and holds still, looking straight along the rails into THE TUNNEL, while the train pulls away fast, straight into THE TUNNEL. At 42.5 seconds THE LAST CAR goes into the mouth of THE TUNNEL and the dark hides its green body; only the round gold window is still seen, one small warm light in the middle of the black, shrinking and dimming as the train goes deeper. At 44 seconds the light is a pinpoint. At 44.5 seconds the light is too small and dim to see, and nothing is lit inside THE TUNNEL. The last half second holds the black mouth of THE TUNNEL, the empty rails and steam drifting across.
+
+SOUND: running shoes and hard breathing; six doors opening; a tree crashing, one breathless laugh; a blizzard, ice cracking like a gunshot; heavy rain, a horn, a bus and a wave; screeches, LENA's screams, clawed feet on sand, jaws snapping, a steel door slamming; a train whistle, wheels gathering speed; laughter and clinking glasses with no instruments; a door closing; wheels fading into a tunnel; steam.
+
+EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, logos, lettering, signs, any cut or dissolve, a second woman in a red coat, people on the platform, lamps on the back of the train.
+~~~~
+
+</details>
+
+> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)
+
+**Source:** [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · 45s · 16:9 · text-to-video · cinematic story
+
+---
+### 29. Anamorphic Handheld Action One-Take
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/video-4dcc3ed8e17dc6b1.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/poster-1c1f341b11f4b827.webp" alt="Anamorphic Handheld Action One-Take video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — STYLE: photoreal live-action action film, anamorphic lens, practical lighting, natural motion blur, fine grain. One continuous handheld shot, no cuts. Slow motion only for 0.3...</summary>
+
+~~~~text
+STYLE: photoreal live-action action film, anamorphic lens, practical lighting, natural motion blur, fine grain. One continuous handheld shot, no cuts. Slow motion only for 0.3 seconds on the two biggest impacts.
+LOCATION: narrow sleeper-train corridor at night, wood-panel walls, brass rails, compartment doors on the left, windows on the right with city lights streaking past. The carriage sways.
+HERO: the Courier, an adult woman in her 30s, short black hair, charcoal suit, white shirt, flat boots, a steel briefcase in her left hand. Calm eyes, controlled breathing.
+OPPONENTS: four adult men in plain black jackets and gloves, no weapons.
+CHOREOGRAPHY: tight close-quarters style. Elbows, palm strikes, joint locks, sweeps and throws. The briefcase is her shield and lever. Every block turns into a counter. Bodies hit walls and doors, never the camera. Opponents stay down or scramble away.
+0-4s: Camera backs down the corridor at chest height ahead of the Courier walking toward us. Behind her, two men step out of a compartment. She hears them, stops, exhales.
+4-10s: First man grabs her shoulder. She pivots under his arm, the briefcase blocks the second man's punch with a metal clang, and she sweeps the first man's legs. He lands on the carpet. Camera whips left and right with each move, staying inside arm's reach.
+10-17s: Two more men rush from the far end. She kicks a compartment door open into one, grips the brass rail, and swings both feet into the other's chest. Slow motion 0.3 seconds at contact, then full speed. Window light strobes across her face.
+17-24s: The second man returns. She traps his wrist against the wall with the briefcase, turns her hips, and throws him over her shoulder past the camera. Camera drops to floor level, then rises with her as she stands.
+24-30s: The corridor is still. Four men down, one crawling away. She straightens her jacket, lifts the briefcase, and walks toward the camera, which backs away at her pace into a medium close-up.
+SOUND: train rumble, cloth and footwork, the clang of the briefcase, a door slam, heavy breathing. No music.
+KEEP OUT: cuts, blood, wounds, knives, guns, readable text, logos, real people or lookalikes, known film characters, distorted faces, extra fingers.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/video-4dcc3ed8e17dc6b1.webm)
+
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517562999013593) · 45s · 16:9 · text-to-video · cinematic action
+
+---
+### 30. The Christmas Delivery — Blue Hour One-Take
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery — Blue Hour One-Take video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
+
+~~~~text
+LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur.
+REFERENCES: none, text only.
+SETUP: Snowy old-town street at blue hour, shop windows glowing warm from the right, light snow falling. An adult woman, the Courier, in a red wool scarf and navy coat rides a black bicycle toward camera. A gift in plain brown paper with a red ribbon sits in the front basket. Single unbroken shot, no cuts.
+TAKE:
+0-6s: Close on the gift in the basket, snowflakes landing on the ribbon, the basket rattling over cobbles. Camera travels backward ahead of the bicycle at its speed.
+6-13s: Camera rises and eases back to a waist-up frame of the Courier. She breathes fog, glances down at the gift, and smiles. Shop light slides across her face from right to left.
+13-21s: She leans and turns right into a narrow lane strung with warm bulbs. Camera swings around her left shoulder and falls in behind her at her speed. Her tire leaves a dark line in fresh snow.
+21-29s: She stands on the pedals and crests a small arched stone bridge. Camera lifts above and behind her head, showing the lane ahead and a frozen canal below.
+29-37s: She coasts down and squeezes the brakes. The rear wheel slides a hand's width, then she plants her left boot beside a green wooden door. Camera glides to her right side and stops in a profile frame of Courier and door.
+37-45s: She lifts the gift from the basket and knocks twice. The door opens inward and warm light spills across her face and the snow. She holds the gift out with both hands and her smile widens. Camera pushes in slowly to a close-up of her face and the gift.
+DETAIL: wool fibers of the scarf holding melting snowflakes, breath fog catching the door light.
+SOUND: tire hiss on snow, basket rattle, chain tick, brake squeal, boot crunch, two knocks, a door latch, a soft laugh.
+END FRAME: close-up, Courier at right of frame lit warm from the open door at left, gift with red ribbon held chest high at lower center, snow falling behind her in blue dusk.
+KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landmarks, other faces, the person behind the door, real people or lookalikes.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm)
+
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517565880492430) · 45s · 16:9 · text-to-video · cinematic story
 
 ---
 
-**Want more?** Browse all 61 playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) ([Page 1](./prompts/pages/page-1.md) · [Page 2](./prompts/pages/page-2.md) · [Page 3](./prompts/pages/page-3.md)) or open the [live BeatAPI gallery](https://beatapi.io/kling-4-5-prompts).
+**Want more?** Browse all 53 playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) ([Page 1](./prompts/pages/page-1.md) · [Page 2](./prompts/pages/page-2.md) · [Page 3](./prompts/pages/page-3.md)) or try Kling 4.5 Preview via the [BeatAPI API](https://beatapi.io/kling-4.5-api).
 
 <!-- GENERATED_VIDEO_GALLERY_END -->
 

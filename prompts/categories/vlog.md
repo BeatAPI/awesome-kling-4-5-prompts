@@ -1,6 +1,6 @@
 # Kling 4.5 Preview prompts — vlog
 
-[← Back to README](../../README.md) · [All 61 examples](../README.md)
+[← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. The Backyard Milk-Crate Launch — Handheld Clip
 
@@ -28,6 +28,6 @@ title: The Backyard Milk-Crate Launch
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm)
 
-**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132845886837240293) · 45s · 16:9 · vlog
+**Source:** [@LinAiDreams](https://x.com/LinAiDreams/status/2132845886837240293) · 45s · 16:9 · text-to-video · vlog
 
 ---

@@ -2,11 +2,13 @@
   "slug": "neon-tokyo-vintage-muscle-car-chase",
   "title": {
     "en": "Neon Tokyo Muscle Car Night Chase",
-    "zh": "东京霓虹夜街红色老爷车 45 秒追逐"
+    "zh": "东京霓虹夜街红色老爷车 45 秒追逐",
+    "zh-TW": "東京霓虹夜街紅色老爺車 45 秒追逐"
   },
   "description": {
     "en": "45-second unbroken single-shot chase following a red vintage muscle car drifting past police through neon-lit Tokyo streets.",
-    "zh": "45 秒无切镜长镜头：红色复古肌肉车在东京霓虹雨夜漂移甩尾，镜头从路面直拉屋顶再俯冲车窗。"
+    "zh": "45 秒无切镜长镜头：红色复古肌肉车在东京霓虹雨夜漂移甩尾，镜头从路面直拉屋顶再俯冲车窗。",
+    "zh-TW": "45 秒無切鏡長鏡頭：紅色復古肌肉車在東京霓虹雨夜甩尾漂移，鏡頭從路面拉升至屋頂再俯衝車窗。"
   },
   "category": "cinematic-action",
   "workflowMode": "text-generation",
