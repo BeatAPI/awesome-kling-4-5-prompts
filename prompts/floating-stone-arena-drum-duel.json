@@ -1,0 +1,45 @@
+{
+  "slug": "floating-stone-arena-drum-duel",
+  "title": {
+    "en": "Floating Stone Arena — Oriental Fantasy Duel",
+    "zh": "浮空云垫石板擂台东方幻想手绘竞技"
+  },
+  "description": {
+    "en": "45-second wordless oriental fantasy hand-drawn animation in stone-white and vermilion on a cloud-cushioned floating duel arena.",
+    "zh": "45 秒石白与朱砂撞色东方幻想手绘动画，浮空石板擂台下铺满云垫，打擂与击鼓反转充满脑洞。"
+  },
+  "category": "fantasy",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@Adam38363368936",
+    "url": "https://x.com/Adam38363368936/status/2132860033197322737"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/Adam38363368936/status/2132860039589421082"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/Adam38363368936/status/2132860033197322737"
+  ],
+  "prompt": "45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。\n\n东方幻想手绘竞技动画，石白与朱砂撞色，浮空石板擂台下铺满弹性云垫。高个选手着赭色宽袖服，矮个选手着青色短外套、白护腕。双方以步法争夺立足点，先落入云垫的一方出局。中心长石板绕中轴翻转，外圈石板逐块脱落。\n\n0–3秒，青衣脚下一空，整块石板垂直坠落。他在下坠中蹬离石面，指尖险险攀上中心长板，落石在下方云垫里砸出圆坑。\n3–12秒，他翻身上板。赭衣抢占正中，连续两次横移封住他回到外圈的路线。青衣脚尖刚碰到外侧踏板，踏板便翻落，他只好折返。\n12–20秒，俯拍最后两块外板坠入云层。两个人挤在同一块长板两端。赭衣一踏，板头翘起。青衣脚下的白灰沿斜面滑向对方，他低头看见转轴。\n20–29秒，赭衣向前跨步，青衣被逼到边缘。青衣突然向外迈出一步，身体坠到板沿以下。赭衣来不及停，重量全压向一端。\n29–39秒，正侧面连续看清长板翻成竖墙。青衣靠惯性沿迎面翻起的石面连踏两步，跃过上沿。赭衣沿另一面滑进云垫。长板摆回水平，青衣屈膝稳稳接住落地。\n39–45秒，青衣伸臂保持平衡，脚下只差半寸。云垫里突然弹回一颗笑眯眯的脑袋，吓得他赶紧蹲下抱住石板。两人隔着板沿相视大笑。\n原创皮鼓与短笛，石板脱离声逐层远去，翻板时突出低沉轴响和两声很近的鞋底摩擦。",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/video-933835aedc94dbbf.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/poster-6b8afc072ad5a4b7.webp",
+    "format": "video/webm",
+    "videoBytes": 5797940,
+    "videoSha256": "933835aedc94dbbfbf95bdb0709ce0e1ba3c8531d2ab547cc8c334d86be4dde4",
+    "thumbnailBytes": 57468,
+    "thumbnailSha256": "6b8afc072ad5a4b709807a41b98fbeb92aeb34835ff2ce89df21c7c8e8a5008a",
+    "hasAudio": true
+  }
+}

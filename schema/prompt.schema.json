@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kling 4.5 Preview Prompt Entry",
+  "type": "object",
+  "required": [
+    "slug",
+    "title",
+    "description",
+    "category",
+    "workflowMode",
+    "mode",
+    "duration",
+    "aspectRatio",
+    "ingredients",
+    "source",
+    "outputStatus",
+    "promptVisibility",
+    "promptSourceUrls",
+    "modelEvidenceUrls",
+    "prompt",
+    "media",
+    "rightsStatus"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "category": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "string"
+    },
+    "aspectRatio": {
+      "type": "string"
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 40
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "liquid-memory-aqueducts-of-zaghouan",
+  "title": {
+    "en": "The Liquid Memory Aqueducts of Zaghouan",
+    "zh": "扎古万液态记忆古水道超现实视觉诗"
+  },
+  "description": {
+    "en": "45-second ultrawide surreal cyber-organic architectural film set along ancient aqueducts flowing with luminous liquid memory.",
+    "zh": "45 秒宽银幕超现实奇幻短片，古老的扎古万水道流淌着发光液态记忆，融合建筑史诗与有机炼金美学。"
+  },
+  "category": "fantasy",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "21:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@LinAiDreams",
+    "url": "https://x.com/LinAiDreams/status/2132813926173753416"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/LinAiDreams/status/2132813926173753416"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/LinAiDreams/status/2132813926173753416"
+  ],
+  "prompt": "title: The Liquid Memory Aqueducts of Zaghouan\n  style: Cinematic Surrealism, Cyber-Organic Alchemy, Unreal Engine 5 rendering style, 8k resolution, photorealistic, architectural scale\n  landscape: The monumental, ruined stone arches of the ancient Zaghouan Aqueduct stretching across a misty, twilight plain under a heavy, bruised-magenta and deep indigo sky.\n  subject: The ancient Roman aqueduct structure, where the crumbling limestone has organically fused with colossal, pulsing veins of translucent, glass-like amber and copper.\n  action: Instead of water, the broken channels are flowing with a heavy, viscous river of glowing, bioluminescent liquid-gold and cyan starlight that cascades over the fractured arches in slow-motion, splashing into the wild meadow below.\n  shimmer: The wet ancient stone and glass veins reflect a shifting nacreous glow of warm gold and electric cyan, while the pooling liquid on the ground creates a perfect, mirror-like surface exhibiting deep chromatic interference patterns.\n  lighting: Extreme high-contrast Tenebrism, where the deep, heavy shadows of the evening plain are fiercely pierced by the blinding, warm bioluminescence of the falling liquid-memory, acting as the sole light source.\n  effects: Heavy cinematic bloom on the glowing waterfalls; edge chromatic aberration; anamorphic lens flares stretching across the frame; visible film grain; sharp architectural focus with f/2.8 bokeh blurring the foreground wild grasses.\n  details: Microscopic clockwork gears and luminous geometric shapes floating within the falling liquid; a flawless biological-text signature reading FLOW woven directly into the splashing luminous foam from glowing luminescent DNA strands; a wide aspect ratio 21:9.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/poster-72764663c19fdb4b.webp",
+    "format": "video/webm",
+    "videoBytes": 4498080,
+    "videoSha256": "b5353c02620946c418fb05b85766faa7545ce064d118be85ba6f41157ef4336c",
+    "thumbnailBytes": 39684,
+    "thumbnailSha256": "72764663c19fdb4b83fba0f37568768e306c2536713f841c8f41acd8d0c011b5",
+    "hasAudio": true
+  }
+}

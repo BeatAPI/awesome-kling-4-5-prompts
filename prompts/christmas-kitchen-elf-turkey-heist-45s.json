@@ -1,0 +1,45 @@
+{
+  "slug": "christmas-kitchen-elf-turkey-heist-45s",
+  "title": {
+    "en": "Christmas Kitchen Elf Turkey Heist (45s)",
+    "zh": "圣诞厨房小精灵偷火鸡 45 秒竖屏喜剧"
+  },
+  "description": {
+    "en": "45-second vertical 9:16 photorealistic slapstick Christmas comedy in a fairy-lit kitchen using start and end frame anchoring.",
+    "zh": "45 秒 9:16 竖屏写实圣诞厨房喜剧：通过首尾帧锁定人物与温馨厨房，上演小精灵智偷火鸡大戏。"
+  },
+  "category": "comedy",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "9:16",
+  "ingredients": [
+    "Text prompt",
+    "Start & end frames"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@amynys",
+    "url": "https://x.com/amynys/status/2132876890645922000"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/amynys/status/2132876890645922000"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/amynys/status/2132876890645922000"
+  ],
+  "prompt": "45-second photorealistic slapstick Christmas comedy in a cozy home kitchen decorated with pine garland and warm fairy lights, vertical 9:16. Characters stay consistent throughout: Chef Will in a cranberry-red chef jacket, tartan apron and tall white toque with candy-cane band; a tiny 12-inch elf with a salt-and-pepper beard, red-and-green jester hat with gold jingle bells, green tunic, striped tights and curly-toed shoes.\n\n0-6s: Will proudly sets the steaming roast turkey platter on the counter, does a big theatrical chef's kiss, admires his work, then turns his back to the counter to grab a sprig of rosemary from the stove, humming and doing a little happy shimmy.\n\n6-13s: Behind the glass cookie jar, the tiny elf slowly peeks out, eyes widening at the turkey. He tiptoes across the counter in exaggerated cartoon sneaking steps, freezing mid-step every time Will moves, hat bells jingling. He glances left and right, rubs his hands together, then wraps both arms around the giant turkey leg and heaves it up, wobbling and staggering under its weight.\n\n13-18s: Will spins back around holding the rosemary and freezes at the empty platter: jaw drops, eyes bulge, the rosemary falls from his hand. He does a double take at the camera.\n\n18-25s: The elf scurries away along the countertop hugging the turkey leg, a glazed carrot tumbling behind him, slips around the fruit bowl, ducks under a tea towel, and disappears toward the far corner of the kitchen.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-elf-turkey-heist-45s/video-b88b9fb48a8b9db7.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-elf-turkey-heist-45s/poster-ca617c8a27e35f48.webp",
+    "format": "video/webm",
+    "videoBytes": 4025254,
+    "videoSha256": "b88b9fb48a8b9db7974b6ab4f72dcaac45d789623f195b18dfda533872653264",
+    "thumbnailBytes": 33924,
+    "thumbnailSha256": "ca617c8a27e35f487f16bf0be85812df06d34fc38819b62a3f4d1951e6930b8f",
+    "hasAudio": true
+  }
+}

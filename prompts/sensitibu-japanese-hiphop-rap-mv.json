@@ -1,0 +1,45 @@
+{
+  "slug": "sensitibu-japanese-hiphop-rap-mv",
+  "title": {
+    "en": "Sensitibu — 45s Japanese Hip-Hop Rap MV",
+    "zh": "日语校园说唱组合 45 秒 Hip-Hop MV"
+  },
+  "description": {
+    "en": "45-second energetic Japanese hip-hop music video featuring a male MC, female MC, and DJ trading verses, dance moves, and turntable scratches.",
+    "zh": "45 秒高能日语说唱音乐录影带，男女 MC 轮番饶舌对唱、利落齐舞与 DJ 搓碟原生音频同步生成。"
+  },
+  "category": "music-video",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@eggkyunio",
+    "url": "https://x.com/eggkyunio/status/2132853744656437501"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/eggkyunio/status/2132853747533627607"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/eggkyunio/status/2132853744656437501"
+  ],
+  "prompt": "あなたは世界で活躍するプロの映画監督兼MV監督です。『センシティ部』という部活動のラップグループによる、45秒間のヒップホップミュージックビデオを制作してください。メンバーは男性MC、女性MC、恰幅のいいDJの3人です。男性と女性のラップの掛け合い、エネルギッシュなヒップホップパフォーマンス、キレのあるダンス、DJの華麗なスクラッチパフォーマンスを、迫力のある映像で描いてください。\nダイナミックなカメラワーク、大胆なアングル、リズミカルなカット切り替えを駆使し、疾走感とグルーブ感にあふれた映像に仕上げてください。具体的な演出、カット構成、振り付け、カメラワークは、プロのMV監督であるあなたの創造性に委ねます。開始フレームのキャラクターの容姿と衣装は維持してください。",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/poster-73a0c94480c16181.webp",
+    "format": "video/webm",
+    "videoBytes": 5786775,
+    "videoSha256": "b39ad6e9d3c9d25cf7b1e58b90e90d60eb0cdb8ec5c096b86ccb4cd71a8da87c",
+    "thumbnailBytes": 48418,
+    "thumbnailSha256": "73a0c94480c16181285a1246c0d833721178a00b74e19ab0de7d8a43ed801153",
+    "hasAudio": true
+  }
+}

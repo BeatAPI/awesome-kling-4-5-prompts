@@ -1,0 +1,45 @@
+{
+  "slug": "crimson-thunder-theatrical-anime-fight",
+  "title": {
+    "en": "Crimson Thunder — 2D Anime Fight",
+    "zh": "《猩红雷霆》剧场版 2D 动作打斗"
+  },
+  "description": {
+    "en": "45-second theatrical Japanese 2D sakuga anime fight sequence with crisp linework, impact frames, and rapid choreography.",
+    "zh": "45 秒日本剧场版水准 2D 手绘作画打斗，凌厉线条、冲击帧与高速动作编排一气呵成。"
+  },
+  "category": "cinematic-action",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@Artedeingenio",
+    "url": "https://x.com/Artedeingenio/status/2132758545770680358"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/Artedeingenio/status/2132758548606078996"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/Artedeingenio/status/2132758545770680358"
+  ],
+  "prompt": "TITLE: CRIMSON THUNDER\n\nDURATION: 45 seconds\nASPECT RATIO: 16:9\n\nPremium hand-drawn Japanese 2D action anime, theatrical animation quality, exceptional sakuga, intricate character designs, sharp expressive linework, dramatic cel shading, hand-painted environments and spectacular elemental effects.\n\nTwo warriors confront each other on the rooftop of an ancient Japanese fortress during a violent thunderstorm.\n\nThe first warrior is a young swordsman with messy black hair, a torn black kimono with crimson details and a katana surrounded by red lightning.\n\nHis opponent is a tall silver-haired female warrior wearing elegant white and indigo battle armor, wielding a long sword charged with blue electricity.\n\n0–7 SECONDS:\nExtreme close-ups of their eyes, rain dripping from their faces, fingers tightening around sword handles. The camera travels rapidly between them at ground level. Lightning illuminates the fortress. Both warriors suddenly disappear from their positions.\n\n7–17 SECONDS:\nExplosive high-speed sword combat across the rooftop. Rapid parries, spinning attacks, precise evasions and powerful counterattacks. Red and blue electrical trails follow every blade movement. Roof tiles explode into the air. Dynamic tracking shots, dramatic foreshortening, aggressive perspective changes and hand-drawn speed lines.\n\n17–27 SECONDS:\nThe female warrior launches her opponent into the air. He rotates backward, lands against a vertical tower wall and immediately pushes himself forward. Both collide above the fortress courtyard. The camera performs a spectacular orbit around their intersecting blades. Brief slow motion reveals individual raindrops suspended around them.\n\n27–38 SECONDS:\nBoth warriors unleash their elemental techniques. Crimson lightning forms a gigantic serpentine energy silhouette around the male warrior, while blue electricity expands into enormous luminous wings behind the female warrior. They accelerate toward each other, tearing through the rain. Abstract black-and-white impact frames, explosive color inversion and enormous concentric shockwaves.\n\n38–45 SECONDS:\nTheir swords collide in a devastating final impact. A gigantic electrical explosion illuminates the entire mountain landscape. Silence follows. The camera slowly approaches the two warriors standing back to back on the damaged rooftop, their swords lowered, electricity fading from their blades.\n\nVISUAL DIRECTION:\nAuthentic hand-drawn 2D anime throughout. Fluid full-body animation, expressive poses, spectacular sakuga choreography, detailed atmospheric backgrounds, strong silhouettes, cinematic composition, animated debris, smear frames and carefully timed impact frames.\n\nMaintain exact character designs, costumes, weapons and elemental colors throughout.\n\nOnly two characters. No dialogue, subtitles, logos or text. No photorealism, no 3D CGI appearance, no video game aesthetic.\n\nAUDIO:\nThunder, heavy rain, metallic sword clashes, electrical discharges, powerful cinematic Japanese percussion and orchestral action music synchronized with the choreography.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/poster-cc23acb92974b767.webp",
+    "format": "video/webm",
+    "videoBytes": 5470816,
+    "videoSha256": "309e9b1bc67b92a58327657a89923862287c6463b9f9b87e3328a3056220046a",
+    "thumbnailBytes": 60692,
+    "thumbnailSha256": "cc23acb92974b7673240fedcde4cb0e32b0aac962d6e71da1d460e4723f7561d",
+    "hasAudio": true
+  }
+}

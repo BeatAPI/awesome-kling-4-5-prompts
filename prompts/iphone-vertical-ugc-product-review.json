@@ -1,0 +1,45 @@
+{
+  "slug": "iphone-vertical-ugc-product-review",
+  "title": {
+    "en": "Vertical iPhone UGC Product Review Ad",
+    "zh": "iPhone 竖屏一镜到底 UGC 产品评测广告"
+  },
+  "description": {
+    "en": "15-second photorealistic vertical iPhone UGC product review commercial filmed in one continuous handheld take with natural speech.",
+    "zh": "15 秒写实竖屏 iPhone 手持一镜到底 UGC 产品带货口播广告，人物形象稳定、口型与自然语调贴合。"
+  },
+  "category": "brand-film",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "15s",
+  "aspectRatio": "3:2",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@heyitskevinai",
+    "url": "https://x.com/heyitskevinai/status/2132504916359102539"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/heyitskevinai/status/2132504916359102539"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/heyitskevinai/status/2132504916359102539"
+  ],
+  "prompt": "Create a 15-second photorealistic UGC product review video, filmed vertically on an iPhone in a single continuous shot.\n\nREFERENCES:\nUse Image 1 as the exact character reference. Preserve the person's facial identity, hairstyle, body proportions, clothing and accessories.\n\nUse Image 2 as the exact product reference. Preserve its shape, color, material, proportions, packaging, branding and every visible design detail.\n\nSCENE:\nA naturally lit, cozy walk-in closet with wooden shelves, hanging clothes and everyday personal belongings. Authentic lifestyle influencer aesthetic, soft daylight, realistic smartphone camera quality.\n\nCAMERA:\nFixed front-facing smartphone camera at eye level, medium waist-up framing. The creator faces the camera directly, holding the product prominently in one hand. Natural perspective, realistic autofocus and subtle exposure changes.\n\nPERFORMANCE & TIMELINE:\n\n0–3s — Hook\nThe creator immediately starts speaking to the camera with an engaging, pleasantly surprised expression. Hold the product close to the camera while naturally gesturing with the free hand.\n\n3–7s — Personal Experience\nPull the product slightly back toward the body. Maintain direct eye contact, expressive eyebrows, subtle head movements and natural conversational hand gestures. Communicate genuine enthusiasm, as if recommending something to a close friend.\n\n7–11s — Product Demonstration\nBring the product closer to the camera for a detailed view. Slowly rotate it, point to its distinctive features and demonstrate how it works. Synchronize each gesture naturally with the spoken dialogue.\n\n11–13s — Recommendation\nBring the product back to chest level. Finish the recommendation with a confident, friendly expression and a subtle smile.\n\n13–15s — Natural Ending\nNaturally interact with or use the product according to its intended purpose. React with a satisfied expression, briefly glance away and finish with a genuine smile.\n\nDIALOGUE:\n\"[INSERT YOUR SPOKEN SCRIPT HERE]\"\n\nAUDIO:\nNatural conversational speech with an engaging, authentic influencer voice. Match the language of the provided script. Deliver the dialogue with realistic pacing, emotional variation, subtle pauses and accurate lip synchronization.\n\nFinish speaking before the final product interaction. Include subtle environmental ambience and realistic product interaction sounds.\n\nSTYLE:\nAuthentic TikTok-style UGC content. Spontaneous, relatable and casually filmed. Natural skin texture, realistic hair movement, believable facial expressions and physically accurate hand-to-product interactions.\n\nCONSISTENCY:\nKeep the character and product identical to their reference images throughout the entire video, including close-ups. Adapt all product interactions to the actual product shown in Image 2.\n\nNo cuts, camera transitions, background music, subtitles, overlays, watermarks, beauty filters, exaggerated acting, identity drift or product deformation.\n\nOUTPUT:\n15 seconds, 3:4 aspect ratio, 720p.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/iphone-vertical-ugc-product-review/video-1b079522ea0e04ec.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/iphone-vertical-ugc-product-review/poster-7d2f29834ca8e071.webp",
+    "format": "video/webm",
+    "videoBytes": 1795938,
+    "videoSha256": "1b079522ea0e04ec75d528496b1bec303b0818e9cbc9e79582f92c9de3897aa1",
+    "thumbnailBytes": 90842,
+    "thumbnailSha256": "7d2f29834ca8e0718766c1bec563116d91b46556a6f62fe9a6a10a6b09bbcef1",
+    "hasAudio": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "splashed-color-ink-martial-arts-45s",
+  "title": {
+    "en": "Splashed-Color Oriental Ink Martial Arts",
+    "zh": "东方水墨泼彩 45 秒连续武打动画"
+  },
+  "description": {
+    "en": "45-second continuous martial arts animation fusing traditional Chinese ink wash with vibrant splashed watercolor bursts from a single frame.",
+    "zh": "45 秒东方水墨泼彩连续武打动画，单张首帧锁定人物五官铠甲，动作随彩墨飞溅迸发出极强张力。"
+  },
+  "category": "cinematic-action",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@samdychan",
+    "url": "https://x.com/samdychan/status/2133001613572964843"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/samdychan/status/2133002010723246380"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/samdychan/status/2133001613572964843"
+  ],
+  "prompt": "【视频规格与全局视觉风格】\n\n45秒连续武打动画，16:9横屏，电影级东方水墨泼彩美学，超高精度手绘动画，极致流畅的武打动作，充满想象力的动态色彩表现。\n\n严格以参考图片作为视频第一帧和全片唯一视觉风格基准，完整继承原图人物五官、发型、服装、盔甲结构、身体比例、笔触质感、色彩关系、光影层次与构图气质。\n\n东方写实人物绘画与中国传统水墨、现代水彩、重彩厚涂、抽象表现主义泼彩艺术相融合。温暖米白色宣纸底纹，细腻可见的纸张纤维，浓淡干湿变化丰富的墨迹，毛笔飞白、湿润晕染、水彩渗透、颜料堆积与半透明色层相互交织。人物面部精致写实，发丝具有水墨笔触的灵动感，盔甲兼具金属结构与手绘水彩质感。\n\n整个世界仿佛一幅正在被两位武者共同创作的巨幅东方泼彩画卷。每一次挥拳、转身、踢腿、格挡、碰撞、踏步，都在天地之间留下具有生命力的彩色笔触。随着战斗推进，原本素雅的水墨世界被逐渐染成绚丽多彩的重彩山河。\n\n画面极具色彩冲击力，颜色鲜艳、通透、明亮、浓郁，冷暖色相互碰撞，始终保留黑白人物轮廓与宣纸留白。每一帧都具有艺术画作般的构图和美感。",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/poster-91239fffc67ea544.webp",
+    "format": "video/webm",
+    "videoBytes": 5017665,
+    "videoSha256": "8cdaa88ed70b92f3ebd1c0abb5fe0df9d5b6aa6a69beaedabda62f82bd15a486",
+    "thumbnailBytes": 32046,
+    "thumbnailSha256": "91239fffc67ea5443d28c7c9d9281375b111f70227fd532a820fb70329c26d49",
+    "hasAudio": true
+  }
+}

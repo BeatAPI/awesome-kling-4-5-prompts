@@ -1,0 +1,54 @@
+name: Submit a Kling 4.5 Preview prompt
+description: Propose a pure Kling 4.5 Preview Prompt–Video pair with complete original creator attribution.
+title: "[Prompt] "
+labels: ["prompt-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Prompt title
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Complete verbatim prompt
+      description: Paste the original author's exact prompt (timeline, camera direction, dialogue/audio cues).
+    validations:
+      required: true
+  - type: input
+    id: output
+    attributes:
+      label: Public output video URL
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Original creator post URL
+      placeholder: https://x.com/handle/status/1234567890
+    validations:
+      required: true
+  - type: input
+    id: prompt_source
+    attributes:
+      label: Prompt source post or same-author reply URL
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Generation mode
+      options:
+        - Text to video
+        - Image to video (start frame)
+        - Image to video (start & end frames)
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Confirmation
+      options:
+        - label: This clip is generated purely with Kling 4.5 Preview (not Kling 4.0 / 3.0) and credits the original creator post.
+          required: true

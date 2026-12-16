@@ -1,0 +1,45 @@
+{
+  "slug": "the-painting-that-escaped",
+  "title": {
+    "en": "The Painting That Escaped",
+    "zh": "《逃出画框的油画》45 秒无声奇幻短片"
+  },
+  "description": {
+    "en": "45-second wordless fantasy short transitioning seamlessly from an oil painting on a gallery wall into living reality.",
+    "zh": "45 秒无对白奇幻短片：从画廊里的古典油画一步步走入真实世界，全程单次连贯生成。"
+  },
+  "category": "fantasy",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@openart_ai",
+    "url": "https://x.com/openart_ai/status/2132648498818638126"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/openart_ai/status/2132648500941017219"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/openart_ai/status/2132648498818638126"
+  ],
+  "prompt": "THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal pose for centuries finally gets to choose how she is seen. A dry comedy that ends with a candid human laugh.\n\nKeep the SAME adult woman's facial structure, dark hair in a low bun with loose curls, deep ultramarine gown, ivory cuffs and one scarlet ribbon tied at her wrist exactly as shown. The red ribbon moves with her and is the visual thread through each change in medium. One protagonist only. She travels consistently from screen left to right. Each new world has its own specific animation technique. Show her crossing a tangible picture frame each time. Maintain clear coherent movement with anticipation, weight and contact. No dissolves or generic swirling magic.\n\n0–4 seconds. Start on the exact framed oil portrait supplied. Within the first second her pupils dart right then left. She exhales, drops her stiff shoulders, rolls her neck and gives a tiny exasperated eye roll. Old paint and fine varnish cracks travel with her expressions. The painted landscape stays still.\n\n4–9 seconds. Insert on her ribboned hand. She reaches OUT over the real gold frame. Her hand casts a shadow across the carving. Side angle as she leans out, grabs the upright gold frame immediately to her right and pulls herself across the narrow gap into the neighboring landscape. The scarlet ribbon trails last. Wide view of two paintings hanging close on one wall, the first portrait now an empty painted background.\n\n9–16 seconds. Cut inside the second canvas to a sunlit impressionist riverside meadow, honey light, lilac shadows, thick luminous broken brushstrokes on moving grass. She lands with bent knees and catches her balance. Lateral tracking shot as she gathers her skirt and runs to the right. With each footfall daubs of colored paint spray like pollen. She laughs silently at the sensation of wind in her hair. Her wrist ribbon whips across lens.\n\n16–23 seconds. Match cut on the ribbon as she vaults over a gold frame into a cubist city. Strong flat planes of ochre, cobalt, charcoal and folded newsprint textures with no lettering. Her figure becomes a carefully designed moving cubist collage, angular fragments articulating together as ONE readable woman. Profile tracking shot. A staircase folds upright like an accordion beneath her running feet. She jumps from the final step through a rectangular opening.\n\n23–30 seconds. Hard cut to a surreal oil-painted sea. She lands lightly on the black and white tiles of a tiny floating gallery floor. A huge empty gilded frame stands alone on the water like a door, framing a bright modern street photograph. Wide still shot with enormous clouds and flat cobalt horizon. A breeze carries her red ribbon ends toward the photograph. Cut close. She hesitates, then reaches out with the ribbon hand.\n\n30–36 seconds. Macro side view. As her hand passes through the photographic plane, a precise moving boundary turns canvas weave and dried blue pigment into natural human skin, woven cotton and real scarlet silk, following the fingers up the arm. Camera follows as she steps through. The transition completes on her face. Cut to full photoreal live action, natural daylight, real fabric weight, pores and stray hairs. No remaining illustration in the world or on her body.\n\n36–41 seconds. Handheld 50mm live action on a bustling modern street in late afternoon. Same woman in the blue period dress. She sees a street photographer's camera at the edge of frame. Instinctively she straightens and folds her hands exactly like her original formal portrait. Hold a beat. Her eyes flick down at her posed hands. A dawning, amused realization.\n\n41–45 seconds. She deliberately drops the pose, spins away and breaks into a spontaneous, completely unguarded laugh looking back over her shoulder. Her ribbon arcs across the sunlight. One shutter click freezes this candid photograph at 44 seconds. Hold her laughing face until the end. No end titles.\n\nAudio: subtle gallery footfalls, cloth and creaking wood, breeze in grass, crisp paper folds, distant ocean, real street ambience and a single camera click. No speech, narration, lyrics or music. No printed text, lettering, speech bubbles, captions, logos, watermarks or split screens.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/poster-5935f9ef1cf0e088.webp",
+    "format": "video/webm",
+    "videoBytes": 5244313,
+    "videoSha256": "71b7a611a1c4c9b96524c6ddae061249f9b5a4b2112df5dba1d56cb10d536d20",
+    "thumbnailBytes": 61960,
+    "thumbnailSha256": "5935f9ef1cf0e0880eb76bd7066eec24a8062c0226865922d36edd7cfbec7354",
+    "hasAudio": true
+  }
+}

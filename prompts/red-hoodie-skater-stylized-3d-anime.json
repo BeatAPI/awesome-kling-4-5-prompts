@@ -1,0 +1,44 @@
+{
+  "slug": "red-hoodie-skater-stylized-3d-anime",
+  "title": {
+    "en": "Red Hoodie Skater — Stylized 3D Anime",
+    "zh": "红卫衣耳机滑板少年 3D 风格化动画"
+  },
+  "description": {
+    "en": "45-second stylized 3D anime sequence following a dark-haired boy in a vibrant red hoodie and headphones carving through the city.",
+    "zh": "45 秒风格化 3D 动漫长片片段：穿亮红连帽衫与耳机的滑板少年在都市街道穿梭跃动，光影色彩明艳。"
+  },
+  "category": "animation",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol/status/2132907645254426916"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/Goodmanprotocol/status/2132907645254426916"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/Goodmanprotocol/status/2132907645254426916"
+  ],
+  "prompt": "Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.\n\nSCENE & ACTION:\n\n0–8 seconds: The boy stands on his skateboard on a lively urban street during golden hour. He puts on his headphones, adjusts his hoodie, pushes off, and accelerates smoothly down the street.\n\n8–17 seconds: He confidently weaves through the street, passing graffiti-covered brick buildings, street art, parked cars, and pedestrians. His hoodie moves naturally with the wind as the camera follows him from behind and then transitions to a dynamic side-tracking shot.\n\n17–28 seconds: He approaches a staircase with a long metal handrail. He crouches, gains speed, and launches into the air, landing perfectly on the railing and performing an impressive extended skateboard grind. Sparks subtly fly as the board makes contact with the metal.\n\n28–37 seconds: He reaches the end of the railing, launches into a stylish aerial trick, performs a smooth mid-air board rotation, and lands perfectly on the pavement. Capture the landing in dramatic slow motion.\n\n37–45 seconds: He continues riding toward the sunset, passing colourful graffiti walls. The camera pulls back to reveal a beautiful city skyline glowing in golden light. He briefly looks toward the camera with a confident smile before skating into the distance.\n\nVISUAL STYLE: Beautiful stylized 3D anime, expressive character animation, detailed urban environments, vibrant colours, cinematic golden-hour lighting, realistic skateboard physics, smooth camera tracking, dynamic angles, fluid movement, and stunning environmental detail.\n\nCONTINUITY: Maintain the same character design, red hoodie, headphones, skateboard, and environment throughout. Natural body movement, accurate skateboard contact, no character morphing or duplicated limbs.\n\nAUDIO: Energetic upbeat hip-hop music, realistic skateboard wheels, pavement sounds, railing grind, and subtle city ambience.\n\nFINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels like a scene from a premium animated movie.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/video-8197b24d93937771.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp",
+    "format": "video/webm",
+    "videoBytes": 4938813,
+    "videoSha256": "8197b24d93937771b998ccf3d01b4e5e8dcae987506d6c5293b18975181e7687",
+    "thumbnailBytes": 68704,
+    "thumbnailSha256": "0633cbc24b587cd090028e0fa0d8fc2ef052c4b5fc517a94f81c77e5c7c35053",
+    "hasAudio": true
+  }
+}

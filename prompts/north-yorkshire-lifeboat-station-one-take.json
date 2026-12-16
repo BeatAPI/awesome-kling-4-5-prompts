@@ -1,0 +1,44 @@
+{
+  "slug": "north-yorkshire-lifeboat-station-one-take",
+  "title": {
+    "en": "North Yorkshire Lifeboat Station One-Take",
+    "zh": "北约克郡暴风夜救生站 45 秒一镜到底"
+  },
+  "description": {
+    "en": "45-second unbroken handheld continuous shot following a rescue crew launching into a winter gale on the North Yorkshire coast.",
+    "zh": "45 秒零切镜手持一镜到底：跟随北约克郡冬季暴风夜的救生船队从室内冲向惊涛骇浪。"
+  },
+  "category": "cinematic-story",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@HBCoop_",
+    "url": "https://x.com/HBCoop_/status/2132219829042258103"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/HBCoop_/status/2132219841314787612"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/HBCoop_/status/2132219829042258103"
+  ],
+  "prompt": "INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the whole way, at chest height on a 28mm lens, never more than three meters from the nearest person.\n\nBEFORE: Inside the boathouse under hard white strip lights. An orange all-weather lifeboat sits on its carriage at the top of a steep wet slipway, its bow facing a pair of tall closed doors. No lettering or logos anywhere. Yellow waterproof jackets and helmets hang on pegs along the wall.\n\n0-6s: The side door bangs open and four crew run in out of the rain, two men and two women of mixed ages, in jeans and hoodies, soaked. A pager on one belt is still beeping. One of them says, once: \"Go.\"\n6-14s: They pull on the yellow jackets and lifejackets at the pegs, fast and practiced: zips up, buckles clipped, helmets on, chin straps fastened. The camera stays among them and their hands fill the frame.\n14-20s: The coxswain, a woman in her fifties with a gray plait, climbs the ladder into the wheelhouse and the others follow. The tall doors start to rise, and wind and rain blow straight in across the floor. Beyond the doors: black sea, white breaking waves, the end of the slipway.\n20-28s: The camera climbs aboard behind the last crew member and stays on the open deck behind the wheelhouse. A loud clang as the carriage releases, and the boat slides down the slipway, gathering speed, the boathouse lights falling away behind.\n28-36s: The bow hits the water and drives into the first wave. A wall of white water rises over the bow and crashes down across the deck and over the camera. Water streams off the lens.\n36-42s: The boat climbs the next wave, engines roaring. The coxswain at the wheel, her face lit green by the instruments, jaw set, shouts once over her shoulder: \"Hold on!\"\n42-45s: A searchlight on the wheelhouse roof snaps on and sweeps across the black water ahead, its beam full of driving rain.\n\nAFTER: The lifeboat climbing a black sea, the searchlight cutting through the rain, the crew braced on deck, the boathouse a small square of light far behind.\n\nEXPOSURE: Inside, exposed for the faces under the strip lights. Outside, exposed for the white water and the yellow jackets. The black sea stays black with detail in the wave faces. Only the searchlight itself and its reflections may burn out.\n\nPhysics: one boat. Every zip, buckle and strap closes the way it does in life. The water that comes over the bow runs off the deck and back to the sea, never upward. The doors rise straight up. Outside, every face and every head of hair is wet.\n\nSound: rain on the roof, the pager, boots on concrete, zips and buckles, the door motor, the wind, the carriage clang and the rush down the slipway, the engines, the crash of the wave, the two spoken lines once each. No music. No subtitles.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp",
+    "format": "video/webm",
+    "videoBytes": 7170092,
+    "videoSha256": "0af877253629b8e9fba8169e3e7cb3991f435f4c80241c1075eec34831b49e07",
+    "thumbnailBytes": 54950,
+    "thumbnailSha256": "c702ad429f41c9f3032a81bf249172c145eaadd0b603c7206f7e1afe90c930e3",
+    "hasAudio": true
+  }
+}

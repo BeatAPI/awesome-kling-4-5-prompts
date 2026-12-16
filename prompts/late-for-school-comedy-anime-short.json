@@ -1,0 +1,44 @@
+{
+  "slug": "late-for-school-comedy-anime-short",
+  "title": {
+    "en": "Late for School — Comedy Anime Short",
+    "zh": "《上学迟到》45 秒日系校园喜剧动画"
+  },
+  "description": {
+    "en": "45-second hand-drawn Japanese comedy anime sprint to school with vibrant colors, expressive slapstick timing, and pure text-to-video generation.",
+    "zh": "45 秒纯文生视频日系校园喜剧动画，明快色彩与夸张肢体喜剧节奏全程高能。"
+  },
+  "category": "comedy",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@forcemis",
+    "url": "https://x.com/forcemis/status/2132706691263369601"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/forcemis/status/2132730615741178192"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/forcemis/status/2132706691263369601"
+  ],
+  "prompt": "LATE FOR SCHOOL — COMEDY ANIME SHORT\n\n**Duration:** 45 seconds  \n**Aspect Ratio:** 16:9  \n**Visual Style:** Premium hand-drawn 2D Japanese comedy anime, vibrant colors, expressive character animation, fluid sakuga, cinematic backgrounds.\n\nMAIN CHARACTER\n\nA teenage Japanese schoolboy with messy dark brown hair, wearing a white school shirt, navy trousers, a loose necktie, white school socks, and black school shoes. He is energetic, clumsy, and extremely expressive.\n\nMaintain exactly the same character design, face, hairstyle, clothing, and body proportions throughout the entire animation.\n\nSCENE 1   THE HORRIBLE MORNING (0–10s)\n\nA peaceful morning in a Japanese bedroom. An alarm clock rings loudly. The boy is sleeping comfortably.\n\nSuddenly, he wakes up, looks at the clock, and realizes he is terribly late for school.\n\nHis eyes bulge, his jaw drops, and the background suddenly turns bright red with dramatic radial speed lines. An exaggerated impact frame emphasizes his shocked reaction.\n\nHe jumps out of bed, gets tangled in his blanket, and falls onto the floor. Add a brief comedic freeze frame and a cartoon dust cloud.\n\n### SCENE 2 — TOTAL CHAOS (10–20s)\n\nHe frantically puts on his school uniform, accidentally wears his shirt backwards, then notices his mistake. His face transforms into an exaggerated anime expression of horror.\n\nHe struggles with his necktie, grabs his backpack, and rushes downstairs.\n\nHe tries to put on his shoes in a hurry, nearly loses his balance, catches himself, and rushes through the front door.\n\nSCENE 3 — THE CRAZY RUN (20–35s)\n\nHe sprints through a Japanese neighborhood at full speed. His backpack bounces wildly, his necktie flaps behind him, and sweat flies dramatically from his face.\n\nWhile running, one of his black school shoes suddenly slips off his RIGHT foot and flies backward. He doesn't notice and continues running at full speed.\n\nHis RIGHT foot is now wearing only a white school sock, while his LEFT foot still wears its original black school shoe.\n\nHe narrowly avoids a bicycle, jumps over a small obstacle, and briefly slips on the pavement. His legs spin comically before he regains balance and accelerates again.\n\nUse dynamic hand-drawn sakuga animation, extreme perspective, speed lines, smear frames, exaggerated running poses, and funny reaction close-ups.\n\nSCENE 4 — THE WORST ENDING (35–45s)\n\nHe finally reaches the school gate and slides dramatically to a stop. A huge cartoon dust cloud appears behind him.\n\nHe celebrates triumphantly, raising both arms with a huge relieved smile.\n\nSuddenly, a strict teacher appears directly in front of him.\n\nThe music abruptly stops.\n\nThe boy freezes. The teacher silently points down at his feet.\n\nCut to a clear close-up of both feet:\n- LEFT FOOT: Wearing exactly ONE black school shoe.\n- RIGHT FOOT: Wearing exactly ONE white school sock, with NO shoe.\n\nThe boy slowly looks down. His eyes shrink into tiny dots. A giant cartoon sweat drop appears beside his face.\n\nCut to an extreme close-up of his embarrassed expression. He awkwardly smiles at the teacher.\n\nA brief comedic silence.\n\nCut to black.\n\n COMEDY EFFECTS & ANIMATION\n\nUse expressive Japanese anime comedy effects selectively, synchronized with the character's actions and reactions:\n\n- **Speed lines:** Exaggerated radial and directional lines during frantic running.\n- **Impact frames:** Brief high-contrast frames during falls, collisions, and shocked reactions.\n- **Smear frames:** Hand-drawn distorted poses during rapid movement.\n- **Squash and stretch:** Exaggerated body deformation during falls, jumps, and sudden stops.\n- **Chibi reactions:** Brief miniature character transformations during embarrassment and panic.\n- **Sweat drops:** Oversized cartoon sweat drops during nervous reactions.\n- **Comic backgrounds:** Dramatic red backgrounds, darkened backgrounds, radial bursts, and vibrating visual accents.\n- **Exaggerated expressions:** Bulging eyes, tiny pupils, trembling mouths, and sudden facial transformations.\n- **Comedic pauses:** Brief freezes and deadpan silence before punchlines.\n- **Dust clouds:** Cartoon dust bursts during falls and sudden stops.\n\n AUDIO & SOUND EFFECTS\n\nEnergetic playful anime comedy soundtrack with exaggerated sound effects.\n\nInclude alarm ringing, record scratches, cartoon boings, spring bounces, impact thumps, rapid footsteps, whooshes, sliding sounds, comedic drum hits, and sudden musical silence before the final punchline.\n\n VISUAL QUALITY & CONSISTENCY\n\nPremium theatrical hand-drawn 2D Japanese anime, fluid animation, expressive full-body acting, natural body mechanics, detailed Japanese backgrounds, beautiful morning lighting, dynamic cinematography, and excellent comedic timing.\n\nKeep all comedy effects synchronized with the actual action. Effects should enhance the humor without overwhelming the animation.\n\nFOOTWEAR CONTINUITY — IMPORTANT:\n- The character has exactly two feet.\n- His LEFT foot wears exactly one black school shoe.\n- His RIGHT foot wears exactly one white school sock after losing its shoe.\n- The lost shoe remains behind on the running route.\n- Preserve this exact footwear arrangement during the final scene and close-up.\n- Never generate a second shoe, mismatched shoes, extra footwear, duplicated feet, or changing footwear.\n\nNo random actions, no teleportation, no character redesign, no distorted anatomy, no disconnected scene transitions, no subtitles, no watermark.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/video-a978219a909069b7.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/poster-68440423c27603f7.webp",
+    "format": "video/webm",
+    "videoBytes": 7352206,
+    "videoSha256": "a978219a909069b791272ef22f6a55314f7c070ea2ec4634e67f54b83effd863",
+    "thumbnailBytes": 47988,
+    "thumbnailSha256": "68440423c27603f7f518804216426d89762cb6a81db313e7956a84dc39dbd3a3",
+    "hasAudio": true
+  }
+}

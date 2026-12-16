@@ -1,0 +1,44 @@
+{
+  "slug": "snowy-old-town-christmas-delivery",
+  "title": {
+    "en": "The Christmas Delivery — Blue Hour One-Take",
+    "zh": "蓝调雪夜老城圣诞速递 45 秒连续镜头"
+  },
+  "description": {
+    "en": "45-second pure text-to-video continuous shot through a snowy old-town street at blue hour building toward a warm Christmas reveal.",
+    "zh": "45 秒纯文生视频电影感连续长镜头：漫步蓝调时刻飘雪老城街巷，最终汇聚于温暖的圣诞派送瞬间。"
+  },
+  "category": "cinematic-story",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@minchoi",
+    "url": "https://x.com/minchoi/status/2132517565880492430"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/minchoi/status/2132517565880492430"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/minchoi/status/2132517565880492430"
+  ],
+  "prompt": "LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur.\nREFERENCES: none, text only.\nSETUP: Snowy old-town street at blue hour, shop windows glowing warm from the right, light snow falling. An adult woman, the Courier, in a red wool scarf and navy coat rides a black bicycle toward camera. A gift in plain brown paper with a red ribbon sits in the front basket. Single unbroken shot, no cuts.\nTAKE:\n0-6s: Close on the gift in the basket, snowflakes landing on the ribbon, the basket rattling over cobbles. Camera travels backward ahead of the bicycle at its speed.\n6-13s: Camera rises and eases back to a waist-up frame of the Courier. She breathes fog, glances down at the gift, and smiles. Shop light slides across her face from right to left.\n13-21s: She leans and turns right into a narrow lane strung with warm bulbs. Camera swings around her left shoulder and falls in behind her at her speed. Her tire leaves a dark line in fresh snow.\n21-29s: She stands on the pedals and crests a small arched stone bridge. Camera lifts above and behind her head, showing the lane ahead and a frozen canal below.\n29-37s: She coasts down and squeezes the brakes. The rear wheel slides a hand's width, then she plants her left boot beside a green wooden door. Camera glides to her right side and stops in a profile frame of Courier and door.\n37-45s: She lifts the gift from the basket and knocks twice. The door opens inward and warm light spills across her face and the snow. She holds the gift out with both hands and her smile widens. Camera pushes in slowly to a close-up of her face and the gift.\nDETAIL: wool fibers of the scarf holding melting snowflakes, breath fog catching the door light.\nSOUND: tire hiss on snow, basket rattle, chain tick, brake squeal, boot crunch, two knocks, a door latch, a soft laugh.\nEND FRAME: close-up, Courier at right of frame lit warm from the open door at left, gift with red ribbon held chest high at lower center, snow falling behind her in blue dusk.\nKEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landmarks, other faces, the person behind the door, real people or lookalikes.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp",
+    "format": "video/webm",
+    "videoBytes": 5369296,
+    "videoSha256": "ea9ed57788bf79ee1d0ee95901eb0deff1dc63f07a6609347a289a9ea43e6341",
+    "thumbnailBytes": 64696,
+    "thumbnailSha256": "94d85a31d98b1eb752b621f88d1c3f6d042896c5d674e2323f425315fdb7a558",
+    "hasAudio": true
+  }
+}

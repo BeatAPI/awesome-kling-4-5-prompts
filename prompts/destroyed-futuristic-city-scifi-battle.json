@@ -1,0 +1,44 @@
+{
+  "slug": "destroyed-futuristic-city-scifi-battle",
+  "title": {
+    "en": "Destroyed Futuristic City Sci-Fi Action",
+    "zh": "废墟未来都市科幻动作大战"
+  },
+  "description": {
+    "en": "45-second Hollywood-scale sci-fi action sequence through a burning futuristic metropolis with continuous camera movement.",
+    "zh": "45 秒好莱坞级科幻动作长镜，穿越燃烧废墟都市，展现复杂物理破坏与连贯运镜。"
+  },
+  "category": "cinematic-action",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol/status/2132544359795146935"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/Goodmanprotocol/status/2132544359795146935"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/Goodmanprotocol/status/2132544359795146935"
+  ],
+  "prompt": "Create a 45-second ultra-realistic Hollywood sci-fi action sequence set in a destroyed futuristic city. Cracked asphalt, burning vehicles, shattered glass, smoke, sparks, and falling debris create a dramatic battlefield atmosphere.\n\nCHARACTER: Use the adult Caucasian male from image1. Preserve 100% facial identity, hairstyle, and facial structure. His face is covered in dust and battle wounds. He wears a damaged brown high-neck shirt and dark trousers.\n\nARMOR: Advanced streamlined cobalt-blue mechanical armor with matte-black components, carbon-fiber textures, hydraulic joints, glowing blue circuits, and a circular chest reactor. The chest insignia must match image2 exactly. Maintain realistic adult male proportions.\n\nENEMIES: Aggressive grey-black hunting beasts with rough skin, metallic claws, and glowing eyes, attacking from multiple directions.\n\nACTION SEQUENCE:\n\n- 0–8s: The protagonist runs through the destroyed streets while beasts chase him. Blue armor modules fly toward him. Boots attach first, followed by leg armor. He jumps over an attacking beast.\n- 8–16s: Waist, hip, and abdominal armor assemble mechanically. He slides beneath a destroyed truck while avoiding enemy attacks.\n- 16–25s: Chest, back, and shoulder armor lock into position. He blocks a beast's claw attack, creating realistic metallic sparks. The chest reactor activates with glowing blue light.\n- 25–34s: Arm, elbow, forearm, and glove modules attach sequentially. Finally, the helmet seals around his head and the blue visor illuminates. The entire suit activates.\n- 34–41s: Several beasts charge. He blocks an attack, grabs one creature, and throws it into a burning vehicle, causing realistic destruction.\n- 41–45s: He delivers a powerful palm strike to another beast, sending it crashing onto the asphalt. He slides into a half-kneeling hero pose as flames rise behind him. Finish with a dramatic low-angle camera push toward his glowing helmet and chest reactor.\n\nVISUAL QUALITY: Photorealistic 4K, cinematic lighting, realistic physics, detailed mechanical movements, smooth camera transitions, natural motion blur, and Hollywood-level action choreography.\n\nSTRICT RULES: Exact facial identity from image1, exact insignia from image2, one protagonist only, progressive armor assembly, consistent armor design, no duplicated characters, no morphing, no magical effects, no subtitles.\n\nAUDIO: Epic sci-fi orchestral music, mechanical locking sounds, hydraulic movements, beast growls, metallic impacts, explosions, and realistic battle ambience.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/poster-134748b1967fb883.webp",
+    "format": "video/webm",
+    "videoBytes": 5898988,
+    "videoSha256": "69f96febc730f1085b30cbe04716a32066dc8ff58c8dffd81a9314e112c1e6d2",
+    "thumbnailBytes": 42582,
+    "thumbnailSha256": "134748b1967fb88328d3f6d683ae6761ad6877b82a79114b9b3f1bec32acc579",
+    "hasAudio": true
+  }
+}

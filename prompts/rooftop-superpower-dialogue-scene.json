@@ -1,0 +1,45 @@
+{
+  "slug": "rooftop-superpower-dialogue-scene",
+  "title": {
+    "en": "Rooftop Superpower Dialogue Scene",
+    "zh": "天台俯瞰城市的重情绪对白戏"
+  },
+  "description": {
+    "en": "33-second emotional dialogue scene overlooking a city skyline, testing Kling 4.5 Preview facial acting and vocal timing.",
+    "zh": "33 秒高张力对白戏：男子俯瞰城市倾诉渴望飞翔，红发女孩轻声安慰，展现细腻微表情与对话停顿。"
+  },
+  "category": "dialogue",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "33s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@jerrod_lew",
+    "url": "https://x.com/jerrod_lew/status/2131492523864683001"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/jerrod_lew/status/2131492544219693225"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/jerrod_lew/status/2131492523864683001"
+  ],
+  "prompt": "A heavy dialogue scene, the man looks out over the city and desperately calls out that he wants to get his super powers to fly. His friend, the red haired girl comforts him and says they will come when needed. The girl hovers up into the air and sees a large explosion in the city, she apologies and flies off. Epic action sequence, cutting every second to when she lands to see a group of enemies attacking a building.\nThe fight is desperate, she is losing, she sees s flash of blue energy as her friend appears from the sky and defeatrs the enemies.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/video-af0aa20ea95bc6b9.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/rooftop-superpower-dialogue-scene/poster-5fe1e5ac0fdaa528.webp",
+    "format": "video/webm",
+    "videoBytes": 4674663,
+    "videoSha256": "af0aa20ea95bc6b9c8e0b1bb4e1aefb4ba34ab2f193a9b01f92844e0a92d035c",
+    "thumbnailBytes": 47734,
+    "thumbnailSha256": "5fe1e5ac0fdaa528fc35690886fbdcf2c0b0627ec3c6a9fb25683e84dc3468cb",
+    "hasAudio": true
+  }
+}

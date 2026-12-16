@@ -1,0 +1,44 @@
+{
+  "slug": "omaha-beach-1944-giant-mechs",
+  "title": {
+    "en": "Omaha Beach 1944 — Alternate History Mechs",
+    "zh": "架空历史 1944 诺曼底海滩巨型蒸汽机甲"
+  },
+  "description": {
+    "en": "12-second alternate-history war spectacle where 1944 landing craft charge toward towering piston-legged mechanical walkers.",
+    "zh": "12 秒架空历史战争奇观：1944 年诺曼底登陆艇冲向烟囱轰鸣、活塞巨足迈进的钢铁巨型机甲。"
+  },
+  "category": "cinematic-action",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "12s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@Gdgtify",
+    "url": "https://x.com/Gdgtify/status/2132993106173657316"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/Gdgtify/status/2132993106173657316"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/Gdgtify/status/2132993106173657316"
+  ],
+  "prompt": "Omaha Beach, 1944, re-imagined. Allied soldiers charge from landing craft not towards bunkers, but towards colossal, walking German mechs with clanking piston legs and smokestacks belching soot. Hand-held 8mm camera effect, desaturated color.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/video-4966f6f2e54f4097.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/poster-bae1a0f0afccf6a1.webp",
+    "format": "video/webm",
+    "videoBytes": 997458,
+    "videoSha256": "4966f6f2e54f4097f325dee01789e28cd9e43f0596f7acacfecc51e12b2d9ff7",
+    "thumbnailBytes": 10136,
+    "thumbnailSha256": "bae1a0f0afccf6a19c1ebbaa2be7c2c85cb3870dde8e43ec07d144049f2e27b0",
+    "hasAudio": true
+  }
+}

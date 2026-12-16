@@ -1,0 +1,45 @@
+{
+  "slug": "gothic-bedroom-hand-and-book-monologue",
+  "title": {
+    "en": "Gothic Bedroom Hand & Book Monologue",
+    "zh": "哥特卧室断手跟随与读书独白"
+  },
+  "description": {
+    "en": "20-second atmospheric gothic suspense scene with tight prompt adherence as a mysterious hand trails a woman reading aloud.",
+    "zh": "20 秒哥特悬疑氛围短片，精准遵循每一步细微动作：神秘之手缓缓跟随并退回，女主翻书念出经典台词。"
+  },
+  "category": "horror",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "20s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@misslaidlaw",
+    "url": "https://x.com/misslaidlaw/status/2132597644942102734"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/misslaidlaw/status/2132601529723126144"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/misslaidlaw/status/2132597644942102734"
+  ],
+  "prompt": "She walks towards her bed. The hand slowly follows her before retreating to its resting place. She sits on the edge of the bed, picks up a book and opens it. She pauses briefly, gathering her thoughts before slowly reading a passage aloud.\n\n“Be yourself. Everyone else is taken.”\n\nShe falls silent, reflecting on the message. Suddenly, she recoils and throws the book off the bed as though it has bitten her.\n\n“What is the point of all of this?”\n\nShe looks around the room, her expression shifting as she comes to the unsettling realisation that the world she lives in isn't real.\n\nSensing her distress, the hand approaches and gently attempts to comfort her, but she pushes it away in frustration.\n\nSuddenly, a knock at the door breaks the silence. Startled, she turns sharply towards it, her body becoming still as she stares at the door.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/poster-65590bfe7112c9d5.webp",
+    "format": "video/webm",
+    "videoBytes": 805655,
+    "videoSha256": "49657a1171f3b17b87bf1e970cafa0b171ac74d4e88dd8aad58f68635c7f0682",
+    "thumbnailBytes": 28718,
+    "thumbnailSha256": "65590bfe7112c9d5c51b0599149bee4871c8b4b74940a5df5c087f9a824e40ca",
+    "hasAudio": true
+  }
+}

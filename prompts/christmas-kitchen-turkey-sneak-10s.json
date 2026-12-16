@@ -1,0 +1,45 @@
+{
+  "slug": "christmas-kitchen-turkey-sneak-10s",
+  "title": {
+    "en": "Christmas Kitchen Turkey Sneak (10s Beat)",
+    "zh": "圣诞厨房 10 秒分秒节奏喜剧测试"
+  },
+  "description": {
+    "en": "10-second vertical comedy beat test timed cleanly in 3-second blocks (0–3s, 3–6s, 6–10s) to verify character blocking before scaling to 45s.",
+    "zh": "10 秒竖屏精准时间轴喜剧测试（0-3s/3-6s/6-10s），展示用短时长先验调度节奏再扩展至 45 秒的实用工作流。"
+  },
+  "category": "comedy",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "10s",
+  "aspectRatio": "9:16",
+  "ingredients": [
+    "Text prompt",
+    "Start & end frames"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@amynys",
+    "url": "https://x.com/amynys/status/2132876884769743011"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/amynys/status/2132876884769743011"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/amynys/status/2132876884769743011"
+  ],
+  "prompt": "What happens in the video:\n\n0–3s: Will sets down the steaming turkey platter, does a chef's kiss and turns around to grab some rosemary.\n3–6s: Tiny DB sneaks out from behind the cookie jar with his bells jingling, tiptoes over and grabs the turkey leg, which is almost as big as he is.\n6–8s: Will spins back around to an empty plate, jaw on the floor.\n8–10s: DB runs off down the counter, grinning over his shoulder as a carrot falls behind him.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-turkey-sneak-10s/video-7e505765febeccf3.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-turkey-sneak-10s/poster-5d2c3e1492db1727.webp",
+    "format": "video/webm",
+    "videoBytes": 774771,
+    "videoSha256": "7e505765febeccf34c6a0ffc44809329d8c19b42b8534fa09215aca64d1ae941",
+    "thumbnailBytes": 36890,
+    "thumbnailSha256": "5d2c3e1492db1727c5a9ba308190f887f86a272c48fe53edde891bb08b772cb3",
+    "hasAudio": true
+  }
+}

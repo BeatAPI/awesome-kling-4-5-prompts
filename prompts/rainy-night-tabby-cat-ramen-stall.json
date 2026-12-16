@@ -1,0 +1,44 @@
+{
+  "slug": "rainy-night-tabby-cat-ramen-stall",
+  "title": {
+    "en": "Tabby Cat Ramen Stall on a Rainy Night",
+    "zh": "雨夜虎斑猫拉面摊与黄雨衣小狗"
+  },
+  "description": {
+    "en": "45-second animated short expanded from a single sentence: a tabby cat serves steaming ramen to a tired dog in a yellow raincoat.",
+    "zh": "仅靠一句话提示词一次生成 45 秒温情动画：雨夜里虎斑猫为穿黄雨衣的疲惫小狗端上热气腾腾的拉面。"
+  },
+  "category": "animation",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@minchoi",
+    "url": "https://x.com/minchoi/status/2132517559983276157"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/minchoi/status/2132517559983276157"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/minchoi/status/2132517559983276157"
+  ],
+  "prompt": "A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/video-d03dbe2f0c53ec05.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/poster-f674e26eb7634f1b.webp",
+    "format": "video/webm",
+    "videoBytes": 6532921,
+    "videoSha256": "d03dbe2f0c53ec05324f0bf3baef6312ad028151de407b67e3635963d976e9a8",
+    "thumbnailBytes": 40520,
+    "thumbnailSha256": "f674e26eb7634f1b29c8eb7f6e55e42b5e1ed5e791bfe0087319492e4dda0cec",
+    "hasAudio": true
+  }
+}

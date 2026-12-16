@@ -1,0 +1,594 @@
+# Kling 4.5 Preview prompts — cinematic story
+
+[← Back to README](../../README.md) · [All 61 examples](../README.md)
+
+## 1. North Yorkshire Lifeboat Station One-Take
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the...</summary>
+
+~~~~text
+INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the whole way, at chest height on a 28mm lens, never more than three meters from the nearest person.
+
+BEFORE: Inside the boathouse under hard white strip lights. An orange all-weather lifeboat sits on its carriage at the top of a steep wet slipway, its bow facing a pair of tall closed doors. No lettering or logos anywhere. Yellow waterproof jackets and helmets hang on pegs along the wall.
+
+0-6s: The side door bangs open and four crew run in out of the rain, two men and two women of mixed ages, in jeans and hoodies, soaked. A pager on one belt is still beeping. One of them says, once: "Go."
+6-14s: They pull on the yellow jackets and lifejackets at the pegs, fast and practiced: zips up, buckles clipped, helmets on, chin straps fastened. The camera stays among them and their hands fill the frame.
+14-20s: The coxswain, a woman in her fifties with a gray plait, climbs the ladder into the wheelhouse and the others follow. The tall doors start to rise, and wind and rain blow straight in across the floor. Beyond the doors: black sea, white breaking waves, the end of the slipway.
+20-28s: The camera climbs aboard behind the last crew member and stays on the open deck behind the wheelhouse. A loud clang as the carriage releases, and the boat slides down the slipway, gathering speed, the boathouse lights falling away behind.
+28-36s: The bow hits the water and drives into the first wave. A wall of white water rises over the bow and crashes down across the deck and over the camera. Water streams off the lens.
+36-42s: The boat climbs the next wave, engines roaring. The coxswain at the wheel, her face lit green by the instruments, jaw set, shouts once over her shoulder: "Hold on!"
+42-45s: A searchlight on the wheelhouse roof snaps on and sweeps across the black water ahead, its beam full of driving rain.
+
+AFTER: The lifeboat climbing a black sea, the searchlight cutting through the rain, the crew braced on deck, the boathouse a small square of light far behind.
+
+EXPOSURE: Inside, exposed for the faces under the strip lights. Outside, exposed for the white water and the yellow jackets. The black sea stays black with detail in the wave faces. Only the searchlight itself and its reflections may burn out.
+
+Physics: one boat. Every zip, buckle and strap closes the way it does in life. The water that comes over the bow runs off the deck and back to the sea, never upward. The doors rise straight up. Outside, every face and every head of hair is wet.
+
+Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the door motor, the wind, the carriage clang and the rush down the slipway, the engines, the crash of the wave, the two spoken lines once each. No music. No subtitles.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm)
+
+**Source:** [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · 45s · 16:9 · cinematic story
+
+---
+
+## 2. Enduring Love & Memory — 45s Short Film
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory — 45s Short Film video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — STYLE Create an emotionally extraordinary 45-second live-action cinematic short film about enduring love, memory, grief and unexpected human kindness. The film should feel like an...</summary>
+
+~~~~text
+STYLE
+Create an emotionally extraordinary 45-second live-action cinematic short film about enduring love, memory, grief and unexpected human kindness.
+The film should feel like an intimate scene from an award-winning European feature film. Exceptional dramatic acting, psychologically believable character behavior, natural conversational timing, sophisticated visual storytelling and carefully controlled cinematography.
+The opening feels warm, affectionate and gently funny.
+The audience must genuinely believe they are watching an elderly married couple enjoying an ordinary anniversary dinner.
+The emotional revelation occurs through a natural change in camera perspective.
+Avoid creating any visual indication of fantasy or supernatural activity before the reveal.
+The entire experience should feel physically real.
+CONCEPT
+Eleanor, a 73-year-old woman, has returned to the same restaurant where she and her husband Henry celebrated their wedding anniversary for almost fifty years.
+Henry passed away recently.
+Tonight, Eleanor is experiencing dinner as though he were still sitting across from her.
+The audience initially experiences the evening through Eleanor's subjective perspective. Henry appears completely real, solid, physically present and emotionally engaged.
+They laugh about their wedding day and remember small details of their life together.
+When a young waitress approaches the table, the camera gradually transitions into an objective perspective.
+The audience discovers that Eleanor has been sitting alone.
+The waitress notices Eleanor's embarrassment and responds with a small, deeply compassionate gesture.
+She brings a single slice of chocolate cake with two spoons.
+FORMAT
+Exactly 45 seconds.
+Horizontal cinematic widescreen 16:9.
+1080p output with natural cinematic motion.
+Use the supplied opening reference as the exact first composition.
+Use the supplied ending reference as the exact final composition.
+Professional cinematic editing with motivated cuts, carefully timed reactions, restrained camera movement and continuous spatial geography.
+Realistic spoken English dialogue with accurate lip synchronization.
+MODEL LOCKS
+ELEANOR
+Preserve the exact identity of the elderly woman established in the opening and closing reference images.
+She is 73 years old, with a naturally aged expressive face, delicate wrinkles, luminous pale blue eyes, silver bob haircut and warm, intelligent facial expressions.
+She has a wonderful, mischievous sense of humor.
+Her opening performance should feel lively, affectionate and genuinely happy.
+Her eventual sadness develops through small involuntary changes in breathing, eye movement and facial tension.
+HENRY
+Preserve the exact identity of the elderly man established in the opening reference image.
+He is 76 years old, with beautifully aged facial features, thick silver-white hair, expressive grey eyes, a slightly crooked nose and a playful smile.
+He is charming, gently sarcastic and completely in love with Eleanor.
+He appears physically normal and completely realistic during the first part of the film.
+He must never appear translucent, supernatural, dreamlike or visually distorted.
+He does not physically disappear on camera.
+His absence is revealed exclusively through cinematic editing and a change in perspective.
+THE WAITRESS
+A 27-year-old woman with naturally curly dark brown hair gathered loosely behind her head, warm brown eyes, understated natural makeup, wearing a crisp white restaurant shirt and a simple black waist apron.
+Her performance is attentive, observant and emotionally intelligent.
+She recognizes the situation without becoming visibly dramatic.
+She never acknowledges Henry or makes eye contact with the empty chair as though someone is physically present.
+WARDROBE AND ENVIRONMENT LOCKS
+Eleanor wears the identical dark emerald-green velvet blouse, pearl earrings, delicate gold necklace and worn gold wedding ring throughout the film.
+Henry wears the same navy wool suit and open-collar ivory shirt.
+The waitress maintains the same white shirt and black apron.
+Preserve the exact restaurant architecture from the references.
+Dark walnut walls, oxblood-red velvet seating, vintage brass fixtures, ivory linen tablecloth, rain-covered windows and warm candlelight.
+The table contains only one water glass, one espresso cup, one folded napkin, a single candle and one small vase holding a red rose.
+Henry never touches or moves physical objects on the table.
+The opposite chair remains in precisely the same position during both subjective and objective shots.
+The dessert appears only during the final part of the film.
+SHOT FLOW
+00:00–00:05 — THE PRIVATE JOKE
+Begin exactly from the supplied opening reference image.
+Eleanor and Henry are sitting opposite each other in the intimate restaurant.
+They are already halfway through a familiar conversation.
+Eleanor laughs softly, shaking her head.
+ELEANOR, teasing:
+“You were forty minutes late.”
+Henry leans backward slightly, pretending to be offended.
+HENRY:
+“Twenty-five.”
+Eleanor raises one eyebrow.
+ELEANOR:
+“Forty.”
+They exchange a familiar, affectionate smile.
+Capture the effortless conversational rhythm of two people who have known each other for decades.
+00:05–00:11 — THE WEDDING
+Cut to an intimate medium close-up of Henry.
+He adjusts himself in his chair, attempting to defend his younger self.
+HENRY:
+“I was having second thoughts.”
+Eleanor looks genuinely amused.
+ELEANOR:
+“Oh, were you?”
+Henry leans forward slightly.
+HENRY:
+“I was giving you time to have yours.”
+Eleanor unexpectedly bursts into laughter.
+Henry smiles, watching her laugh.
+The laughter should feel authentic and slightly imperfect, with natural breathing and realistic facial muscle movement.
+00:11–00:16 — FIFTY YEARS
+Cut to Eleanor's face.
+Her laughter gradually settles into a warm smile.
+She looks down at her wedding ring and gently rotates it with her thumb.
+ELEANOR:
+“Fifty years, Henry.”
+She looks back toward him.
+ELEANOR:
+“Can you believe it?”
+Cut to Henry.
+He studies her face with quiet affection.
+HENRY:
+“Feels like yesterday.”
+Allow a brief comfortable silence.
+The candle flame moves gently between them.
+00:16–00:21 — AN ORDINARY MOMENT
+Eleanor leans slightly forward.
+ELEANOR:
+“You know what I'm thinking?”
+Henry smiles immediately.
+HENRY:
+“Chocolate cake.”
+She laughs softly.
+ELEANOR:
+“You always know.”
+Henry gives a small, affectionate shrug.
+The camera holds on Eleanor looking across the table, completely content.
+This is the final moment the audience experiences Henry as physically present.
+00:21–00:26 — THE INTERRUPTION
+A young waitress approaches Eleanor from slightly behind her left shoulder.
+Cut to a medium close-up of Eleanor, keeping the opposite chair outside the frame.
+WAITRESS:
+“Can I get you anything else?”
+Eleanor turns toward her with an ordinary, cheerful expression.
+ELEANOR:
+“Yes, please. We'll share the chocolate cake.”
+The waitress pauses for approximately one second.
+Her eyes move briefly toward the opposite side of the table.
+She looks back at Eleanor.
+WAITRESS, gently:
+“Of course.”
+The waitress attempts to maintain her professional expression.
+Eleanor notices the hesitation.
+00:26–00:31 — THE REVEAL
+The camera begins a deliberate lateral movement around Eleanor's shoulder.
+Use the passing foreground silhouette of the waitress as a natural concealed edit between perspectives.
+The camera reveals the entire opposite side of the table.
+The chair is completely empty.
+There is no Henry.
+There has only ever been one water glass, one espresso cup and one napkin.
+The restaurant continues operating normally around Eleanor.
+No supernatural disappearance.
+No fading human figure.
+No visual effects.
+No dramatic flash.
+The audience understands through the simple reveal of an empty chair.
+Hold the composition long enough for the meaning to register.
+Eleanor slowly follows the waitress's gaze toward the empty seat.
+Her expression changes.
+00:31–00:36 — THE REALIZATION
+Cut to an intimate close-up of Eleanor.
+Her smile remains in place for a fraction of a second longer than it should.
+Her eyes move from the empty chair back toward the waitress.
+She becomes aware of what she has just said.
+She releases a tiny embarrassed laugh.
+ELEANOR:
+“Oh…”
+She looks down.
+Her lower eyelids begin to gather moisture.
+She gently touches her wedding ring.
+ELEANOR, quietly:
+“Sorry. Just one spoon.”
+She attempts to smile again, trying to make the waitress feel comfortable.
+The waitress gives a small reassuring nod.
+WAITRESS:
+“Of course.”
+She quietly walks away.
+00:36–00:40 — THE KINDNESS
+Use a gentle, motivated time cut.
+The waitress returns carrying a small ivory porcelain plate with one beautiful slice of dark chocolate cake.
+She carefully places the dessert in front of Eleanor.
+Cut to a detailed close-up of the waitress's hand.
+She places one polished silver dessert spoon beside the plate.
+She hesitates briefly.
+Then she places a second silver spoon on the opposite side, facing the empty chair.
+Exactly two spoons.
+Eleanor notices.
+The waitress gives her the smallest, warmest smile and quietly walks away.
+No dialogue.
+00:40–00:45 — TWO SPOONS
+Cut to Eleanor's face.
+She looks at the second spoon.
+Her breathing becomes slightly uneven.
+She presses her lips together as she attempts to maintain her composure.
+A single small tear escapes from one eye.
+Her fingertips gently touch the handle of the second spoon.
+She looks toward the empty chair.
+A tiny affectionate smile appears through the sadness.
+She does not speak.
+The camera slowly settles into the exact final reference composition.
+One woman.
+One slice of chocolate cake.
+Two spoons.
+An empty chair.
+The ordinary life of the restaurant continues behind her.
+Hold the final image.
+End without typography or additional explanation.
+CAMERA LANGUAGE
+Use intimate, observational European cinematic photography.
+Opening dialogue photographed with a 50mm cinema lens aesthetic, maintaining a natural relationship between both characters.
+Use intimate 75mm and 85mm close-ups for subtle facial reactions.
+Use a detailed 100mm macro perspective for the gold wedding ring and silver dessert spoons.
+Maintain a consistent conversational axis during the opening scene.
+Eleanor occupies the left side of the composition.
+Henry occupies the right side.
+The reveal should be achieved through a natural lateral camera movement and a concealed perspective change behind the waitress.
+After the reveal, allow the empty chair to occupy the same amount of compositional space previously occupied by Henry.
+Use natural optical depth of field, subtle handheld presence, delicate focus transitions and realistic camera acceleration.
+No excessively dramatic camera movements.
+No artificial slow motion.
+LIGHT / COLOR
+Create a rich cinematic palette of dark emerald-green velvet, oxblood-red upholstery, aged walnut wood, warm honey-colored candlelight and deep petroleum-blue winter reflections.
+Warm practical lighting illuminates the human faces naturally.
+Cold rain-covered windows provide contrasting depth behind the characters.
+Soft reflections from passing vehicles occasionally move across the restaurant interior.
+Maintain identical lighting before and after the reveal.
+The restaurant should remain visually warm and beautiful even as the story becomes emotionally devastating.
+Photographic characteristics of Kodak Vision3 500T film stock, sophisticated analog grain, vintage Cooke lenses, soft optical halation and beautifully controlled skin tones.
+PERFORMANCE
+Prioritize exceptional believable human acting above every other creative element.
+Eleanor must be genuinely happy at the beginning.
+She is reminiscing with someone she loves. She is playful, witty, comfortable and completely present in the conversation.
+Avoid any premature sadness that would reveal the ending.
+Henry's performance must be affectionate and understated. His humor emerges from familiarity and decades of marriage.
+The most difficult emotional transition occurs when Eleanor sees the empty chair.
+Play the realization in stages.
+First confusion.
+Then recognition.
+Then embarrassment.
+Then the effort to protect herself from crying.
+Finally, the unexpected comfort of being understood by a stranger.
+Allow the emotions to overlap naturally.
+The waitress should never appear frightened, confused by a supernatural event or excessively sympathetic.
+Her decision to bring two spoons is quiet, deliberate and completely human.
+AUDIO
+Generate natural synchronized English dialogue with understated British accents.
+Eleanor has a warm, gently textured elderly female voice with an intelligent, playful conversational rhythm.
+Henry has a deep, affectionate, slightly raspy elderly male voice with dry humor.
+The waitress has a soft, youthful and respectful voice.
+Maintain consistent speaker identities and precise lip synchronization.
+Include realistic restaurant ambience, quiet conversations, delicate cutlery sounds, distant footsteps, soft rainfall against glass and occasional passing traffic.
+Do not introduce a dramatic musical cue during the empty-chair reveal.
+Allow the restaurant ambience to continue uninterrupted.
+During the final five seconds, introduce an extremely restrained original piano motif consisting of only a few soft notes.
+The sound of the second spoon touching the table should be clearly audible.
+No narration.
+NON-NEGOTIABLES
+Exactly 45 seconds.
+Horizontal 16:9 cinematic composition.
+Use both supplied reference frames.
+Maintain precise facial identity continuity.
+Maintain realistic natural elderly facial movement.
+No premature revelation of Henry's absence.
+No physical interaction between Henry and the waitress.
+No physical interaction between Henry and objects on the table.
+No fading or dissolving characters.
+No transparent human figures.
+No supernatural visual effects.
+No flashbacks.
+No exaggerated crying.
+Exactly one dessert.
+Exactly two dessert spoons.
+No additional dialogue.
+No typography.
+No subtitles.
+No commercial branding.
+No watermarks.
+No end card.
+FINAL FEEL
+The audience should initially feel as though they have been invited into a beautiful private moment between two people who have loved each other for fifty years.
+The empty chair should quietly change the meaning of everything they have just witnessed.
+The second spoon should communicate that sometimes the kindest thing a person can do is allow someone else to hold onto a beautiful memory.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm)
+
+**Source:** [@openart_ai](https://x.com/openart_ai/status/2132638236510142650) · 45s · 16:9 · cinematic story
+
+---
+
+## 3. The Golden Lane — 24-Shot Bowling Story
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane — 24-Shot Bowling Story video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — THE GOLDEN LANE 30 seconds, 24 shots, 16:9, 24 fps. Use @Image1 as the exact first frame and visual reference for Moth, the Pinsetters, their boss and the bowling alley. Preserve...</summary>
+
+~~~~text
+THE GOLDEN LANE
+30 seconds, 24 shots, 16:9, 24 fps. Use @Image1 as the exact first frame and visual reference for Moth, the Pinsetters, their boss and the bowling alley. Preserve the crop, poses, facial features, lighting and painted textures as the image begins to move. One continuous story with two sharply contrasting animation styles.
+LOOK AND MOTION
+Begin in a soft, painted 3D world. On the cyan flash in Shot 09, turn the entire film into flat, hand-cut sticker animation. Stay in this graphic world until the white flash at the start of Shot 24. Restore the original painted look with all the damage from the fight still present.
+PAINTED — Deep teal shadows, warm tungsten pools on varnished wood, cyan from the failing neon sign, cigarette haze, tactile brushwork, shallow depth of field. Small, precise facial acting. Let the gold canine catch the light just before each style change.
+STICKER — Every character, loose object and fragment has a thick white paper edge. Flat black shadows, grey ink, visible paper fibres and fine film grain. Electric cyan fills Moth’s eyes, neon, motion accents and projectile trails. Keep tiny brass centres on bullet stickers and a single gold glint on his tooth. Everything else is greyscale. Alternate flat cyan paper, speckled black, pale grey paper covered in unreadable scribbles and a desaturated drawing of the real alley. Carry the movement across every background change.
+Animate key poses on twos, switching to single drawings for elastic smears, flashes and snap recoveries. Use extreme low and wide lenses, bold foreshortening, angular speed spikes and white burst stars. Pull Moth’s entire cream suit into streaks of off-white paper, black ink and cyan edging. Separate the streaks with visible gaps. Resolve each dodge into a clear pose before the next one. No soft motion blur or duplicate characters.
+BULLET TIME — Shots 12, 14 and 20. The bullets are tiny brass paper stickers bordered in white, each with its own straight cyan line of a different length. They always move in extreme slow motion. Scatter them asymmetrically across foreground, middle distance and background. Vary height, scale, angle, entry time and spacing. A few overlap in perspective. Leave uneven pockets of clear space. No straight row, parallel volley, even spacing, grid or symmetrical fan. Use parallax to reveal depth. Moth’s eyes and clothing move faster than the suspended stickers. Show his posture changing in response to each passing shape. Never let a sticker pass through him. Keep his face readable.
+CHARACTERS AND SET
+Moth — Broad-shouldered man in his forties, slicked-back silver hair gradually falling loose, scar through the upper lip, one gold canine, tiny black moth tattoo at the throat. Rumpled cream double-breasted suit, loose black bow tie, torn white shirt collar, bandaged knuckles, black-and-white two-tone shoes. His expression stays dryly amused even when his movement becomes absurd.
+The Pinsetters — Six men in matching cream satin bowling jackets with one black arm stripe, full-face chrome visors painted with two red bowling-pin stripes, black gloves and white bowling shoes. Compact firearms and shotguns as established in the reference. In sticker mode the visor stripes become dark grey. Their boss is heavy, bald and barefaced, with tinted glasses and a gold chain. Keep him distinct from the six.
+The Golden Lane — Closed 1970s bowling alley at night. Orange plastic seats, polished lanes, pinsetting machines, cracked mirror ball and half-broken cyan neon pin-and-ball sign. Moth starts on a wooden chair in the middle of lane 7. A spare matching chair sits by the orange seats. The boss stays towards the pinsetting machines. Moth advances down lane 7 towards him. Preserve the positions of the gutters, machine and sign through the changes of art style.
+PART A — THE GRIN
+Shot 01 (0–1.4 s) — PAINTED. Start exactly on @Image1. A discarded hessian sack hangs from a gloved hand at the edge of the frame. Push from Moth’s bruised face to an extreme close-up. One loose silver strand sways. He blinks once and smiles. A tungsten glint catches the gold canine. Fabric rustle, fluorescent hum.
+Shot 02 (1.4–3 s) — PAINTED. Low, wide and symmetrical down lane 7. Reveal Moth bound to the wooden chair, wrists behind him, six chrome visors around him. The boss stands beyond them under the damaged mirror ball. A heavy metallic clack echoes down the empty lanes.
+Shot 03 (3–4 s) — PAINTED. Extreme close-up of the smile. A razor-thin glint appears between his teeth. The scar above his lip bends as his smile widens. A tiny metallic note rings in the silence.
+Shot 04 (4–5.2 s) — PAINTED. Tight three-quarter close-up. A dark pistol silhouette enters from the edge and meets his forehead. The cyan sign flickers twice in the chrome visor behind it. Moth does not blink. The smile disappears for half a beat.
+Shot 05 (5.2–6.6 s) — PAINTED. A loose sliver of metal tumbles in exaggerated slow motion past his shoulder and disappears behind the chair. Each rotation catches a different fragment of mirror-ball light. Follow its final glint into shadow. The room tone stretches into a low drone.
+Shot 06 (6.6–7.6 s) — PAINTED. Floor-level insert behind the chair. A sudden cable snap, tape peeling away, a wooden leg splitting. A black loop drops across the boards. His bandaged hands emerge free. Three sharp sounds in quick succession.
+Shot 07 (7.6–9.2 s) — PAINTED. Centred wide, slow forward drift. Moth stands. The chair collapses a piece at a time behind him. Six visors tilt towards him in a ripple. The neon sign sputters back to life. Catch the spare chair at the edge of the seating area.
+Shot 08 (9.2–10.6 s) — PAINTED. From behind his head, push past the torn collar towards the moth tattoo. He rolls his neck. A dry crack. Cyan light travels up his throat, catches the tips of his hair and floods the lens.
+Shot 09 (10.6–10.8 s) — FLASH. Cyan overexposure for two frames, a single inverted drawing of his face, then cyan-white glare. On the last flicker the photographic edges snap into thick white paper borders. Hard electrical pop.
+Shot 10 (10.8–12 s) — STICKER / CYAN PAPER. Frontal extreme close-up. Two solid cyan eyes open against black ink. His crooked grin returns, one gold point on the tooth. White spikes burst out behind his head. His eyebrows lift slightly, as if the whole thing has only just become interesting.
+Shot 11 (12–13.6 s) — STICKER / DESATURATED SET. Skim the boards behind his shoes as he launches down lane 7. His first stride is enormous. The second tears into long cream and black paper streaks. Uneven white flash stars pop across the distant visors. Keep clear gaps between the bursts. The lane markings stretch into speed lines.
+Shot 12 (13.6–15 s) — STICKER / BLACK GRAIN. Tight moving profile in bullet time. An oversized, cropped brass sticker drifts past the upper foreground. Two smaller ones hang far apart behind him, one low near the bow tie and one high beyond his hair. He arches back in an exaggerated crescent, eyes snapping from the first glint to a late fourth sticker floating past his nose. His bow tie lags in the air. His knees fold into the next shot. The rapid cracks stretch into deep, muffled pulses.
+PART B — THE LANE COMES APART
+Shot 13 (15–15.8 s) — STICKER / GREY SCRAWL. Four paper objects pop into separate corners in rapid succession. A spent casing, a bowling pin, a cracked visor and a bent cigarette. Each overshoots its final size and bounces once. One cyan detail per object. The pin tips diagonally, carrying the motion into the slide.
+Shot 14 (15.8–17 s) — STICKER / CYAN PAPER. One continuous ground-hugging side track. Moth drops onto his knees and slides down the lane. The suspended bullet stickers form a crooked three-dimensional scatter around him. One large cropped sticker hangs low beside the lens, two smaller ones sit far apart above and behind him, another floats at lapel height in the middle distance and a late glint drifts into the upper corner. Keep their cyan trails short, uneven and independent.
+First beat, Moth’s near shoulder dips and his head tilts sharply back. A glint travels across his raised collar. Second beat, his torso bends sideways in a loose elastic S, the opposite shoulder coming forward while his knees keep sliding. Stretch his whole suit into a four-frame cream, ink and cyan smear. Third beat, snap him into a low forward curl as a final sticker drifts through the space his hair just occupied. His bow tie whips over his shoulder. The low foreground sticker sweeps out of frame through camera parallax while the distant pair barely shift. Finish with his shoes swinging under him to rise. No evenly spaced line above his head. A long fabric scrape under three distinct, time-stretched air passes.
+Shot 15 (17–18 s) — STICKER / DESATURATED SET. Carry the rise into a tight, canted collision with the first Pinsetter. A flash streaks towards the ceiling. The mirror ball breaks into a cloud of silver paper diamonds. A white burst star fills the space between Moth’s forehead and the chrome visor. Pinsetter one drops out of frame. Glass chimes and a blunt thump.
+Shot 16 (18–18.6 s) — STICKER / GRAPHIC INSERT. Three hard drawings with unequal holds. An enormous bandaged fist on cyan paper. Pure cyan. A single thin cyan zigzag on black grain. Cut the room sound for the middle drawing, then bring it back with a dry crack.
+Shot 17 (18.6–19.6 s) — STICKER / BLACK GRAIN. Isolate Pinsetter two. Three cyan brush marks appear in quick succession, each with a different curve. His jacket bunches, the visor fractures and his shoes lift clear of his flat black shadow. The last brush mark becomes the curve of a bowling ball.
+Shot 18 (19.6–20.8 s) — STICKER / DESATURATED SET. Low down the lane. The bowling ball spins towards the lens, grotesquely enlarged by the wide angle. Follow its cyan wake into the remaining four Pinsetters. They topple outwards like pins in four staggered poses. Each has its own white impact star. A rumbling roll resolves into four hollow clacks.
+Shot 19 (20.8–21.6 s) — STICKER / CYAN PAPER. Two of the four bounce back into view, off balance, chrome visors at different heights. Their dark silhouettes loom into the lens. Small white alarm marks pop above their heads as Moth’s cyan eyes appear between them. Their overlapping shadows splay across the bottom edge.
+Shot 20 (21.6–22.6 s) — STICKER / BLACK GRAIN. Frontal wide lens retreating at walking speed. A deep, irregular constellation of suspended bullet stickers fills the void. A huge cropped glint passes the left edge, a tight pair hangs high on the right and tiny distant dots occupy the lower background. Moth takes one impossibly relaxed step towards us. His shoulders and head snap through two contrasting curves in single-frame lateral smears. His feet maintain the same slow rhythm. A clear view of his grin returns between passes. Different layers drift at different apparent speeds. No flat wall or orderly rows. Deep bass thuds and fine whistles.
+Shot 21 (22.6–23.4 s) — STICKER / GREY SCRAWL. A chrome-visored bowling pin leans, tries to right itself and finally falls over. Three tiny dizzy stars circle above it. The background flips to cyan on contact. One absurdly small wooden knock.
+Shot 22 (23.4–25 s) — STICKER / DESATURATED SET. Low circling camera. Moth spins in a whirlwind of cream paper, a pistol silhouette in each hand. His loose tie, silver hair and jacket tails each draw a different arc. White flash stars expand into concentric cyan rings. The lane, visors and broken mirror pieces curl around him like a spinning record label. The final two Pinsetters tumble out of the swirl. The sign bursts into sparks. End with three white frames and a sharp electrical snap.
+Shot 23 (25–26.8 s) — STICKER / DESATURATED SET. Wide through drifting paper smoke. The boss backs into the pinsetter housing. His empty shotgun drops out of frame. Moth emerges empty-handed and lifts him by the collar. Both of the boss’s shoes leave the floor. Push rapidly into Moth’s grin. Cyan strokes flicker across his cheek. A tiny white star glints on the canine.
+Shot 24 (26.8–30 s) — FLASH TO PAINTED. One white frame with a cyan contour. Match the glint to a crack in the boss’s tinted glasses. Pull back from his eye as he slumps against the machine. Reveal the six unconscious Pinsetters, broken mirror ball, dead cyan sign and warm tungsten haze. Moth straightens his bow tie, tips the spare chair upright and sits. The metal sliver drops onto the varnished wood with a tiny click just before 28 seconds. Hold the final composition from 28 to 30 seconds. Only the hum of the surviving lamps remains.
+AUDIO
+No music in the generated scene. No dialogue, subtitles or narration. Keep the painted world close and physical. Give the sticker world crisp paper snaps, exaggerated air movement and sharply separated impacts. Stretch each bullet-time passage into muffled low thuds with brief whistles at different depths. Restore the natural room sound at the final flash. Leave the last two seconds entirely clear except for the fluorescent hum.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm)
+
+**Source:** [@kojomojoworld](https://x.com/kojomojoworld/status/2132827680605192511) · 45s · 16:9 · cinematic story
+
+---
+
+## 4. She Found Out His Secret — 35mm Thriller
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret — 35mm Thriller video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
+
+~~~~text
+FORMAT
+Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film look, realistic proportions, real skin with pores, real fabric fibres. Horizontal 16:9, 20 seconds, 24 fps. Eleven shots joined by hard cuts, then a cut to black. No slow motion, no text, no captions, no music.
+
+REALISM
+Hollywood live-action realism, like a scene from a real supernatural comedy film. A real cosy home at night lit by warm table lamps. The ghosts are the only visual effect, done like high-end film VFX: semi-transparent glowing figures of the real actors with their real faces.
+
+PHYSICS RULE
+One unusual element: the ghosts. His ghost is a semi-transparent glowing pale-blue copy of him; her ghost is a semi-transparent glowing pink copy of her. Ghosts float, fly and pass through solid things. Everything else follows real physics.
+
+CHARACTERS
+HIM: man about 30, wavy medium-length brown hair, light stubble. Black zip hoodie, dark jeans. His body lies still on his back on the rug the whole time. HIS GHOST: the same man as a glowing pale-blue figure.
+HER: woman about 25, wavy dark-blonde hair in a high messy bun with a pink scrunchie, light freckles, grey-blue eyes. Slim figure with round hips. A pink zip hoodie over a white top, skin-tight light-grey leggings, barefoot. HER GHOST: the same woman as a glowing pink figure holding a black cast-iron frying pan in her RIGHT hand and a wooden scrub brush in her LEFT hand.
+
+ENVIRONMENT
+A cosy living room at night: a shaggy beige rug, a low glass coffee table with a small corked bottle of glowing green liquid, a beige sofa with pink cushions, warm table lamps, a window with dark-blue night outside. A narrow hallway with white wainscoting leads to a dark bedroom.
+
+TIMELINE
+0.0 to 3.0 s: he lies still on the rug. She kneels over him, crying. His blue ghost slowly sits up out of his body and sits beside her, sad and guilty. She never sees him.
+3.0 to 4.5 s: low close shot: his phone lies face down next to his hand. Her hand picks it up; the ghost's hands reach for it and pass right through.
+4.5 to 7.6 s: she reads the screen, stunned. The ghost peeks over her shoulder in panic, then bites his fingernails, caught.
+7.6 to 11.1 s: extreme close-up of her face: the tears turn into a furious glare, then a slow murderous side-eye.
+11.1 to 12.6 s: she uncorks the glowing green bottle, drinks it all in one go and tips backward out of the frame.
+12.6 to 14.0 s: the empty room, then her glowing pink ghost rises toward the camera, frying pan in her RIGHT hand, scrub brush in her LEFT, furious.
+14.0 to 15.0 s: close-up of his ghost: eyes snap open, he screams in terror and launches into the air.
+15.0 to 17.0 s: his ghost flies horizontally like a superman from LEFT to RIGHT across the living room, her pink ghost right behind him with the pan raised.
+17.0 to 17.7 s: camera flies behind her down the hallway.
+17.7 to 18.7 s: he is cornered, hands up, screaming; she swoops in and swings the pan back over her head.
+18.7 to 20.0 s: hard cut to black before the pan lands.
+
+AUDIO
+Natural sound only, no music. Her sobbing, an airy whoosh as his ghost rises, the cork popping, gulping, a shimmer as her ghost appears, her angry growl, his scream, fast whooshing, the pan swinging, silence.
+
+NEGATIVE CONSTRAINTS
+No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, no text on the phone screen, no text, no logos, no music, no extra people, no faces or outfits changing between shots.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm)
+
+**Source:** [@Primee32](https://x.com/Primee32/status/2132943060371992705) · 20s · 16:9 · cinematic story
+
+---
+
+## 5. Endless Train Doors — 45s Continuous Shot
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors — 45s Continuous Shot video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
+
+~~~~text
+One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through opens onto a different place. The feeling of the whole: LENA starts out frightened that she is too late; each place tries to stop LENA and LENA gets through by a hair; in the desert LENA runs for her life; LENA reaches the train with nothing left, and the train takes LENA away into the dark. No words are spoken. Before THE GUESTS, LENA is the only person seen, and the red bus is the only vehicle.
+
+LOOK: large-format colour film with very fine grain, shot on a wide lens that stays close to LENA. Everything from LENA to the far distance is sharp. Contrast is rich, with deep blacks and bright whites that keep their detail. Colour is bold and simple: each place has one colour of its own, and LENA's scarlet coat is in every place. Lamps and lit windows are clean and hard-edged, with no flare or halo.
+
+CAMERA: one camera carried by an operator who runs with LENA at the height of LENA's shoulders, never further from LENA than one long step until 37.5 seconds, except in the desert side run. From 0 to 1.5 seconds the camera runs backward ahead of LENA. From 1.5 seconds on, the camera runs one step behind LENA's right shoulder and looks the way LENA runs, so that LENA's back is in the left half of the frame and the door LENA is running to is in the frame ahead, just to the right of LENA's head, growing with every stride. After 1.5 seconds the camera never runs ahead of LENA and never looks back at LENA's face, except in the desert, where the camera runs beside LENA and sees LENA from the side. LENA never looks into the lens. The camera bumps and sways with the running.
+
+THE DOORS, the rule for the five doors on the ground (THE TRAIN DOOR shares only the one leaf, the one handle on the right, the left-hand hinges and LENA's right hand, and the camera never goes through THE TRAIN DOOR): every door is exactly one door leaf, the size of an ordinary house door, in one door frame, with its sill at ground level, set in a wall taller and wider than the door. Every door is a solid, weathered thing that has stood in its place since long before LENA arrived. No door ever appears, fades in, forms or grows: each door is already standing in its place, small and clear in the distance, in the very first frame of its place, is already seen through the doorway before it, and stays in the frame, in the same spot on the ground, until LENA goes through it. LENA sees each door at once and runs to it. Only THE GREEN DOOR is behind the camera at first: when the camera turns at 1.5 seconds, THE GREEN DOOR is already standing, shut, at the end of the alley. Every door is shut until LENA opens it. Every door has exactly one handle: one lever handle on the right-hand edge of the door as LENA faces the door, at the height of LENA's hip. Every door has its hinges on its left-hand edge. LENA opens every door in the same way: LENA runs straight at the door, LENA's right hand pushes the lever handle down and pushes the door away from LENA; the door swings away on its left-hand hinges until it stands wide open at the left side of the doorway; LENA runs through without slowing; the camera goes through one step behind LENA, so that the two sides of the door frame sweep past the left and right edges of the lens; and that door is left behind. Before LENA reaches each door, the weather of the next place is already coming out from under the door onto LENA, and when the door swings open the whole of the next place, with its own door far off in it, is seen through the doorway before LENA is through.
+
+LENA: LENA is 22 and must be on that train. LENA runs like someone never taught to run: all out, a little wild, quick to recover from a slip. Light golden-brown skin, a heart-shaped face with round cheeks and a small pointed chin, wide-set almond-shaped dark brown eyes, thick straight dark eyebrows, a small straight nose, a full mouth. Straight black hair cut to the shoulders with a short fringe. Slim and small. A bright scarlet wool coat to the knee, open and flying, over a white shirt and black trousers; white running shoes; a brown leather satchel on a strap across the body, resting on the left hip. LENA's face, hair and clothes stay exactly the same in every place; each place only adds to LENA: pine needles, snow, water, sand. The pine needles stay in LENA's hair to the end.
+
+THE RAPTORS, six animals, seen only in the desert: six raptor dinosaurs, the fast hunting dinosaurs of dinosaur films. Each raptor is as tall as LENA at the head and twice as long as LENA from snout to tail tip, and runs on two strong back legs with its body level, a long stiff tail straight out behind, two small clawed arms at the chest, one large curved claw on each foot, and a long narrow head with yellow eyes and small sharp teeth. Scaly skin with no feathers, the colour of dry sand with dark brown stripes. The lead raptor is the largest and darkest.
+
+THE GUESTS, twelve people, seen only inside the last car of the train, all in the evening dress of the 1920s and all merry. Nearest the door: THE MAN IN WHITE, 40, pale skin, slick dark hair, a thin moustache, a white dinner jacket and black bow tie, a champagne glass in his right hand, loose-limbed and delighted by everything; THE WOMAN IN SILVER, 30, brown skin, short waved black hair under a band with one white feather, a silver beaded dress and a long string of pearls, who dances as she walks. Behind these two, ten more guests in tailcoats and beaded dresses dance in gold light.
+
+FIRST FRAME: already in motion: LENA sprints straight toward the lens down a narrow alley of dark wet brick, mid-stride, hair flying, mouth open for breath, right of centre in the frame, eyes passing the right side of the lens toward something far ahead, with the camera running backward a step ahead of LENA.
+
+0 to 4 seconds, THE ALLEY. A narrow alley between two high blank walls of dark grey brick, wet cobblestones, a strip of grey overcast sky; cool flat grey light. The alley ends in a brick wall as high as the side walls, and in the middle of that wall is THE GREEN DOOR, one plain wooden door painted dark green with one brass lever handle on its right-hand edge, shut, with a line of gold sunlight along its bottom edge. From 0 to 1.5 seconds the camera runs backward ahead of LENA and sees LENA's face: brows drawn up and together, eyes passing the right side of the lens, gasping with each stride, late and frightened, shoes throwing water from the puddles. At 1.5 seconds LENA runs past the right side of the camera and the camera swings round to the right and falls in one step behind LENA's right shoulder. From 1.5 to 3.5 seconds the camera runs behind LENA toward THE GREEN DOOR at the end of the alley; dry pine needles blow out from under THE GREEN DOOR across the wet cobbles; LENA sees the gold light and runs harder toward it. At 3.5 seconds LENA opens THE GREEN DOOR by its one lever and THE GREEN DOOR swings away to the left. Through the doorway: a steep forest of tall pines in low gold sun, and at the bottom of the slope, small and white between the trunks, a frosted white door in a mossy stone wall. LENA and the camera run through.
+
+4 to 10.5 seconds, THE FOREST. A steep slope of tall straight pine trunks going down ahead, brown needles underfoot, low gold sun slanting between the trunks from the left. Straight ahead at the bottom of the slope, about twenty-five running steps from the green doorway, between two pines, stands a wall of mossy stone, and in the middle of that wall is THE WHITE DOOR, one plain wooden door painted white and covered in frost, with one iron lever handle on its right-hand edge, shut. THE WHITE DOOR is in the frame from the first frame of the forest to the last. From 4 to 5.5 seconds the camera runs one step behind LENA's right shoulder, downhill; LENA, startled to be in a forest, sees THE WHITE DOOR below and runs down at it with long sliding strides. At 5.5 seconds there is a loud crack: ahead and to the left, halfway between LENA and THE WHITE DOOR, one tall pine leans and falls across LENA's path from left to right, and comes to rest propped on a boulder at the right of the path, at the height of LENA's chest; THE WHITE DOOR is still seen under the fallen trunk. From 5.5 to 7.5 seconds LENA, with no time to stop, drops onto her right hip and slides feet first on the needles under the fallen trunk, with the satchel held up on her left side; LENA's face stays downhill and only the back of LENA's head is seen; the camera drops low and slides under the trunk one step behind LENA, and the bark passes just above the lens. From 7.5 to 9 seconds LENA pushes off the ground with her right hand and is up and running downhill again without a pause, with pine needles caught in her black hair and on the back of the scarlet coat; the camera rises to shoulder height and stays one step behind LENA's right shoulder. LENA does not turn round or look back: LENA's face stays toward THE WHITE DOOR, and LENA's one breathless laugh of disbelief is heard from behind. THE WHITE DOOR is now six steps ahead. From 9 to 10.5 seconds snow blows out from under THE WHITE DOOR, LENA's breath turns to white vapour and snowflakes land on the scarlet coat; LENA opens THE WHITE DOOR by its one lever and THE WHITE DOOR swings away to the left. Through the doorway: a flat white frozen lake in a blizzard, and far out on the ice a small black hut with a blue door. LENA and the camera run through.
+
+10.5 to 17 seconds, THE FROZEN LAKE. A wide flat sheet of grey-white ice under a white sky, snow driving across from the left, flat blue-white light; snow settles on LENA's hair and coat. Straight ahead, about twenty-five running steps from the white doorway, stands a small hut of black tarred planks, dark and clear through the snow; its front wall is a little wider and taller than the door and has nothing in it but THE BLUE DOOR, one door of planks painted blue with one iron lever handle on its right-hand edge, shut, with warm orange light along its bottom edge. The hut and THE BLUE DOOR are in the frame from the first frame of the lake to the last. From 10.5 to 12.5 seconds LENA's shoes skid, LENA's arms fly out, and LENA catches her balance and runs on at the hut with short quick steps, grim now. From 12.5 to 14 seconds, with a sound like a gunshot, one black crack races in from the left edge of the frame across the ice, passes under LENA's feet and splits the ice between LENA and the hut into wide flat plates with black water between; LENA cries out and flinches, and has no room to stop. From 14 to 15.5 seconds LENA, frightened and committed, jumps from one plate to the next, two jumps, and each plate dips and rocks under LENA's landing; the camera crosses one step behind LENA. From 15.5 to 17 seconds LENA is on solid ice and the hut is close; LENA reaches for the warm light under THE BLUE DOOR with relief. LENA opens THE BLUE DOOR by its one lever and THE BLUE DOOR swings away to the left. Through the doorway: a flooded city street at night in heavy rain, and at the far end of the street a yellow door with white light blazing round its edges. LENA and the camera run through.
+
+17 to 24 seconds, THE FLOODED STREET. A straight city street at night with black water over the road as deep as LENA's ankles, heavy warm rain, and dark buildings on both sides that are blank walls at street level with blue-lit windows above. Warm orange street lamps stand along the right side of the street and are reflected in the water. The street runs straight for about twenty-five running steps and ends at a cross street; on the far side of the cross street, facing LENA and closing the view, is one flat shop front, and in the middle of the shop front is THE YELLOW DOOR, one plain wooden door painted yellow with one steel lever handle on its right-hand edge, shut. Blinding white sunlight shines along all four edges of THE YELLOW DOOR, so that THE YELLOW DOOR is a bright outlined rectangle at the end of the street from the first frame of the street to the last. From 17 to 20 seconds LENA pushes on toward THE YELLOW DOOR, tiring, and every stride throws up a sheet of water. At 20 seconds a horn sounds behind LENA and LENA flinches and braces without looking back. From 20 to 22.5 seconds one red city bus comes into the frame from the left edge and passes close on LENA's left, moving the same way as LENA, its windows steamed up. The wave from the bus, as high as LENA's waist, breaks across LENA; LENA staggers two steps to the right, keeps her feet and runs on faster with a shout, angry now. The red bus drives on to the end of the street, turns left into the cross street and is gone behind the left-hand buildings. From 22.5 to 24 seconds THE YELLOW DOOR is close; dry sand trickles out from under THE YELLOW DOOR into the black water; LENA squints at the glare and gives one short gasping laugh. LENA opens THE YELLOW DOOR by its one lever and THE YELLOW DOOR swings away to the left. Through the doorway: flat pale sand under a white noon sun, a tall dune to the left, and ahead to the right a pale concrete wall with a dark grey door in it. LENA and the camera run through.
+
+24 to 33 seconds, THE DESERT. Pale gold sand under a hard white sun straight overhead and a deep blue sky; short black shadows; a hot wind. LENA comes out onto a wide flat floor of sand. To the left of the yellow doorway, at the left edge of the frame, about twenty running steps away, a tall dune rises, and its crest cuts the sky. Ahead and to the right of the yellow doorway, in the right half of the frame, about twenty-five running steps away across the flat sand, stands a wall of pale concrete with its face toward LENA and a short black shadow at its foot, and in the middle of that wall is THE GREY DOOR, one plain steel door painted dark grey with one bright brass lever handle on its right-hand edge, shut, with white steam leaking from under it. The concrete wall and THE GREY DOOR are in the frame, hard-edged and solid in the sun, from the first frame of the desert to the last. From 24 to 26 seconds the camera runs one step behind LENA's right shoulder; LENA runs straight out onto the sand, squinting, left hand up to shade her eyes, and sees THE GREY DOOR ahead to the right. From 26 to 27.5 seconds there is a chorus of screeches: THE RAPTORS, all six, heads low and jaws open, come over the crest of the dune and run into the frame from the left edge, straight at LENA from LENA's left, closing fast, sand flying from their feet. LENA jolts with fright, digs both heels in and skids to a stop in a spray of sand with her arms flung wide; the camera pulls up one step behind LENA's right shoulder. From 27.5 to 28.5 seconds LENA screams, a long raw scream, turns to her right on her right foot, away from THE RAPTORS, which puts THE RAPTORS behind LENA and THE GREY DOOR straight ahead of LENA, and runs for THE GREY DOOR flat out. The camera swings to the right with LENA but does not go behind LENA: the camera now runs on LENA's right side, about ten steps away and a little behind LENA, looking forward and across. From 28.5 to 31.5 seconds the camera sees LENA whole from the side in the middle of the frame, running from left to right, with THE RAPTORS at the left and the concrete wall square across LENA's path at the right, the face of THE GREY DOOR seen at a slant: LENA's face is in profile, eyes wide and fixed on THE GREY DOOR, mouth open in a scream, hair and scarlet coat streaming back, sand kicking up behind her shoes. At 30 seconds LENA looks back once over her left shoulder, the shoulder away from the camera, sees how close THE RAPTORS are and screams again. Behind LENA, in the left half of the frame, THE RAPTORS run after LENA from left to right in a loose pack, heads low and jaws open, and gain on LENA: at 28.5 seconds the lead raptor is ten steps behind LENA, and at 31.5 seconds the lead raptor is three steps behind LENA and snaps at the flying hem of the scarlet coat and misses. At the right of the frame the concrete wall and THE GREY DOOR grow larger. From 31.5 to 33 seconds the camera falls in one step behind LENA's right shoulder and THE GREY DOOR fills the frame ahead; the snout of the lead raptor comes into the left edge of the frame beside the camera, jaws clacking; a train whistle sounds from behind THE GREY DOOR. LENA, sobbing for breath, opens THE GREY DOOR by its one lever and THE GREY DOOR swings away to the left. Through the doorway: a railway platform at blue dusk, a dark green train rolling away with one round gold window in its back door, and at the far end of the station the round black mouth of a tunnel. LENA and the camera run through, and THE GREY DOOR slams shut behind the camera, heard and not seen; THE RAPTORS are left behind and are not seen or heard again.
+
+33 to 45 seconds, THE STATION. A long empty stone railway platform under a high roof of iron and glass at blue dusk, lit by warm round lamps on iron posts along the right side, with white steam drifting across; the platform has no doors and nobody stands on it. The rails run along the left edge of the platform, straight ahead, to the far end of the station, where a wall of dark stone rises to the roof; the rails go into THE TUNNEL, one round tunnel mouth in the middle of that stone wall, completely black inside. THE TUNNEL is seen ahead past the train from the first frame of the station, and again from 41 seconds. A dark green passenger train of the age of steam is on the rails along the left edge of the platform, already rolling away from the camera toward THE TUNNEL and gathering speed; its engine and front cars are already inside THE TUNNEL. The sides of its cars are rows of lit windows, which are not seen from straight behind and throw no light inside THE TUNNEL. THE LAST CAR is the very last car of the train. The back end of THE LAST CAR is a small open balcony with a brass handrail; on the platform side of the balcony there is one step and a gap in the brass handrail above the step. The back wall of THE LAST CAR, behind the balcony, is plain dark green panelling, and in the middle of that back wall is THE TRAIN DOOR, one narrow wooden door painted dark green with one brass lever handle on its right-hand edge and one round glass window in the middle of the door at the height of a head, shut. The round window glows warm gold from the party inside, and the shadows of dancers cross the round window. The round window is the only light on the back of the train, and THE TRAIN DOOR and its gold round window are in the frame from the first frame of the station. From 33 to 36 seconds the camera runs one step behind LENA's right shoulder; LENA comes through the grey doorway at a dead run with the back of THE LAST CAR fifteen steps ahead and pulling away; LENA sprints along the platform with everything LENA has left, a sob of effort in every breath, and closes on the balcony. From 36 to 37.5 seconds LENA draws level with the step, reaches out with her left hand, catches the brass handrail and, with a cry of effort, jumps; both of LENA's shoes land on the step and LENA steps up through the gap onto the floor of the balcony, staggers and catches herself on the handrail, keeping her back to the camera; the camera stays on the platform, running. From 37.5 to 39.5 seconds the camera leaves the platform: the camera drifts left off the edge of the platform and glides above the rails, straight behind THE LAST CAR and three steps behind the balcony, at the height of LENA's shoulders, moving with the train and looking straight at its back wall. LENA crosses the balcony in two unsteady steps, opens THE TRAIN DOOR by its one lever, and THE TRAIN DOOR swings away into the car on its left-hand hinges. Gold light pours out over LENA and the balcony. Through the doorway: a bright saloon car with crystal lamps, gold wallpaper, where THE GUESTS dance and laugh with champagne glasses raised. From 39.5 to 41 seconds LENA steps through the doorway into the gold light, soaked, sandy, pine needles still in her hair, laughing and gasping with relief, seen from behind. THE MAN IN WHITE, on the right inside the doorway, turns to LENA, laughs and lifts his glass; THE WOMAN IN SILVER, on the left, takes LENA's left hand and draws LENA in among the dancers. The train lurches as it gathers speed, and the lurch swings THE TRAIN DOOR shut on its hinges, closing LENA and THE GUESTS inside. Now only the round window is lit on the back of THE LAST CAR, warm gold. The camera slows. From 41 to 45 seconds the camera stops above the rails at the end of the platform and holds still, looking straight along the rails into THE TUNNEL, while the train pulls away fast, straight into THE TUNNEL. At 42.5 seconds THE LAST CAR goes into the mouth of THE TUNNEL and the dark hides its green body; only the round gold window is still seen, one small warm light in the middle of the black, shrinking and dimming as the train goes deeper. At 44 seconds the light is a pinpoint. At 44.5 seconds the light is too small and dim to see, and nothing is lit inside THE TUNNEL. The last half second holds the black mouth of THE TUNNEL, the empty rails and steam drifting across.
+
+SOUND: running shoes and hard breathing; six doors opening; a tree crashing, one breathless laugh; a blizzard, ice cracking like a gunshot; heavy rain, a horn, a bus and a wave; screeches, LENA's screams, clawed feet on sand, jaws snapping, a steel door slamming; a train whistle, wheels gathering speed; laughter and clinking glasses with no instruments; a door closing; wheels fading into a tunnel; steam.
+
+EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, logos, lettering, signs, any cut or dissolve, a second woman in a red coat, people on the platform, lamps on the back of the train.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)
+
+**Source:** [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · 45s · 16:9 · cinematic story
+
+---
+
+## 6. The Christmas Delivery — Blue Hour One-Take
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery — Blue Hour One-Take video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
+
+~~~~text
+LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur.
+REFERENCES: none, text only.
+SETUP: Snowy old-town street at blue hour, shop windows glowing warm from the right, light snow falling. An adult woman, the Courier, in a red wool scarf and navy coat rides a black bicycle toward camera. A gift in plain brown paper with a red ribbon sits in the front basket. Single unbroken shot, no cuts.
+TAKE:
+0-6s: Close on the gift in the basket, snowflakes landing on the ribbon, the basket rattling over cobbles. Camera travels backward ahead of the bicycle at its speed.
+6-13s: Camera rises and eases back to a waist-up frame of the Courier. She breathes fog, glances down at the gift, and smiles. Shop light slides across her face from right to left.
+13-21s: She leans and turns right into a narrow lane strung with warm bulbs. Camera swings around her left shoulder and falls in behind her at her speed. Her tire leaves a dark line in fresh snow.
+21-29s: She stands on the pedals and crests a small arched stone bridge. Camera lifts above and behind her head, showing the lane ahead and a frozen canal below.
+29-37s: She coasts down and squeezes the brakes. The rear wheel slides a hand's width, then she plants her left boot beside a green wooden door. Camera glides to her right side and stops in a profile frame of Courier and door.
+37-45s: She lifts the gift from the basket and knocks twice. The door opens inward and warm light spills across her face and the snow. She holds the gift out with both hands and her smile widens. Camera pushes in slowly to a close-up of her face and the gift.
+DETAIL: wool fibers of the scarf holding melting snowflakes, breath fog catching the door light.
+SOUND: tire hiss on snow, basket rattle, chain tick, brake squeal, boot crunch, two knocks, a door latch, a soft laugh.
+END FRAME: close-up, Courier at right of frame lit warm from the open door at left, gift with red ribbon held chest high at lower center, snow falling behind her in blue dusk.
+KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landmarks, other faces, the person behind the door, real people or lookalikes.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm)
+
+**Source:** [@minchoi](https://x.com/minchoi/status/2132517565880492430) · 45s · 16:9 · cinematic story
+
+---
+
+## 7. Arthurian Medieval Britain Historical Epic
+
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm">
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video preview" width="700" />
+</a>
+
+<details>
+<summary><strong>Prompt</strong> — 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial...</summary>
+
+~~~~text
+15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial cuts. Escalating physical danger, human vulnerability and instinctive courage.
+VISUAL CONTINUITY
+An immense subterranean limestone cavern containing a partially submerged ancient Roman-British temple. Monumental weathered Roman columns, partially collapsed arches, fractured limestone paving, deep black floodwater. The same recognizable architectural environment persists throughout every shot. Cold natural daylight penetrates through distant fractures in the cavern ceiling. Desaturated slate-blue, charcoal and moss-green palette. Deep natural shadows, restrained highlights, wet surfaces and atmospheric depth. Photographed on 35mm Kodak Vision3 500T, anamorphic widescreen, subtle organic film grain, realistic motion blur and naturalistic available light.
+CHARACTER CONTINUITY
+Young Prince Arthur, approximately 19 years old, boyish features, wet tousled fair hair, small scratch on his cheek, cream linen tunic, soaked dark burgundy wool cloak, carrying an ancient sword. His three companions are a broad red-bearded man in dark leather, a young clean-shaven dark-haired man in a forest-green cloak, and an older stocky grey-bearded man wearing a heavy fur mantle. Maintain identical faces, costumes, ages and physical proportions throughout.
+SHOT 1 — 0:00–0:02 — THE FRACTURE
+Begin immediately with an extreme close-up of running boots. No establishing shot.
+Stationary camera positioned inches above the flooded stone causeway, 35mm lens. Worn medieval leather boots rush irregularly from left to right through shallow black water. A heavy limestone paving slab suddenly fractures and tilts downward beneath a runner's weight. His ankle buckles and his boot slips sideways. Broken stone disappears into the darkness below. Muddy water strikes the lens. The final runner nearly falls.
+HARD CUT.
+SHOT 2 — 0:02–0:05 — THE COLLAPSE
+Extreme wide establishing shot, locked-off camera from a distant elevated oblique position across the underground lake.
+The narrow causeway crosses diagonally through the lower third of the composition. Four tiny human figures run desperately from left to right at different speeds, separated by irregular distances. The last figure in a green cloak begins to fall behind.
+Far behind them an enormous section of the ancient vaulted roof breaks away, falling with accelerating gravitational weight into the underground lake. The impact displaces a tremendous asymmetric explosion of water, progressively swallowing the architecture in limestone dust and turbulent spray. Smaller fragments follow the initial impact.
+The camera remains completely stationary. The human figures are insignificant against the overwhelming scale of the catastrophe.
+HARD CUT.
+SHOT 3 — 0:05–0:08 — THE DECISION
+Tight side-profile tracking close-up, 65mm anamorphic lens.
+The handheld camera struggles to keep pace alongside Arthur. Wet blond hair plastered against his forehead, breathing heavily, jaw tense, genuine exhaustion and fear. A dark foreground column briefly obscures him.
+He hears a desperate cry behind him. He turns his head sharply over his shoulder. His eyes widen. He looks forward toward safety for a fleeting moment, visibly hesitating, then makes his decision. He abruptly stops, pivots and runs back in the opposite direction.
+The camera continues forward momentarily, losing him at the edge of the frame before recovering. Cold daylight briefly illuminates his frightened face.
+Subtle restrained acting. An inexperienced young man making a difficult decision under extreme pressure.
+HARD CUT.
+SHOT 4 — 0:08–0:12 — THE RESCUE
+Low handheld camera at waist height, 32mm lens, close behind the young companion in the dark green cloak.
+He has fallen onto both hands and one knee on the partially submerged causeway. The current pushes him sideways toward the broken edge. His fingers desperately scrape against wet stone. He attempts to stand and slips again.
+Arthur rushes into frame from the right, moving against the direction of escape. He catches his companion by the upper arm and struggles to pull him upright. The companion actively grabs Arthur's forearm. Arthur nearly loses his own footing under the man's weight. Both men struggle together, soaked clothing dragging heavily in the rising water.
+The other two companions are barely visible beyond the distant Roman columns.
+A deafening impact behind them. Arthur looks up in terror. He instinctively turns his body around his companion to protect him.
+HARD CUT.
+SHOT 5 — 0:12–0:15 — THE INUNDATION
+Camera positioned at the waterline beside the fractured causeway, looking obliquely upward.
+An enormous irregular surge of displaced black water tears diagonally through the ancient colonnade from the left background. Turbulent white foam, chaotic intersecting currents, fragments of limestone and broken timber. The water divides around the massive columns before violently converging on the two men.
+The impact knocks Arthur and his companion sideways off their feet. Their silhouettes disappear abruptly beneath the turbulent surface.
+The camera is violently submerged.
+Underwater darkness. Rising bubbles. A fleeting silhouette of Arthur descending beneath the surface, his dark burgundy cloak billowing slowly through the water. Fragmented shafts of silver daylight penetrate from above. The silhouette gradually disappears into darkness.
+Allow the final underwater moment to become unexpectedly quiet and still.
+CINEMATOGRAPHY
+Raw observational historical realism. Monumental environmental scale contrasted with intimate human vulnerability. Imperfect compositions, foreground occlusion, spontaneous human reactions, realistic inertia, believable gravity, heavy masonry, turbulent water and physical exhaustion.
+Natural-speed action, 24fps, 180-degree shutter, 2.39:1 anamorphic cinematic aspect ratio. Restrained photochemical color grading.
+SOUND DESIGN
+Deep structural groaning, cracking limestone, uneven footsteps, desperate breathing, a distant companion's cry, heavy stone impacts, escalating roar of turbulent water, abrupt transition to muffled underwater silence. No spoken dialogue. No music.
+AVOID
+Frontal group running, synchronized movement, perfectly spaced characters, exaggerated expressions, heroic posing, continuous tracking shots, symmetrical waves, vertical walls of water, floating masonry, weightless debris, artificial slow motion, rubbery body movement, character morphing, excessive camera stabilization, glossy costumes, video game aesthetics, magical energy effects.
+Five distinct cinematic shots. Four clean hard cuts. No morphing transitions between shots.
+~~~~
+
+</details>
+
+[![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm)
+
+**Source:** [@DavidmComfort](https://x.com/DavidmComfort/status/2133018829064446414) · 15s · 21:9 · cinematic story
+
+---

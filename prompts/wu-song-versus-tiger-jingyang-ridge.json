@@ -1,0 +1,45 @@
+{
+  "slug": "wu-song-versus-tiger-jingyang-ridge",
+  "title": {
+    "en": "Wu Song vs. the Tiger on Jingyang Ridge",
+    "zh": "45 秒手绘二维水浒武松景阳冈打虎"
+  },
+  "description": {
+    "en": "45-second hand-drawn 2D ink-on-paper action short expanding a single dusk opening frame into Wu Song's continuous encounter with the tiger.",
+    "zh": "45 秒手绘 2D 粗纸水墨动作短片，从黄昏景阳冈单张首帧直出武松赤手空拳搏虎全过程与三色冲击帧。"
+  },
+  "category": "cinematic-action",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@atlas_cloud_ai",
+    "url": "https://x.com/atlas_cloud_ai/status/2132745474293825825"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/atlas_cloud_ai/status/2132747009002275308"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/atlas_cloud_ai/status/2132745474293825825"
+  ],
+  "prompt": "Make a 45-second hand-drawn 2D action short from this opening frame. One Wu Song, one tiger, one continuous encounter at dusk. Keep Wu Song's short pointed beard, tousled black topknot, ivory robe with a wide patterned dark collar and black sash across cuts. The same tiger keeps its pale amber eyes, ochre fur and bold black brow stripes. Preserve the textured paper, tapered ink hatching, flat painted shadows and vermilion sky. Animate the figures pose by pose, with sudden bursts of speed, momentary holds and delayed movement in hair, sleeves and whiskers. A crooked pine stands behind the broad blue-gray slab. A dirt path runs just below its near edge. Let wide shots show footwork and changes of position. Cut close for the two faces and the two sounds on stone.\n\n0-4s. Start exactly on the supplied composition. A gust swings the little pinecone above Wu Song's hair to the right. Its thin stem snaps. It drops past his loose curls onto the bare strip of stone between his ivory sleeve and the tiger's near paw with a quiet, hollow TOK. The cone rolls a short way right. The paw settles over it. Wu Song keeps snoring, fingers limp on the rock.\n\n4-8s. Push in as the tiger lowers its muzzle. A hot breath lifts a lock of hair off Wu Song's cheek. His snore cuts off halfway. His visible eye snaps open as the tiger bares its teeth inches away.\n\n8-13s. Wu Song rolls toward the camera off the near edge. The tiger springs right to left across the spot where his head just lay, kicking the first cone and loose grit off the stone. Pull wide and show the whole crossing. The tiger lands on the left facing left. Wu Song props himself up on the path to its right.\n\n13-18s. He starts to rise too soon. The tiger arches its back and heaves its hindquarters up and back. The blow sends Wu Song staggering into the pine. His back hits the trunk. The crown shudders and needles rain down.\n\n18-23s. The striped tail lashes sideways. Wu Song's knees give way and he drops straight down. The tail skims his hair and cracks against the trunk, stripping a patch of bark. He glances up at the fresh scar exactly where his neck was.\n\n23-27s. The tiger wheels to face him and lowers its shoulders. Wu Song edges back until the back of his head bumps softly against the trunk. His fingers close on rough bark behind him. He looks up.\n\n27-33s. The tiger launches again. This time Wu Song surges forward to meet it, twisting aside as its head rushes past his shoulder. His left hand catches the loose fur at the nape. Their momentum carries both back alongside the slab. His knee digs a furrow in the dirt before he finally stops sliding.\n\n33-37s. Cut low and close. The tiger heaves its head up. Wu Song's right fist hangs high against the red sky. All wind drops out. His whole weight drops behind a single right punch that lands on the tiger's brow. At contact, flash one graphic impact frame in the same pose: a white fist against a black tiger on solid vermilion, stripes exploding into long ink strokes. Snap back to full color with a deep thud as the tiger's shoulder hits the ground. Pine needles blast sideways.\n\n37-41s. The tiger lies still. Wu Song tries to stand, but his legs buckle and he sits down hard beside the slab. His fist opens. The hand trembles. Overhead, a second pinecone shaken loose by the collision finally breaks free.\n\n41-45s. Match the opening view along the stone. Exactly the same quiet, hollow TOK. Wu Song flinches violently, fist already up beside his ear. He sees the pinecone. His fist stops short, never striking. He lowers his hand to the rock, palm open, and the second cone rolls into it. End on a single breath that almost becomes a laugh.\n\nUse only synchronized sounds of the forest, breathing and physical contact. Let the two identical pinecone sounds stand out clearly. No dialogue, music, lettering, blood or replay. Keep the entire story in the opening drawing's 2D style.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/poster-5254465016075b1d.webp",
+    "format": "video/webm",
+    "videoBytes": 6579049,
+    "videoSha256": "71ae119a185a0f493afea04480f01dfe18cbb7354015a46d06667819e5ede1a3",
+    "thumbnailBytes": 84288,
+    "thumbnailSha256": "5254465016075b1d8db0ac23b06c0116669e3a95ebdd46a6543c9df5d9edf598",
+    "hasAudio": true
+  }
+}

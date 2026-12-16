@@ -1,0 +1,44 @@
+{
+  "slug": "college-volleyball-decisive-rally-anime",
+  "title": {
+    "en": "Decisive College Volleyball Rally Anime",
+    "zh": "10 秒剧场版高校排球决胜回合动画"
+  },
+  "description": {
+    "en": "10-second theatrical 2D Japanese sports anime capturing one decisive indoor volleyball rally with sharp athletic anatomy and camera sweeps.",
+    "zh": "10 秒剧场版水准日系体育动画：完整呈现高校排球大赛一记高燃鱼跃救球、二传与扣杀决胜回合。"
+  },
+  "category": "animation",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "10s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@moelabs_dev",
+    "url": "https://x.com/moelabs_dev/status/2133033394015506567"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/moelabs_dev/status/2133033781493715096"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/moelabs_dev/status/2133033394015506567"
+  ],
+  "prompt": "Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid sakuga action, sharp tapered ink, expressive faces with sweat, rich cel shadows, warm sun shafts in dusty air, sparkling varnished maple, teal court perimeter. Original adult male athletes. Petrol teal team with cream diagonal shoulder stripe attacks from LEFT toward RIGHT, opponents in deep wine red beyond the net on RIGHT. One blue and yellow volleyball throughout. No titles, text, logos or overlays.\n\n0–2.3 seconds: Open right in the action, floor-level tracking of teal team's cream-shirt libero sliding forward low, locked forearms just under the descending ball, crisp dig sends it high toward front court; his shoes skid across floor.\n\n2.3–4.2 seconds: Match cut on the ball to side view as tall teal setter plants beneath it, cushions it with spread fingers over forehead and extends hands, setting a perfect high arc toward left pin.\n\n4.2–7.6 seconds: Dynamic lateral tracking shot follows teal outside hitter, close-cropped dark curls, brown skin, single white left arm sleeve. Explosive two-foot takeoff, both arms sweeping up, then right elbow drawn back. Low angle, a brief instant of suspended time at peak, focused eyes tracking ball. Two wine blockers rise across net, spread hands. Hitter rotates shoulder and whips open right palm over ball at full reach, striking past fingertips. Punchy hand-drawn impact frame and sudden acceleration!\n\n7.6–10 seconds: Follow the single streaking ball down inside far sideline beyond a diving wine defender. Ball hits wood hard and rebounds. Cut to hitter landing on bent knees and clenching fist as crowd erupts. Realistic ball arcs between touches, readable silhouettes, net fixed. Audio of gym reverb, squeaking sneakers, distinct ball impacts, momentary hush before spike then roar, no music or dialogue.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp",
+    "format": "video/webm",
+    "videoBytes": 872659,
+    "videoSha256": "73defe2991f46b002efc01384a18cea698f98796d5e51ec453d1766e0a818e4a",
+    "thumbnailBytes": 24264,
+    "thumbnailSha256": "e5e1b0b46302f0eb63f9bc1e89af1f83d7c2abee01c9a0bb6628618d2960b4b6",
+    "hasAudio": true
+  }
+}

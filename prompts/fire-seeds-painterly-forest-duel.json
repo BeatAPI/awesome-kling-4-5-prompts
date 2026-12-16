@@ -1,0 +1,45 @@
+{
+  "slug": "fire-seeds-painterly-forest-duel",
+  "title": {
+    "en": "Fire Seeds — Painterly Forest Anime Duel",
+    "zh": "《火种重生》厚涂笔触森林奇幻对决"
+  },
+  "description": {
+    "en": "45-second painterly anime duel contrasting scorched flames with regrowing forest magic in flat color blocks and rough brushwork.",
+    "zh": "45 秒粗犷手绘厚涂奇幻动作动画：烈焰焚林与苍翠藤蔓破土重生交锋，强烈色块与速度线张力拉满。"
+  },
+  "category": "fantasy",
+  "workflowMode": "image-to-video",
+  "mode": "image-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt",
+    "Start frame"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@itsPixieVerse",
+    "url": "https://x.com/itsPixieVerse/status/2132963372715188392"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/itsPixieVerse/status/2132963377429524949"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/itsPixieVerse/status/2132963372715188392"
+  ],
+  "prompt": "Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.\nKEY LIGHT, every shot: pale gold dawn light in shafts through the giant trees, orange firelight as the second source whenever fire is on screen.\nPERFORMANCE: big readable anime acting. Every face and body changes within its shot; nobody stands posed.\nSOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds scattering.\n[0-3s] Continue the clash: Ashur's fire wave rolls at Elowen; she spins and her vines whip up and slap the flames aside, splashing fire across the moss, where a black pinecone pops in the heat. SFX: roaring fire, vine crack, a sharp pop.\n[3-6s] Cut to a tracking shot. Ashur hurls three fireballs; Elowen vaults over a fallen log and a vine catches her mid-air and swings her clear. SFX: whooshing fireballs, explosions behind her.\n[6-9s] Cut to a medium shot. Her vines lash at Ashur and he burns them to ash mid-air. ACTING: he laughs, arms wide. Ashur, mocking: \"Everything you grow, I burn.\" SFX: hissing ash.\n[9-13s] Cut to a wide shot. He stamps the ground and a ring of fire races across the forest floor; Elowen is driven back against a giant trunk as her vines wither. ACTING: she shields her face, eyes squeezed shut. SFX: a rushing wall of flame.\n[13-16s] Cut to a low shot. A whip of fire knocks her off her feet and she lands hard on the scorched moss. SFX: a heavy thud, a gasp.\n[16-19s] Cut to a close-up at ground level beside her face. A blackened pinecone pops open in the heat, its scales flaring and glowing green seeds spilling out. ACTING: her pained face turns to realization, then a slow smile. SFX: a crisp pop, a soft chime.\n[19-22s] Cut to a medium shot. She rises and opens her arms toward him. ACTING: a calm, daring look. Elowen, softly: \"Then burn it all.\" SFX: fire crackle.\n[22-26s] Cut to a wide shot. Furious, Ashur unleashes his biggest firestorm and the whole forest floor goes up in flames around them. Camera orbits him a half turn. ACTING: he roars, braids blazing. SFX: a huge roar of fire.\n[26-30s] Cut to a top-down shot. Across the burning floor, thousands of pinecones crack open at once and glowing green seeds spray upward like sparks. SFX: a rapid chorus of pops.\n[30-34s] Cut to a low wide shot. Elowen slams both palms to the ground; green light surges outward and saplings shoot up through the flames everywhere, growing into young trees in seconds. SFX: deep creaking growth, wood groaning.\n[34-38s] Cut to a medium shot. Twisting young trunks wrap around Ashur and lift him high off the ground as his flames snuff out in hissing steam. ACTING: his face goes from rage to stunned disbelief. SFX: steam hiss, creaking wood.\n[38-45s] Cut to a low wide shot that pushes in slowly and settles on the end frame: smoke drifting through gold shafts of dawn, Ashur held high and bound in twisting trunks, Elowen standing on a root facing him, hair blowing. ACTING: she looks up at him with a small serene smile. Elowen, gently: \"Thank you for the fire.\" SFX: birds returning, a soft breeze, embers fading.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp",
+    "format": "video/webm",
+    "videoBytes": 6722462,
+    "videoSha256": "86a81737ba44482f982fa62aa8f7a123c13d63b2beb852bdf0ce9e54f1be700f",
+    "thumbnailBytes": 105930,
+    "thumbnailSha256": "da8c209fd2ba94898fd57af54be60b18ea2b075ab148401677cad5297608d192",
+    "hasAudio": true
+  }
+}

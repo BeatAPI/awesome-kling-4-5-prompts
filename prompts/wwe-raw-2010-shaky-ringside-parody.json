@@ -1,0 +1,44 @@
+{
+  "slug": "wwe-raw-2010-shaky-ringside-parody",
+  "title": {
+    "en": "2010 TV Wrestling Broadcast Comedy Bout",
+    "zh": "2010 年电视摔角转播风搞笑擂台对决"
+  },
+  "description": {
+    "en": "15-second 2010 live TV wrestling broadcast parody with blown-out arena lights, shaky ringside cameras, and loud canvas thumps.",
+    "zh": "15 秒 2010 年 WWE 直播镜头质感搞笑摔角对决：晃动擂台边机位、过曝场馆灯光与震撼摔垫音效。"
+  },
+  "category": "performance",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "15s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@Gdgtify",
+    "url": "https://x.com/Gdgtify/status/2133025318562681120"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-post",
+  "promptSourceUrls": [
+    "https://x.com/Gdgtify/status/2133025318562681120"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/Gdgtify/status/2133025318562681120"
+  ],
+  "prompt": "WWE Raw 2010 broadcast footage Shaky ringside cameras, blown-out arena lights, loud canvas thumps. Seagal is stone-faced in a black gi. Mr. Bean is in his tweed jacket and red tie, taking the whole thing very seriously.\n0–3 sec. Open mid-action. Seagal catches Bean in a theatrical aikido wrist lock and spins him a full turn. Bean lands nose-to-nose with him, eyes wide, red tie flipped over his shoulder. Without breaking eye contact, Bean tucks the tie back into place.\n3–7 sec. Seagal rattles off three lightning-fast open-hand parries. Bean tries to copy him a beat late, tangles his own arms, then spots a speck of lint on Seagal’s gi and flicks it off. The crowd gasps. Bean gives him a tiny, satisfied nod.\n7–11 sec. Seagal grabs a tweed sleeve. Bean wriggles out of the jacket in one frantic shimmy. Hold wide for the reveal. Seagal is staring down an empty jacket while Bean, now in shirtsleeves, is already pointing at his untied shoe. Seagal lunges again. Bean crouches to tie the lace, and Seagal sails over him and lands flat on his back.\n11–15 sec. Bean backs up and sits across Seagal’s shoulders to finish tying his shoe. The ref dives into frame. The whole arena counts ONE! TWO! THREE! Bean hears the bell, checks his watch, and springs up like he’s late for work. Smash zoom on Seagal, still holding the empty jacket.\nCommentary. “HE’S TYING HIS SHOE! HE’S TYING HIS SHOE!” Then, over the bell, “THAT’S A PIN!”",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/poster-896776a15daeda48.webp",
+    "format": "video/webm",
+    "videoBytes": 1246268,
+    "videoSha256": "01db2955db69d10551540c54105eb8b62b9cef4dbeb399d813894f4903619fa3",
+    "thumbnailBytes": 20290,
+    "thumbnailSha256": "896776a15daeda48cff2b0bd9888a7a9dddb79472eae62b4fea882f007cce508",
+    "hasAudio": true
+  }
+}

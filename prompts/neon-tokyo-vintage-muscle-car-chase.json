@@ -1,0 +1,44 @@
+{
+  "slug": "neon-tokyo-vintage-muscle-car-chase",
+  "title": {
+    "en": "Neon Tokyo Muscle Car Night Chase",
+    "zh": "东京霓虹夜街红色老爷车 45 秒追逐"
+  },
+  "description": {
+    "en": "45-second unbroken single-shot chase following a red vintage muscle car drifting past police through neon-lit Tokyo streets.",
+    "zh": "45 秒无切镜长镜头：红色复古肌肉车在东京霓虹雨夜漂移甩尾，镜头从路面直拉屋顶再俯冲车窗。"
+  },
+  "category": "cinematic-action",
+  "workflowMode": "text-generation",
+  "mode": "text-to-video",
+  "duration": "45s",
+  "aspectRatio": "16:9",
+  "ingredients": [
+    "Text prompt"
+  ],
+  "source": {
+    "kind": "x",
+    "name": "@twetsfyp",
+    "url": "https://x.com/twetsfyp/status/2132895167401390476"
+  },
+  "outputStatus": "source-verified",
+  "promptVisibility": "same-author-thread",
+  "promptSourceUrls": [
+    "https://x.com/twetsfyp/status/2132895175588405413"
+  ],
+  "modelEvidenceUrls": [
+    "https://x.com/twetsfyp/status/2132895167401390476"
+  ],
+  "prompt": "A single unbroken shot: a red vintage muscle car races through neon-lit Tokyo streets at night, chased by police cars, drifting around corners as the camera swoops from street level up to the rooftops and back down beside the driver.",
+  "rightsStatus": "source-attributed; redistribution-rights-not-verified",
+  "media": {
+    "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/neon-tokyo-vintage-muscle-car-chase/video-403e624132b21fd4.webm",
+    "thumbnail": "https://media.beatapi.io/prompt-gallery/kling-4-5/neon-tokyo-vintage-muscle-car-chase/poster-9e89e8976c095228.webp",
+    "format": "video/webm",
+    "videoBytes": 4993391,
+    "videoSha256": "403e624132b21fd4dc5a118db42c8fa1e0de13e1d92fb10fa3974232fa201e25",
+    "thumbnailBytes": 65518,
+    "thumbnailSha256": "9e89e8976c09522867277de0866fda0438684c177a1dde6bb0819b7547f01cee",
+    "hasAudio": true
+  }
+}
