@@ -5,6 +5,7 @@ const zhReadmeFile = new URL('../README.zh-CN.md', import.meta.url);
 const catalogFile = new URL('../prompts/catalog.json', import.meta.url);
 const pageSize = 25;
 const featuredCount = 30;
+const casesDir = new URL('../prompts/cases/', import.meta.url);
 const pagesDir = new URL('../prompts/pages/', import.meta.url);
 const categoriesDir = new URL('../prompts/categories/', import.meta.url);
 const useCasesDir = new URL('../prompts/use-cases/', import.meta.url);
@@ -13,6 +14,19 @@ const catalogIndexFile = new URL('../prompts/README.md', import.meta.url);
 const startMarker = '<!-- GENERATED_VIDEO_GALLERY_START -->';
 const endMarker = '<!-- GENERATED_VIDEO_GALLERY_END -->';
 const playButton = 'https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge';
+
+const enGalleryCardUrl =
+  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-kling-4-5-prompts';
+const zhGalleryCardUrl =
+  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-kling-4-5-prompts';
+const enGalleryReadmeUrl =
+  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
+const zhGalleryReadmeUrl =
+  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
+const enApiReadmeUrl =
+  'https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
+const zhApiReadmeUrl =
+  'https://beatapi.io/zh/kling-4.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
 
 const animatedPreviewOrder = [
   'destroyed-futuristic-city-scifi-battle',
@@ -28,32 +42,37 @@ const useCases = [
   {
     slug: 'stories-films',
     label: 'Stories & Films',
+    labelZh: '故事与短片 Stories & Films',
     categories: ['cinematic-story', 'dialogue', 'documentary', 'animation', 'horror'],
   },
   {
     slug: 'action-fantasy',
     label: 'Action & Fantasy',
+    labelZh: '动作与奇幻 Action & Fantasy',
     categories: ['cinematic-action', 'fantasy'],
   },
   {
     slug: 'ads-products',
     label: 'Ads & Products',
+    labelZh: '广告与产品 Ads & Products',
     categories: ['brand-film'],
   },
   {
     slug: 'music-performance',
     label: 'Music & Performance',
+    labelZh: '音乐与表演 Music & Performance',
     categories: ['music-video', 'dance', 'performance'],
   },
   {
     slug: 'vlog-social',
     label: 'Vlog & Social',
+    labelZh: 'Vlog 与社媒 Vlog & Social',
     categories: ['vlog', 'comedy'],
   },
 ];
 
 function escapeHtml(value) {
-  return value
+  return String(value)
     .replaceAll('&', '&amp;')
     .replaceAll('"', '&quot;')
     .replaceAll('<', '&lt;')
@@ -62,6 +81,16 @@ function escapeHtml(value) {
 
 function titleFor(entry) {
   return typeof entry.title === 'string' ? entry.title : entry.title.en;
+}
+
+function titleZhFor(entry) {
+  return typeof entry.title === 'object' && entry.title?.zh ? entry.title.zh : titleFor(entry);
+}
+
+function previewFor(entry, assetPrefix = '.') {
+  return animatedPreviewSlugs.has(entry.slug)
+    ? `${assetPrefix}/assets/readme-previews/${entry.slug}.webp`
+    : entry.media.thumbnail;
 }
 
 function promptPreview(prompt, limit = 180) {
@@ -80,10 +109,7 @@ function sourceHandleFor(entry) {
 
 function renderEntry(entry, index, heading = '###', assetPrefix = '.') {
   const title = titleFor(entry);
-  const isAnimated = animatedPreviewSlugs.has(entry.slug);
-  const preview = isAnimated
-    ? `${assetPrefix}/assets/readme-previews/${entry.slug}.webp`
-    : entry.media.thumbnail;
+  const preview = previewFor(entry, assetPrefix);
   const category = entry.category.replaceAll('-', ' ');
   const sourceName = sourceHandleFor(entry);
   const modeLabel = entry.mode === 'image-to-video' ? 'image-to-video (reference image)' : 'text-to-video';
@@ -112,6 +138,93 @@ ${entry.prompt.trim()}
 **Source:** [${sourceName}](${entry.source.url}) · ${entry.duration} · ${entry.aspectRatio} · ${modeLabel} · ${category}
 
 ---`;
+}
+
+function renderCasePage(entry) {
+  const titleEn = titleFor(entry);
+  const titleZh = titleZhFor(entry);
+  const preview = previewFor(entry, '../..');
+  const category = entry.category.replaceAll('-', ' ');
+  const sourceName = sourceHandleFor(entry);
+  const modeLabel = entry.mode === 'image-to-video' ? 'image-to-video (reference image)' : 'text-to-video';
+  const lines = [`# ${titleEn}`, ''];
+
+  if (titleZh && titleZh !== titleEn) {
+    lines.push(`> ${titleZh}`, '');
+  }
+
+  lines.push(
+    `<a href="${entry.media.video}"><img src="${preview}" alt="${escapeHtml(titleEn)} video preview" width="720" /></a>`,
+    '',
+    `[![Play video](${playButton})](${entry.media.video}) · **[Play Video (WebM)](${entry.media.video})**`,
+    '',
+    '## Metadata',
+    '',
+    `- **Creator:** [${sourceName}](${entry.source.url})`,
+    `- **Duration:** ${entry.duration}`,
+    `- **Aspect Ratio:** ${entry.aspectRatio}`,
+    `- **Mode:** ${modeLabel}`,
+    `- **Category:** ${category}`,
+    `- **Machine-readable JSON:** [\`prompts/${entry.slug}.json\`](../${entry.slug}.json)`,
+    '',
+    '## Prompt',
+    '',
+    '~~~~text',
+    entry.prompt.trim(),
+    '~~~~',
+    '',
+  );
+
+  if (entry.prompt.length > 5000) {
+    lines.push(
+      `> **API length note:** Verbatim creator prompt (${entry.prompt.length.toLocaleString()} chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.`,
+      '',
+    );
+  }
+
+  lines.push(
+    '---',
+    '',
+    `[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=case&utm_campaign=awesome-kling-4-5-prompts)`,
+    '',
+  );
+
+  return lines.join('\n');
+}
+
+function renderCardGrid(items, lang = 'en') {
+  const isZh = lang === 'zh';
+  const galleryUrl = isZh ? zhGalleryCardUrl : enGalleryCardUrl;
+  const rows = [];
+
+  for (let i = 0; i < items.length; i += 3) {
+    const chunk = items.slice(i, i + 3);
+    const tds = chunk.map((entry) => {
+      const title = isZh ? titleZhFor(entry) : titleFor(entry);
+      const preview = previewFor(entry, '.');
+      const sourceName = sourceHandleFor(entry);
+      const caseHref = `./prompts/cases/${entry.slug}.md`;
+      const promptLabel = isZh ? '提示词' : 'Prompt';
+      const videoLabel = isZh ? '视频' : 'Video';
+      const webGalleryLabel = isZh ? '官网画廊' : 'Web Gallery';
+
+      return [
+        '<td width="33%" valign="top">',
+        `<a href="${caseHref}"><img src="${escapeHtml(preview)}" alt="${escapeHtml(title)}" width="100%" /></a><br>`,
+        `<a href="${caseHref}"><strong>${escapeHtml(title)}</strong></a><br>`,
+        `<a href="${escapeHtml(entry.source.url)}">${escapeHtml(sourceName)}</a> · <a href="${caseHref}">${promptLabel}</a> · <a href="${escapeHtml(entry.media.video)}">${videoLabel}</a><br>`,
+        `<sub>${escapeHtml(entry.duration)} · ${escapeHtml(entry.aspectRatio)} · <a href="${galleryUrl}">${webGalleryLabel}</a></sub>`,
+        '</td>',
+      ].join('\n');
+    });
+
+    while (tds.length < 3) {
+      tds.push('<td width="33%" valign="top"></td>');
+    }
+    rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
+  }
+
+  return `<table>\n${rows.join('\n')}\n</table>`;
 }
 
 const [readme, catalogSource] = await Promise.all([
@@ -154,15 +267,21 @@ for (const entry of entries) {
 const categoryNames = [...new Set(entries.map((entry) => entry.category))].sort();
 
 await Promise.all([
+  mkdir(casesDir, { recursive: true }),
   mkdir(pagesDir, { recursive: true }),
   mkdir(categoriesDir, { recursive: true }),
   mkdir(useCasesDir, { recursive: true }),
 ]);
 
-for (const dir of [pagesDir, categoriesDir, useCasesDir]) {
+for (const dir of [casesDir, pagesDir, categoriesDir, useCasesDir]) {
   for (const name of await readdir(dir)) {
     if (name.endsWith('.md')) await unlink(new URL(name, dir));
   }
+}
+
+// 0. Write individual Markdown detail pages for all entries under prompts/cases/<slug>.md
+for (const entry of entries) {
+  await writeFile(new URL(`${entry.slug}.md`, casesDir), renderCasePage(entry));
 }
 
 // 1. Write 5 use-case subpages
@@ -218,7 +337,7 @@ const useCaseLinks = useCases
 const pageLinks = Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./pages/page-${i + 1}.md)`).join(' · ');
 const indexRows = entries.map((e, i) => {
   const t = titleFor(e).replaceAll('|', '\\|');
-  return `| ${i + 1} | [${t}](./${e.slug}.json) | [${e.source.name}](${e.source.url}) | ${e.duration} | ${e.aspectRatio} | ${e.category} | [Play WebM](${e.media.video}) |`;
+  return `| ${i + 1} | [${t}](./cases/${e.slug}.md) ([JSON](./${e.slug}.json)) | [${e.source.name}](${e.source.url}) | ${e.duration} | ${e.aspectRatio} | ${e.category} | [Play WebM](${e.media.video}) |`;
 });
 await writeFile(
   catalogIndexFile,
@@ -236,17 +355,17 @@ ${indexRows.join('\n')}
 `,
 );
 
-// 5. Update README.md between markers
+// 5. Update README.md between markers with 3-column HTML visual card grid
 const rootUseCaseNav = useCases
   .map((uc) => `[${uc.label}](./prompts/use-cases/${uc.slug}.md)`)
   .join(' · ');
 const featuredEntries = entries.slice(0, featuredCount);
 const galleryMarkdown = [
-  `**Browse by use case:** ${rootUseCaseNav}`,
+  `**Browse by use case:** ${rootUseCaseNav} · [All ${entries.length} prompts](./prompts/README.md)`,
   '',
-  ...featuredEntries.map((entry, idx) => renderEntry(entry, idx, '###', '.')),
+  renderCardGrid(featuredEntries, 'en'),
   '',
-  `**Want more?** Browse all ${entries.length} playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or open the [live BeatAPI gallery](https://beatapi.io/kling-4-5-prompts).`,
+  `**Want more?** Browse all ${entries.length} playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or open the [live BeatAPI gallery](${enGalleryReadmeUrl}).`,
 ].join('\n');
 
 const startIdx = readme.indexOf(startMarker);
@@ -262,48 +381,56 @@ const updatedReadme =
   readme.slice(endIdx);
 await writeFile(readmeFile, updatedReadme);
 
-// 6. Write README.zh-CN.md
+// 6. Write README.zh-CN.md with 3-column visual card grid at top fold
+const zhUseCaseNav = useCases
+  .map((uc) => `[${uc.labelZh}](./prompts/use-cases/${uc.slug}.md)`)
+  .join(' · ');
 const zhRows = entries.map((e, i) => {
-  const titleZh = (e.title?.zh || titleFor(e)).replaceAll('|', '\\|');
-  return `| ${i + 1} | [${titleZh}](./prompts/${e.slug}.json) | [${e.source.name}](${e.source.url}) | ${e.duration} | ${e.aspectRatio} | [播放 WebM](${e.media.video}) |`;
+  const titleZh = titleZhFor(e).replaceAll('|', '\\|');
+  return `| ${i + 1} | [${titleZh}](./prompts/cases/${e.slug}.md) | [${e.source.name}](${e.source.url}) | ${e.duration} | ${e.aspectRatio} | [播放 WebM](${e.media.video}) |`;
 });
 await writeFile(
   zhReadmeFile,
   `<p align="center">
-  <img src="./assets/readme-hero.webp" alt="Kling 4.5 Preview 提示词画廊 · BeatAPI" width="100%" />
+  <a href="${zhGalleryReadmeUrl}">
+    <img src="./assets/readme-hero.webp" alt="Kling 4.5 Preview 提示词画廊 · BeatAPI" width="100%" />
+  </a>
 </p>
 
 # Awesome Kling 4.5 Prompts（中文说明）
 
-由 [BeatAPI](https://beatapi.io) 维护的 **Kling 4.5 Preview** 开源视频提示词目录。全部案例均来自 Kling 4.5 Preview 官方提前体验（Early Access）与 2026-12-14 正式发布后的纯 Kling 4.5 Preview 创作者原帖，保留原作者完整提示词（中/英/日原词）与原片音轨 WebM 视频，不含 Kling 4.0 / 3.0 或多模型分屏视频。
+由 [BeatAPI](https://beatapi.io) 维护的 **Kling 4.5 Preview** 开源视频提示词目录。全部 ${entries.length} 条案例均来自纯 Kling 4.5 Preview 创作者原帖，保留完整中/英/日原词与原片音轨 WebM 视频。
 
-**[打开 Kling 4.5 提示词画廊](https://beatapi.io/zh/kling-4-5-prompts)** ·
-**[通过 API 调用 Kling 4.5](https://beatapi.io/zh/kling-4.5-api)** ·
+**[打开 Kling 4.5 提示词画廊](${zhGalleryReadmeUrl})** ·
+**[通过 API 调用 Kling 4.5](${zhApiReadmeUrl})** ·
 **[English README](./README.md)** ·
 **[提交 Prompt](https://github.com/BeatAPI/awesome-kling-4-5-prompts/issues/new?template=prompt.yml)**
+
+## 精选视觉画廊（前 ${featuredEntries.length} 条）
+
+**按场景浏览：** ${zhUseCaseNav} · [全部 ${entries.length} 条索引](./prompts/README.md)
+
+${renderCardGrid(featuredEntries, 'zh')}
 
 ## 核心亮点与使用建议
 
 - **45 秒单次连续多镜**：支持最长 45 秒一镜到底与多镜头分镜脚本；
 - **480p Draft Mode 降本迭代**：在 BeatAPI 上先用 480p 草稿模式（8 秒 \`$0.392\`）低成本试节奏与运镜，满意后再一键升级同镜头至 1080p 成片（8 秒 \`$1.2608\`）；
 - **原生多语音频与口型同步**：支持 18+ 种语言的配乐、拟音与对白，本仓库保留每条原片音轨；
-- **API 5,000 字符上限提示**：仓库完整保留原作者超长脚本供拆解学习；**Kling 4.5 Preview API 单次 prompt 上限为 5,000 字符**，直接调用前请精简或按镜头分段。
+- **API 5,000 字符上限提示**：仓库在各详情页完整保留原作者超长脚本供拆解学习；**Kling 4.5 Preview API 单次 prompt 上限为 5,000 字符**，直接调用前请精简或按镜头分段。
 
-延伸阅读：[Kling 4.5 Preview 全面评测与定价指南](https://beatapi.io/blog/what-is-kling-4-5-preview) · [Kling 4.5 Preview vs HappyWan 深度对比](https://beatapi.io/blog/kling-4-5-preview-vs-happywan)
-
-## 按场景浏览
-
-[故事与短片 Stories & Films](./prompts/use-cases/stories-films.md) ·
-[动作与奇幻 Action & Fantasy](./prompts/use-cases/action-fantasy.md) ·
-[广告与产品 Ads & Products](./prompts/use-cases/ads-products.md) ·
-[音乐与表演 Music & Performance](./prompts/use-cases/music-performance.md) ·
-[Vlog 与社媒 Vlog & Social](./prompts/use-cases/vlog-social.md)
+延伸阅读：[Kling 4.5 Preview 全面评测与定价指南](https://beatapi.io/blog/what-is-kling-4-5-preview) · [Kling 4.5 Preview vs HappyWan 深度对比](https://beatapi.io/blog/kling-4-5-preview-vs-happywan) · [Kling 4.5 API 文档与价格](${zhApiReadmeUrl})
 
 ## 完整目录（共 ${entries.length} 条）
+
+<details>
+<summary>展开查看全部 ${entries.length} 条 Kling 4.5 Preview 提示词与原片视频索引表</summary>
 
 | # | 案例 | 原作者 | 时长 | 画幅 | 视频 |
 | --- | --- | --- | --- | --- | --- |
 ${zhRows.join('\n')}
+
+</details>
 
 ## BeatAPI Kling 4.5 开源生态
 
@@ -311,4 +438,6 @@ ${zhRows.join('\n')}
 `,
 );
 
-console.log(`Built README.md (featured ${featuredEntries.length}/${entries.length}), README.zh-CN.md, 5 use-case pages, ${categoryNames.length} category pages, ${pageCount} paginated pages.`);
+console.log(
+  `Built README.md (3-col grid ${featuredEntries.length}/${entries.length}), README.zh-CN.md, ${entries.length} case pages, 5 use-case pages, ${categoryNames.length} category pages, ${pageCount} paginated pages.`,
+);
