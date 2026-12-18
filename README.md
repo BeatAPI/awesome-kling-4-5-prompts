@@ -13,7 +13,8 @@ Source-backed **Kling 4.5 Preview** video prompts with playable WebM examples (p
 **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts)** ·
 **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts)** ·
 **[简体中文](./README.zh-CN.md)** ·
-**[All 53 Prompts](./prompts/README.md)**
+**[All 53 Prompts](./prompts/README.md)** ·
+**[RapidAPI](https://rapidapi.com/kh844257437/api/kling-4-5-4-0-api-cinematic-ai-video-generator-1080p)**
 
 ## Prompt gallery
 
@@ -256,6 +257,12 @@ Source-backed **Kling 4.5 Preview** video prompts with playable WebM examples (p
 
 Use the [prompt submission form](https://github.com/BeatAPI/awesome-kling-4-5-prompts/issues/new?template=prompt.yml)
 or read [CONTRIBUTING.md](./CONTRIBUTING.md) for source, rights, and acceptance requirements.
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/kling-4-5-4-0-api-cinematic-ai-video-generator-1080p)
+
+- **RapidAPI Hub:** [Kling 4.5 API on RapidAPI](https://rapidapi.com/kh844257437/api/kling-4-5-4-0-api-cinematic-ai-video-generator-1080p) — official BeatAPI access channel on RapidAPI Hub
 
 ## License
 
