@@ -11,7 +11,7 @@ Source-backed **Kling 4.5 Preview** video prompts with playable WebM examples (p
 **[Live Prompt Gallery](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts)** ·
 **[Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts)** ·
 **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts)** ·
-**[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts)** ·
+**[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts)** ·
 **[简体中文](./README.zh-CN.md)** ·
 **[All 53 Prompts](./prompts/README.md)** ·
 **[RapidAPI](https://rapidapi.com/kh844257437/api/kling-4-5-4-0-api-cinematic-ai-video-generator-1080p)**
