@@ -16,17 +16,17 @@ const endMarker = '<!-- GENERATED_VIDEO_GALLERY_END -->';
 const playButton = 'https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge';
 
 const enGalleryCardUrl =
-  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
 const zhGalleryCardUrl =
-  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
 const enGalleryReadmeUrl =
-  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
 const zhGalleryReadmeUrl =
-  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
 const enApiReadmeUrl =
-  'https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
 const zhApiReadmeUrl =
-  'https://beatapi.io/zh/kling-4.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/zh/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
 
 const animatedPreviewOrder = [
   'destroyed-futuristic-city-scifi-battle',
@@ -185,7 +185,7 @@ function renderCasePage(entry) {
   lines.push(
     '---',
     '',
-    `[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=case&utm_campaign=awesome-kling-4-5-prompts)`,
+    `[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)`,
     '',
   );
 
