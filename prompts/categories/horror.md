@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — horror
+# Kling 4.5 prompts - horror
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
-## 1. The Last Summoning — Cosmic Horror
+## 1. The Last Summoning: Cosmic Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp" alt="The Last Summoning — Cosmic Horror video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp" alt="The Last Summoning: Cosmic Horror video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Genre: Cinematic dark fantasy, cosmic horror Visual language: Photorealistic dark fantasy with monumental scale, grounded physicality and atmospheric storytelling. Shot on ARRI...</summary>
+<summary><strong>Prompt</strong> - Genre: Cinematic dark fantasy, cosmic horror Visual language: Photorealistic dark fantasy with monumental scale, grounded physicality and atmospheric storytelling. Shot on ARRI...</summary>
 
 ~~~~text
 Genre: Cinematic dark fantasy, cosmic horror
@@ -306,7 +306,7 @@ The entire sequence is built around a progressive transfer of power. The necroma
 
 </details>
 
-> **API length note:** Verbatim creator prompt (13,318 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (13,318 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm)
 
@@ -317,11 +317,11 @@ The entire sequence is built around a progressive transfer of power. The necroma
 ## 2. Gothic Bedroom Hand & Book Monologue
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/poster-65590bfe7112c9d5.webp" alt="Gothic Bedroom Hand &amp; Book Monologue video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/poster-65590bfe7112c9d5.webp" alt="Gothic Bedroom Hand &amp; Book Monologue video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — She walks towards her bed. The hand slowly follows her before retreating to its resting place. She sits on the edge of the bed, picks up a book and opens it. She pauses briefly,...</summary>
+<summary><strong>Prompt</strong> - She walks towards her bed. The hand slowly follows her before retreating to its resting place. She sits on the edge of the bed, picks up a book and opens it. She pauses briefly,...</summary>
 
 ~~~~text
 She walks towards her bed. The hand slowly follows her before retreating to its resting place. She sits on the edge of the bed, picks up a book and opens it. She pauses briefly, gathering her thoughts before slowly reading a passage aloud.
@@ -347,14 +347,14 @@ Suddenly, a knock at the door breaks the silence. Startled, she turns sharply to
 
 ---
 
-## 3. The Last Human — Sci-Fi Horror
+## 3. The Last Human: Sci-Fi Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human — Sci-Fi Horror video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human: Sci-Fi Horror video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — THE LAST HUMAN. 45 seconds, widescreen 16:9, live action cinematic sci-fi horror, 24fps feel. Start on the supplied exact frame. A complete scene with deliberate hard cuts,...</summary>
+<summary><strong>Prompt</strong> - THE LAST HUMAN. 45 seconds, widescreen 16:9, live action cinematic sci-fi horror, 24fps feel. Start on the supplied exact frame. A complete scene with deliberate hard cuts,...</summary>
 
 ~~~~text
 THE LAST HUMAN. 45 seconds, widescreen 16:9, live action cinematic sci-fi horror, 24fps feel. Start on the supplied exact frame. A complete scene with deliberate hard cuts, precise English dialogue, natural location sound and a final unnerving reversal. Earth, 3037. Never display the title or year.

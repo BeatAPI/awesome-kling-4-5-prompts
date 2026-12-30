@@ -2,7 +2,7 @@
 
 > 36 秒暗黑超自然番剧高潮最终战
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/poster-c5cd704d3fdec353.webp" alt="Dark Supernatural Anime Climactic Battle video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/poster-c5cd704d3fdec353.webp" alt="Dark Supernatural Anime Climactic Battle video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm)**
 
@@ -223,8 +223,8 @@ No narration. No subtitles. No text. No logos. No opening sequence. No ending cr
 The entire 45-second sequence should feel like the most memorable fight scene from an original anime film, with a clever supernatural ability, extraordinary physical choreography, an unexpected narrative reversal and a visually unforgettable final payoff.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (12,207 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (12,207 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

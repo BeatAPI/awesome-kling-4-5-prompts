@@ -1,8 +1,8 @@
-# Enduring Love & Memory — 45s Short Film
+# Enduring Love & Memory: 45s Short Film
 
 > 关于爱、记忆与善意的 45 秒电影短片
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory — 45s Short Film video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory: 45s Short Film video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm)**
 
@@ -288,8 +288,8 @@ The empty chair should quietly change the meaning of everything they have just w
 The second spoon should communicate that sometimes the kindest thing a person can do is allow someone else to hold onto a beautiful memory.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

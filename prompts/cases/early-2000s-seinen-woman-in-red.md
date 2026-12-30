@@ -1,8 +1,8 @@
-# Early-2000s Seinen Editorial — Woman in Red
+# Early-2000s Seinen Editorial: Woman in Red
 
 > 千禧年青年向红衣女郎风格短片
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/poster-0f0e818cbe5b3502.webp" alt="Early-2000s Seinen Editorial — Woman in Red video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/poster-0f0e818cbe5b3502.webp" alt="Early-2000s Seinen Editorial: Woman in Red video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm)**
 
@@ -170,8 +170,8 @@ camera_motion: Glide back, then follow toward the engine.
 action_visual: Red dusts off her hands with two brisk swipes, flicks her hair back, turns and strides toward the engine, hips swaying. Her hair streams across the scarlet sun. End mid-stride from behind.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (9,647 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (9,647 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

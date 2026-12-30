@@ -2,7 +2,7 @@
 
 > 早期中世纪不列颠亚瑟王史诗五镜剪辑
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm)**
 
@@ -64,8 +64,8 @@ Frontal group running, synchronized movement, perfectly spaced characters, exagg
 Five distinct cinematic shots. Four clean hard cuts. No morphing transitions between shots.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

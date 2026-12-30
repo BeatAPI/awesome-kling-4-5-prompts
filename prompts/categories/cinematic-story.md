@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — cinematic story
+# Kling 4.5 prompts - cinematic story
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. North Yorkshire Lifeboat Station One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the...</summary>
+<summary><strong>Prompt</strong> - INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the...</summary>
 
 ~~~~text
 INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the whole way, at chest height on a 28mm lens, never more than three meters from the nearest person.
@@ -41,14 +41,14 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 ---
 
-## 2. Enduring Love & Memory — 45s Short Film
+## 2. Enduring Love & Memory: 45s Short Film
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory — 45s Short Film video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory: 45s Short Film video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — STYLE Create an emotionally extraordinary 45-second live-action cinematic short film about enduring love, memory, grief and unexpected human kindness. The film should feel like an...</summary>
+<summary><strong>Prompt</strong> - STYLE Create an emotionally extraordinary 45-second live-action cinematic short film about enduring love, memory, grief and unexpected human kindness. The film should feel like an...</summary>
 
 ~~~~text
 STYLE
@@ -323,7 +323,7 @@ The second spoon should communicate that sometimes the kindest thing a person ca
 
 </details>
 
-> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm)
 
@@ -331,14 +331,14 @@ The second spoon should communicate that sometimes the kindest thing a person ca
 
 ---
 
-## 3. The Golden Lane — 24-Shot Bowling Story
+## 3. The Golden Lane: 24-Shot Bowling Story
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane — 24-Shot Bowling Story video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane: 24-Shot Bowling Story video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — THE GOLDEN LANE 30 seconds, 24 shots, 16:9, 24 fps. Use @Image1 as the exact first frame and visual reference for Moth, the Pinsetters, their boss and the bowling alley. Preserve...</summary>
+<summary><strong>Prompt</strong> - THE GOLDEN LANE 30 seconds, 24 shots, 16:9, 24 fps. Use @Image1 as the exact first frame and visual reference for Moth, the Pinsetters, their boss and the bowling alley. Preserve...</summary>
 
 ~~~~text
 THE GOLDEN LANE
@@ -386,7 +386,7 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 </details>
 
-> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm)
 
@@ -394,14 +394,14 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 ---
 
-## 4. She Found Out His Secret — 35mm Thriller
+## 4. She Found Out His Secret: 35mm Thriller
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret — 35mm Thriller video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret: 35mm Thriller video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
+<summary><strong>Prompt</strong> - FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
 
 ~~~~text
 FORMAT
@@ -448,14 +448,14 @@ No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, 
 
 ---
 
-## 5. Endless Train Doors — 45s Continuous Shot
+## 5. Endless Train Doors: 45s Continuous Shot
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors — 45s Continuous Shot video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors: 45s Continuous Shot video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
+<summary><strong>Prompt</strong> - One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
 
 ~~~~text
 One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through opens onto a different place. The feeling of the whole: LENA starts out frightened that she is too late; each place tries to stop LENA and LENA gets through by a hair; in the desert LENA runs for her life; LENA reaches the train with nothing left, and the train takes LENA away into the dark. No words are spoken. Before THE GUESTS, LENA is the only person seen, and the red bus is the only vehicle.
@@ -493,7 +493,7 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 </details>
 
-> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)
 
@@ -501,14 +501,14 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 ---
 
-## 6. The Christmas Delivery — Blue Hour One-Take
+## 6. The Christmas Delivery: Blue Hour One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery — Blue Hour One-Take video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery: Blue Hour One-Take video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
+<summary><strong>Prompt</strong> - LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
 
 ~~~~text
 LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur.
@@ -538,11 +538,11 @@ KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landma
 ## 7. Arthurian Medieval Britain Historical Epic
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial...</summary>
+<summary><strong>Prompt</strong> - 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial...</summary>
 
 ~~~~text
 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial cuts. Escalating physical danger, human vulnerability and instinctive courage.
@@ -593,7 +593,7 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 
 </details>
 
-> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm)
 

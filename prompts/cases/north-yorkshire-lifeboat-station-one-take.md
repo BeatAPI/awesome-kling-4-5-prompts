@@ -2,7 +2,7 @@
 
 > 北约克郡暴风夜救生站 45 秒一镜到底
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm)**
 
@@ -41,4 +41,4 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

@@ -2,7 +2,7 @@
 
 > 雨夜餐桌家庭情感对白戏剧
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/poster-c1e561761f816672.webp" alt="Rainy Evening Family Dinner Drama video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/poster-c1e561761f816672.webp" alt="Rainy Evening Family Dinner Drama video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm)**
 
@@ -56,4 +56,4 @@ LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a li
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

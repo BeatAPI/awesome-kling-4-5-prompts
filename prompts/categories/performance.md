@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — performance
+# Kling 4.5 prompts - performance
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. 2010 TV Wrestling Broadcast Comedy Bout
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/poster-896776a15daeda48.webp" alt="2010 TV Wrestling Broadcast Comedy Bout video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/poster-896776a15daeda48.webp" alt="2010 TV Wrestling Broadcast Comedy Bout video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — WWE Raw 2010 broadcast footage Shaky ringside cameras, blown-out arena lights, loud canvas thumps. Seagal is stone-faced in a black gi. Mr. Bean is in his tweed jacket and red...</summary>
+<summary><strong>Prompt</strong> - WWE Raw 2010 broadcast footage Shaky ringside cameras, blown-out arena lights, loud canvas thumps. Seagal is stone-faced in a black gi. Mr. Bean is in his tweed jacket and red...</summary>
 
 ~~~~text
 WWE Raw 2010 broadcast footage Shaky ringside cameras, blown-out arena lights, loud canvas thumps. Seagal is stone-faced in a black gi. Mr. Bean is in his tweed jacket and red tie, taking the whole thing very seriously.

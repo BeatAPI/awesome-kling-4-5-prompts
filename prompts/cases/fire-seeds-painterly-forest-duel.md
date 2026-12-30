@@ -1,8 +1,8 @@
-# Fire Seeds — Painterly Forest Anime Duel
+# Fire Seeds: Painterly Forest Anime Duel
 
 > 《火种重生》厚涂笔触森林奇幻对决
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds — Painterly Forest Anime Duel video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds: Painterly Forest Anime Duel video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm)**
 
@@ -38,4 +38,4 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

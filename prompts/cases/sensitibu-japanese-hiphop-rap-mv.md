@@ -1,8 +1,8 @@
-# Sensitibu — 45s Japanese Hip-Hop Rap MV
+# Sensitibu: 45s Japanese Hip-Hop Rap MV
 
 > 日语校园说唱组合 45 秒 Hip-Hop MV
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/poster-73a0c94480c16181.webp" alt="Sensitibu — 45s Japanese Hip-Hop Rap MV video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/poster-73a0c94480c16181.webp" alt="Sensitibu: 45s Japanese Hip-Hop Rap MV video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm)**
 
@@ -24,4 +24,4 @@
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

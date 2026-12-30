@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — animation
+# Kling 4.5 prompts - animation
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. Tabby Cat Ramen Stall on a Rainy Night
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/video-d03dbe2f0c53ec05.webm">
-  <img src="../../assets/readme-previews/rainy-night-tabby-cat-ramen-stall.webp" alt="Tabby Cat Ramen Stall on a Rainy Night video preview" width="700" />
+  <img src="../../assets/readme-previews/rainy-night-tabby-cat-ramen-stall.webp" alt="Tabby Cat Ramen Stall on a Rainy Night video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.</summary>
+<summary><strong>Prompt</strong> - A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.</summary>
 
 ~~~~text
 A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.
@@ -23,14 +23,14 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 
 ---
 
-## 2. Final Second — Hand-Drawn Basketball Climax
+## 2. Final Second: Hand-Drawn Basketball Climax
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/video-42cd1afd13cb1834.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/poster-b6a0d2416693c5fb.webp" alt="Final Second — Hand-Drawn Basketball Climax video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/poster-b6a0d2416693c5fb.webp" alt="Final Second: Hand-Drawn Basketball Climax video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。...</summary>
+<summary><strong>Prompt</strong> - 原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。...</summary>
 
 ~~~~text
 原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。
@@ -64,14 +64,14 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 
 ---
 
-## 3. Red Hoodie Skater — Stylized 3D Anime
+## 3. Red Hoodie Skater: Stylized 3D Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/video-8197b24d93937771.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp" alt="Red Hoodie Skater — Stylized 3D Anime video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp" alt="Red Hoodie Skater: Stylized 3D Anime video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes....</summary>
+<summary><strong>Prompt</strong> - Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes....</summary>
 
 ~~~~text
 Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.
@@ -108,11 +108,11 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 ## 4. Yuasa-Style Fisheye Orc Black Market Fight
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/video-547c71dfa6ea56e2.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/poster-f881d26bff97475d.webp" alt="Yuasa-Style Fisheye Orc Black Market Fight video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/poster-f881d26bff97475d.webp" alt="Yuasa-Style Fisheye Orc Black Market Fight video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 【影片定位与汤浅政明核心视觉美学】 45秒极具狂气与野性张力的动作对战动画长片（16:9宽银幕），严格从首帧中世纪兽人黑市的对峙画面无缝启程，全程深度融合日本动画导演汤浅政明式的极致运镜与视听美学：拒绝平庸稳定的常规机位，大量运用12mm极端鱼眼广角畸变、反重力自由旋转长镜头、充满弹性张力的动态形变与多重高速残影（Smear...</summary>
+<summary><strong>Prompt</strong> - 【影片定位与汤浅政明核心视觉美学】 45秒极具狂气与野性张力的动作对战动画长片（16:9宽银幕），严格从首帧中世纪兽人黑市的对峙画面无缝启程，全程深度融合日本动画导演汤浅政明式的极致运镜与视听美学：拒绝平庸稳定的常规机位，大量运用12mm极端鱼眼广角畸变、反重力自由旋转长镜头、充满弹性张力的动态形变与多重高速残影（Smear...</summary>
 
 ~~~~text
 【影片定位与汤浅政明核心视觉美学】
@@ -164,11 +164,11 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 ## 5. Decisive College Volleyball Rally Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid...</summary>
+<summary><strong>Prompt</strong> - Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid...</summary>
 
 ~~~~text
 Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid sakuga action, sharp tapered ink, expressive faces with sweat, rich cel shadows, warm sun shafts in dusty air, sparkling varnished maple, teal court perimeter. Original adult male athletes. Petrol teal team with cream diagonal shoulder stripe attacks from LEFT toward RIGHT, opponents in deep wine red beyond the net on RIGHT. One blue and yellow volleyball throughout. No titles, text, logos or overlays.
@@ -193,11 +193,11 @@ Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor 
 ## 6. TV Anime High-Speed Action Clash
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/video-44a77a05953bccef.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/poster-2a1e3b77a8be9ae3.webp" alt="TV Anime High-Speed Action Clash video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/poster-2a1e3b77a8be9ae3.webp" alt="TV Anime High-Speed Action Clash video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school...</summary>
+<summary><strong>Prompt</strong> - High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school...</summary>
 
 ~~~~text
 High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school girls in navy blazer school uniforms battle at full speed on a school rooftop at sunset, orange sky, chain-link fence and water tank in the background. Girl A: long golden-blonde hair whipping in the wind, bright confident grin, fights with fast powerful kicks, leaves trails of golden light. Girl B: short straight black hair with blunt bangs, cool calm expression, fights with lightning-fast palm strikes and dodges, leaves trails of blue light. They dash at each other and clash in the center; a shockwave ripples outward and the fence rattles. They exchange a flurry of blurred strikes too fast to follow, each hit flashing as a white impact frame. Girl B ducks under a spinning kick and counters; Girl A flips backward over her, lands on the fence, and launches off it again. The camera whips around them in a fast 360-degree orbit, then snaps to a low angle as both freeze mid-air, fists and foot meeting with a huge burst of gold and blue light. Fast cuts, motion blur, smears, debris and dust flying, hair and ribbons fluttering, intense dynamic motion, fluid animation.

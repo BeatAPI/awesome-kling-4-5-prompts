@@ -2,7 +2,7 @@
 
 > 东方水墨泼彩 45 秒连续武打动画
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/poster-91239fffc67ea544.webp" alt="Splashed-Color Oriental Ink Martial Arts video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/poster-91239fffc67ea544.webp" alt="Splashed-Color Oriental Ink Martial Arts video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm)**
 
@@ -33,4 +33,4 @@
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

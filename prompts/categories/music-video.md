@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — music video
+# Kling 4.5 prompts - music video
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. 1980s Vaporwave Musical Fantasy
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/vaporwave-coming-of-age-musical-fantasy/video-081233addfe2e56e.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/vaporwave-coming-of-age-musical-fantasy/poster-7dd3dbc6078c5033.webp" alt="1980s Vaporwave Musical Fantasy video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/vaporwave-coming-of-age-musical-fantasy/poster-7dd3dbc6078c5033.webp" alt="1980s Vaporwave Musical Fantasy video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Genre: Retro-futuristic coming-of-age, magical realism, musical fantasy Visual language: Cinematic vaporwave photography, late 1980s Americana, analog nostalgia and dreamlike...</summary>
+<summary><strong>Prompt</strong> - Genre: Retro-futuristic coming-of-age, magical realism, musical fantasy Visual language: Cinematic vaporwave photography, late 1980s Americana, analog nostalgia and dreamlike...</summary>
 
 ~~~~text
 Genre: Retro-futuristic coming-of-age, magical realism, musical fantasy
@@ -402,7 +402,7 @@ She still has an entire other side to listen to.
 
 </details>
 
-> **API length note:** Verbatim creator prompt (16,139 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (16,139 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/vaporwave-coming-of-age-musical-fantasy/video-081233addfe2e56e.webm)
 
@@ -410,14 +410,14 @@ She still has an entire other side to listen to.
 
 ---
 
-## 2. Sensitibu — 45s Japanese Hip-Hop Rap MV
+## 2. Sensitibu: 45s Japanese Hip-Hop Rap MV
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/poster-73a0c94480c16181.webp" alt="Sensitibu — 45s Japanese Hip-Hop Rap MV video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/poster-73a0c94480c16181.webp" alt="Sensitibu: 45s Japanese Hip-Hop Rap MV video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — あなたは世界で活躍するプロの映画監督兼MV監督です。『センシティ部』という部活動のラップグループによる、45秒間のヒップホップミュージックビデオを制作してください。メンバーは男性MC、女性MC、恰幅のいいDJの3人です。男性と女性のラップの掛け合い、エネルギッシュなヒップホップパフォーマンス、キレのあるダンス、DJの華麗なスクラッチパフォーマンスを、迫力のあ...</summary>
+<summary><strong>Prompt</strong> - あなたは世界で活躍するプロの映画監督兼MV監督です。『センシティ部』という部活動のラップグループによる、45秒間のヒップホップミュージックビデオを制作してください。メンバーは男性MC、女性MC、恰幅のいいDJの3人です。男性と女性のラップの掛け合い、エネルギッシュなヒップホップパフォーマンス、キレのあるダンス、DJの華麗なスクラッチパフォーマンスを、迫力のあ...</summary>
 
 ~~~~text
 あなたは世界で活躍するプロの映画監督兼MV監督です。『センシティ部』という部活動のラップグループによる、45秒間のヒップホップミュージックビデオを制作してください。メンバーは男性MC、女性MC、恰幅のいいDJの3人です。男性と女性のラップの掛け合い、エネルギッシュなヒップホップパフォーマンス、キレのあるダンス、DJの華麗なスクラッチパフォーマンスを、迫力のある映像で描いてください。

@@ -2,7 +2,7 @@
 
 > 芒草荒野双女剑客 45 秒不间断剑戟决战
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/poster-af27fc48a55811c2.webp" alt="Pampas Field Dual Swordswomen Duel video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/poster-af27fc48a55811c2.webp" alt="Pampas Field Dual Swordswomen Duel video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm)**
 
@@ -84,8 +84,8 @@ No speech, no voiceover, no subtitles. Fast driving taiko drums and sharp shamis
 Bright midday light in every shot. The film never slows down and never settles: it ends on the hit in shot 30, not after it. No shot shows a fighter standing and waiting. YELLOW always has two katana; INK always has one black sword. The straw hat is gone after shot 12; one gold hairpin is gone after shot 14. The first frame is the opening image and the last frame is the closing image; neither picture appears anywhere else. No third person, no animals. No writing anywhere in the film.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (13,373 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (13,373 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

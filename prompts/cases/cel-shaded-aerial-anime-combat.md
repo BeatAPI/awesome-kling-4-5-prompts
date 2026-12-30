@@ -2,7 +2,7 @@
 
 > 纯 2D 赛璐珞剧场版 45 秒空中激战
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/poster-1f29d663f3ebdba2.webp" alt="Cel-Shaded 2D Aerial Anime Combat video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/poster-1f29d663f3ebdba2.webp" alt="Cel-Shaded 2D Aerial Anime Combat video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/cel-shaded-aerial-anime-combat/video-ce7c68d7e9adfdda.webm)**
 
@@ -49,4 +49,4 @@
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

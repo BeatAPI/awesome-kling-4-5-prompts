@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — fantasy
+# Kling 4.5 prompts - fantasy
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
 ## 1. The Painting That Escaped
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-painting-that-escaped/video-71b7a611a1c4c9b9.webm">
-  <img src="../../assets/readme-previews/the-painting-that-escaped.webp" alt="The Painting That Escaped video preview" width="700" />
+  <img src="../../assets/readme-previews/the-painting-that-escaped.webp" alt="The Painting That Escaped video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal...</summary>
+<summary><strong>Prompt</strong> - THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal...</summary>
 
 ~~~~text
 THE PAINTING THAT ESCAPED. Exactly 45 seconds. An original wordless fantasy short, widescreen, one continuous story told in distinct edited shots. The woman who has held a formal pose for centuries finally gets to choose how she is seen. A dry comedy that ends with a candid human laugh.
@@ -46,11 +46,11 @@ Audio: subtle gallery footfalls, cloth and creaking wood, breeze in grass, crisp
 ## 2. Theatrical Dark Fantasy Anime Sequence
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/poster-301ab06ae5468b35.webp" alt="Theatrical Dark Fantasy Anime Sequence video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/poster-301ab06ae5468b35.webp" alt="Theatrical Dark Fantasy Anime Sequence video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Create an EXACTLY 30-SECOND original Japanese theatrical dark fantasy anime sequence. The result must look like a genuine high-budget Japanese anime feature film, with authentic...</summary>
+<summary><strong>Prompt</strong> - Create an EXACTLY 30-SECOND original Japanese theatrical dark fantasy anime sequence. The result must look like a genuine high-budget Japanese anime feature film, with authentic...</summary>
 
 ~~~~text
 Create an EXACTLY 30-SECOND original Japanese theatrical dark fantasy anime sequence.
@@ -229,7 +229,7 @@ The finished result must feel like a scene from a professionally directed, high-
 
 </details>
 
-> **API length note:** Verbatim creator prompt (5,589 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (5,589 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/japanese-dark-fantasy-anime-sequence/video-749e3f39d86b52aa.webm)
 
@@ -237,14 +237,14 @@ The finished result must feel like a scene from a professionally directed, high-
 
 ---
 
-## 3. Chinese Mythology — Jiang Ziya Final Battle
+## 3. Chinese Mythology: Jiang Ziya Final Battle
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/video-9dc06bd35487d4d6.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/poster-93a692486ffd1931.webp" alt="Chinese Mythology — Jiang Ziya Final Battle video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/chinese-mythology-jiang-ziya-aerial-battle/poster-93a692486ffd1931.webp" alt="Chinese Mythology: Jiang Ziya Final Battle video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。 四位角色与神兽身份从头到尾严格固定，绝不互相变形或融合： -...</summary>
+<summary><strong>Prompt</strong> - 45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。 四位角色与神兽身份从头到尾严格固定，绝不互相变形或融合： -...</summary>
 
 ~~~~text
 45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。
@@ -281,14 +281,14 @@ The finished result must feel like a scene from a professionally directed, high-
 
 ---
 
-## 4. Nami Prism Fujita — The Sunlight Weaver
+## 4. Nami Prism Fujita: The Sunlight Weaver
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/poster-6afaeb1f094eb8af.webp" alt="Nami Prism Fujita — The Sunlight Weaver video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/poster-6afaeb1f094eb8af.webp" alt="Nami Prism Fujita: The Sunlight Weaver video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Cinematic Japanese semi-realistic 3D CG animated feature: luminous summer light, soft bloom, glossy hair strands, real cloth motion, vivid saturated summer colours, dynamic action...</summary>
+<summary><strong>Prompt</strong> - Cinematic Japanese semi-realistic 3D CG animated feature: luminous summer light, soft bloom, glossy hair strands, real cloth motion, vivid saturated summer colours, dynamic action...</summary>
 
 ~~~~text
 Cinematic Japanese semi-realistic 3D CG animated feature: luminous summer light, soft bloom, glossy hair strands, real cloth motion, vivid saturated summer colours, dynamic action animation with fast camera moves and motion blur. Animate from the start frame to the end frame and keep both characters, the coastal train, the cliffside viaduct and the rendering style exactly as in the frames. Nami is the auburn-haired woman in the coral-red silk jacket and white pleated skirt; Ren is the dark-haired man in the mint-white shirt and navy vest.
@@ -312,7 +312,7 @@ SOUND BED, whole piece: roaring coastal train wheels on steel, rushing sea wind,
 
 </details>
 
-> **API length note:** Verbatim creator prompt (6,319 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (6,319 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm)
 
@@ -323,11 +323,11 @@ SOUND BED, whole piece: roaring coastal train wheels on steel, rushing sea wind,
 ## 5. The Liquid Memory Aqueducts of Zaghouan
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/video-b5353c02620946c4.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/poster-72764663c19fdb4b.webp" alt="The Liquid Memory Aqueducts of Zaghouan video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/liquid-memory-aqueducts-of-zaghouan/poster-72764663c19fdb4b.webp" alt="The Liquid Memory Aqueducts of Zaghouan video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — title: The Liquid Memory Aqueducts of Zaghouan style: Cinematic Surrealism, Cyber-Organic Alchemy, Unreal Engine 5 rendering style, 8k resolution, photorealistic, architectural...</summary>
+<summary><strong>Prompt</strong> - title: The Liquid Memory Aqueducts of Zaghouan style: Cinematic Surrealism, Cyber-Organic Alchemy, Unreal Engine 5 rendering style, 8k resolution, photorealistic, architectural...</summary>
 
 ~~~~text
 title: The Liquid Memory Aqueducts of Zaghouan
@@ -349,14 +349,14 @@ title: The Liquid Memory Aqueducts of Zaghouan
 
 ---
 
-## 6. Fire Seeds — Painterly Forest Anime Duel
+## 6. Fire Seeds: Painterly Forest Anime Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds — Painterly Forest Anime Duel video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds: Painterly Forest Anime Duel video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines,...</summary>
+<summary><strong>Prompt</strong> - Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines,...</summary>
 
 ~~~~text
 Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
@@ -385,14 +385,14 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 ---
 
-## 7. Floating Stone Arena — Oriental Fantasy Duel
+## 7. Floating Stone Arena: Oriental Fantasy Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/video-933835aedc94dbbf.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/poster-6b8afc072ad5a4b7.webp" alt="Floating Stone Arena — Oriental Fantasy Duel video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/poster-6b8afc072ad5a4b7.webp" alt="Floating Stone Arena: Oriental Fantasy Duel video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
+<summary><strong>Prompt</strong> - 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
 
 ~~~~text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。

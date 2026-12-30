@@ -2,7 +2,7 @@
 
 > 2010 年电视摔角转播风搞笑擂台对决
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/poster-896776a15daeda48.webp" alt="2010 TV Wrestling Broadcast Comedy Bout video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/poster-896776a15daeda48.webp" alt="2010 TV Wrestling Broadcast Comedy Bout video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm)**
 
@@ -28,4 +28,4 @@ Commentary. “HE’S TYING HIS SHOE! HE’S TYING HIS SHOE!” Then, over the b
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)
