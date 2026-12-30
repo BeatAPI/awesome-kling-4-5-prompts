@@ -1,8 +1,8 @@
-# The Backyard Milk-Crate Launch — Handheld Clip
+# The Backyard Milk-Crate Launch: Handheld Clip
 
 > 后院牛奶箱起飞搞笑手持手机短视频
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/poster-763b41c3c5d6bbfe.webp" alt="The Backyard Milk-Crate Launch — Handheld Clip video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/poster-763b41c3c5d6bbfe.webp" alt="The Backyard Milk-Crate Launch: Handheld Clip video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm)**
 
@@ -32,4 +32,4 @@ title: The Backyard Milk-Crate Launch
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

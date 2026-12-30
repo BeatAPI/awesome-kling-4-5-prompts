@@ -1,8 +1,8 @@
-# She Found Out His Secret — 35mm Thriller
+# She Found Out His Secret: 35mm Thriller
 
 > 35mm 胶片悬疑短片《他死后的秘密》
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret — 35mm Thriller video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret: 35mm Thriller video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm)**
 
@@ -56,4 +56,4 @@ No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, 
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

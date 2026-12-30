@@ -1,8 +1,8 @@
-# Crimson Thunder — 2D Anime Fight
+# Crimson Thunder: 2D Anime Fight
 
 > 《猩红雷霆》剧场版 2D 动作打斗
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm"><img src="../../assets/readme-previews/crimson-thunder-theatrical-anime-fight.webp" alt="Crimson Thunder — 2D Anime Fight video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm"><img src="../../assets/readme-previews/crimson-thunder-theatrical-anime-fight.webp" alt="Crimson Thunder: 2D Anime Fight video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm)**
 
@@ -59,4 +59,4 @@ Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cin
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

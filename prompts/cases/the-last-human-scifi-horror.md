@@ -1,8 +1,8 @@
-# The Last Human — Sci-Fi Horror
+# The Last Human: Sci-Fi Horror
 
 > 《最后的人类》写实科幻恐怖短片
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human — Sci-Fi Horror video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human: Sci-Fi Horror video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm)**
 
@@ -33,4 +33,4 @@ Only the six specified lines, each once, correct speaker and accurate lip sync. 
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

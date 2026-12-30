@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — vlog
+# Kling 4.5 prompts - vlog
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
-## 1. The Backyard Milk-Crate Launch — Handheld Clip
+## 1. The Backyard Milk-Crate Launch: Handheld Clip
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/poster-763b41c3c5d6bbfe.webp" alt="The Backyard Milk-Crate Launch — Handheld Clip video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/poster-763b41c3c5d6bbfe.webp" alt="The Backyard Milk-Crate Launch: Handheld Clip video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — title: The Backyard Milk-Crate Launch style: Raw Handheld Smartphone Video Freeze-Frame, Candid Viral Fail Clip, Unpolished Documentary Realism, Authentic Amateur Footage...</summary>
+<summary><strong>Prompt</strong> - title: The Backyard Milk-Crate Launch style: Raw Handheld Smartphone Video Freeze-Frame, Candid Viral Fail Clip, Unpolished Documentary Realism, Authentic Amateur Footage...</summary>
 
 ~~~~text
 title: The Backyard Milk-Crate Launch

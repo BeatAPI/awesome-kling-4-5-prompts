@@ -2,7 +2,7 @@
 
 > 45 秒手绘二维水浒武松景阳冈打虎
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/poster-5254465016075b1d.webp" alt="Wu Song vs. the Tiger on Jingyang Ridge video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/poster-5254465016075b1d.webp" alt="Wu Song vs. the Tiger on Jingyang Ridge video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm)**
 
@@ -45,4 +45,4 @@ Use only synchronized sounds of the forest, breathing and physical contact. Let 
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

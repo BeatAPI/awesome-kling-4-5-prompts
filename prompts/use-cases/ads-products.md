@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — Ads & Products
+# Kling 4.5 prompts - Ads & Products
 
-[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
+[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts)
 
-## 1. Early-2000s Seinen Editorial — Woman in Red
+## 1. Early-2000s Seinen Editorial: Woman in Red
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/poster-0f0e818cbe5b3502.webp" alt="Early-2000s Seinen Editorial — Woman in Red video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/poster-0f0e818cbe5b3502.webp" alt="Early-2000s Seinen Editorial: Woman in Red video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 📌 PROMPT 1 (Girl map): A single, very graphic widescreen 16:9 anime opening shot in early-2000s Japanese seinen sports animation. Design an original new composition based on the...</summary>
+<summary><strong>Prompt</strong> - 📌 PROMPT 1 (Girl map): A single, very graphic widescreen 16:9 anime opening shot in early-2000s Japanese seinen sports animation. Design an original new composition based on the...</summary>
 
 ~~~~text
 📌 PROMPT 1 (Girl map):
@@ -166,7 +166,7 @@ action_visual: Red dusts off her hands with two brisk swipes, flicks her hair ba
 
 </details>
 
-> **API length note:** Verbatim creator prompt (9,647 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (9,647 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/early-2000s-seinen-woman-in-red/video-ef28632ff771d538.webm)
 

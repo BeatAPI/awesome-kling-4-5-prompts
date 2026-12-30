@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — Stories & Films
+# Kling 4.5 prompts - Stories & Films
 
-[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
+[← Back to README](../../README.md) · [All 53 examples](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts)
 
 ## 1. Tabby Cat Ramen Stall on a Rainy Night
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/video-d03dbe2f0c53ec05.webm">
-  <img src="../../assets/readme-previews/rainy-night-tabby-cat-ramen-stall.webp" alt="Tabby Cat Ramen Stall on a Rainy Night video preview" width="700" />
+  <img src="../../assets/readme-previews/rainy-night-tabby-cat-ramen-stall.webp" alt="Tabby Cat Ramen Stall on a Rainy Night video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.</summary>
+<summary><strong>Prompt</strong> - A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.</summary>
 
 ~~~~text
 A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.
@@ -23,14 +23,14 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 
 ---
 
-## 2. The Last Summoning — Cosmic Horror
+## 2. The Last Summoning: Cosmic Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp" alt="The Last Summoning — Cosmic Horror video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp" alt="The Last Summoning: Cosmic Horror video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Genre: Cinematic dark fantasy, cosmic horror Visual language: Photorealistic dark fantasy with monumental scale, grounded physicality and atmospheric storytelling. Shot on ARRI...</summary>
+<summary><strong>Prompt</strong> - Genre: Cinematic dark fantasy, cosmic horror Visual language: Photorealistic dark fantasy with monumental scale, grounded physicality and atmospheric storytelling. Shot on ARRI...</summary>
 
 ~~~~text
 Genre: Cinematic dark fantasy, cosmic horror
@@ -327,7 +327,7 @@ The entire sequence is built around a progressive transfer of power. The necroma
 
 </details>
 
-> **API length note:** Verbatim creator prompt (13,318 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (13,318 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/video-78cf67e55b93e060.webm)
 
@@ -338,11 +338,11 @@ The entire sequence is built around a progressive transfer of power. The necroma
 ## 3. North Yorkshire Lifeboat Station One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/video-0af877253629b8e9.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/north-yorkshire-lifeboat-station-one-take/poster-c702ad429f41c9f3.webp" alt="North Yorkshire Lifeboat Station One-Take video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the...</summary>
+<summary><strong>Prompt</strong> - INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the...</summary>
 
 ~~~~text
 INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the whole way, at chest height on a 28mm lens, never more than three meters from the nearest person.
@@ -377,11 +377,11 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 ## 4. Gothic Bedroom Hand & Book Monologue
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/video-49657a1171f3b17b.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/poster-65590bfe7112c9d5.webp" alt="Gothic Bedroom Hand &amp; Book Monologue video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/gothic-bedroom-hand-and-book-monologue/poster-65590bfe7112c9d5.webp" alt="Gothic Bedroom Hand &amp; Book Monologue video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — She walks towards her bed. The hand slowly follows her before retreating to its resting place. She sits on the edge of the bed, picks up a book and opens it. She pauses briefly,...</summary>
+<summary><strong>Prompt</strong> - She walks towards her bed. The hand slowly follows her before retreating to its resting place. She sits on the edge of the bed, picks up a book and opens it. She pauses briefly,...</summary>
 
 ~~~~text
 She walks towards her bed. The hand slowly follows her before retreating to its resting place. She sits on the edge of the bed, picks up a book and opens it. She pauses briefly, gathering her thoughts before slowly reading a passage aloud.
@@ -407,14 +407,14 @@ Suddenly, a knock at the door breaks the silence. Startled, she turns sharply to
 
 ---
 
-## 5. Enduring Love & Memory — 45s Short Film
+## 5. Enduring Love & Memory: 45s Short Film
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory — 45s Short Film video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/poster-03e5090e465749ac.webp" alt="Enduring Love &amp; Memory: 45s Short Film video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — STYLE Create an emotionally extraordinary 45-second live-action cinematic short film about enduring love, memory, grief and unexpected human kindness. The film should feel like an...</summary>
+<summary><strong>Prompt</strong> - STYLE Create an emotionally extraordinary 45-second live-action cinematic short film about enduring love, memory, grief and unexpected human kindness. The film should feel like an...</summary>
 
 ~~~~text
 STYLE
@@ -689,7 +689,7 @@ The second spoon should communicate that sometimes the kindest thing a person ca
 
 </details>
 
-> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (14,415 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/enduring-love-and-memory-short-film/video-b698c11895b88517.webm)
 
@@ -697,14 +697,14 @@ The second spoon should communicate that sometimes the kindest thing a person ca
 
 ---
 
-## 6. The Last Human — Sci-Fi Horror
+## 6. The Last Human: Sci-Fi Horror
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/video-2a0502c8b01d1066.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human — Sci-Fi Horror video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-human-scifi-horror/poster-e5836527f8c81288.webp" alt="The Last Human: Sci-Fi Horror video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — THE LAST HUMAN. 45 seconds, widescreen 16:9, live action cinematic sci-fi horror, 24fps feel. Start on the supplied exact frame. A complete scene with deliberate hard cuts,...</summary>
+<summary><strong>Prompt</strong> - THE LAST HUMAN. 45 seconds, widescreen 16:9, live action cinematic sci-fi horror, 24fps feel. Start on the supplied exact frame. A complete scene with deliberate hard cuts,...</summary>
 
 ~~~~text
 THE LAST HUMAN. 45 seconds, widescreen 16:9, live action cinematic sci-fi horror, 24fps feel. Start on the supplied exact frame. A complete scene with deliberate hard cuts, precise English dialogue, natural location sound and a final unnerving reversal. Earth, 3037. Never display the title or year.
@@ -731,11 +731,11 @@ Only the six specified lines, each once, correct speaker and accurate lip sync. 
 ## 7. Rainy Evening Family Dinner Drama
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/video-0976ba634d4136fd.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/poster-c1e561761f816672.webp" alt="Rainy Evening Family Dinner Drama video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-evening-family-dinner-drama/poster-c1e561761f816672.webp" alt="Rainy Evening Family Dinner Drama video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — [Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white...</summary>
+<summary><strong>Prompt</strong> - [Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white...</summary>
 
 ~~~~text
 [Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white tablecloth, a roast chicken, vegetables and a bottle of red wine, two lit candles, a low warm pendant lamp above the table, rain streaming down a dark window in the background, family photos on the wall. Warm amber light on the faces, deep soft shadows. Multiple shots with hard cuts. Clear lip sync. No music, no text on screen, no subtitles.
@@ -782,14 +782,14 @@ LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a li
 
 ---
 
-## 8. The Golden Lane — 24-Shot Bowling Story
+## 8. The Golden Lane: 24-Shot Bowling Story
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane — 24-Shot Bowling Story video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane: 24-Shot Bowling Story video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — THE GOLDEN LANE 30 seconds, 24 shots, 16:9, 24 fps. Use @Image1 as the exact first frame and visual reference for Moth, the Pinsetters, their boss and the bowling alley. Preserve...</summary>
+<summary><strong>Prompt</strong> - THE GOLDEN LANE 30 seconds, 24 shots, 16:9, 24 fps. Use @Image1 as the exact first frame and visual reference for Moth, the Pinsetters, their boss and the bowling alley. Preserve...</summary>
 
 ~~~~text
 THE GOLDEN LANE
@@ -837,7 +837,7 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 </details>
 
-> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm)
 
@@ -845,14 +845,14 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 ---
 
-## 9. Final Second — Hand-Drawn Basketball Climax
+## 9. Final Second: Hand-Drawn Basketball Climax
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/video-42cd1afd13cb1834.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/poster-b6a0d2416693c5fb.webp" alt="Final Second — Hand-Drawn Basketball Climax video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/final-second-basketball-anime-climax/poster-b6a0d2416693c5fb.webp" alt="Final Second: Hand-Drawn Basketball Climax video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。...</summary>
+<summary><strong>Prompt</strong> - 原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。...</summary>
 
 ~~~~text
 原创日系二维手绘篮球动画电影《终场一秒》的一整段比赛高潮，成年职业男子决赛，最后两个攻防回合，打完比赛再结束。上半段白队王牌迎着深青队5号的封盖强力扣篮反超一分，下半段深青队5号从失利中反击，压哨后撤步超远三分空心绝杀。两次攻防互为镜像，第一次主角的手差一厘米没碰到球，最后轮到对方的手差一厘米。一个球馆，同一批球员，橙色篮球只有一颗。
@@ -886,14 +886,14 @@ No music in the generated scene. No dialogue, subtitles or narration. Keep the p
 
 ---
 
-## 10. She Found Out His Secret — 35mm Thriller
+## 10. She Found Out His Secret: 35mm Thriller
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret — 35mm Thriller video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret: 35mm Thriller video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
+<summary><strong>Prompt</strong> - FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
 
 ~~~~text
 FORMAT
@@ -940,14 +940,14 @@ No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, 
 
 ---
 
-## 11. Endless Train Doors — 45s Continuous Shot
+## 11. Endless Train Doors: 45s Continuous Shot
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors — 45s Continuous Shot video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors: 45s Continuous Shot video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
+<summary><strong>Prompt</strong> - One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
 
 ~~~~text
 One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through opens onto a different place. The feeling of the whole: LENA starts out frightened that she is too late; each place tries to stop LENA and LENA gets through by a hair; in the desert LENA runs for her life; LENA reaches the train with nothing left, and the train takes LENA away into the dark. No words are spoken. Before THE GUESTS, LENA is the only person seen, and the red bus is the only vehicle.
@@ -985,7 +985,7 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 </details>
 
-> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)
 
@@ -993,14 +993,14 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 ---
 
-## 12. The Christmas Delivery — Blue Hour One-Take
+## 12. The Christmas Delivery: Blue Hour One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery — Blue Hour One-Take video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery: Blue Hour One-Take video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
+<summary><strong>Prompt</strong> - LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
 
 ~~~~text
 LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur.
@@ -1027,14 +1027,14 @@ KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landma
 
 ---
 
-## 13. Red Hoodie Skater — Stylized 3D Anime
+## 13. Red Hoodie Skater: Stylized 3D Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/video-8197b24d93937771.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp" alt="Red Hoodie Skater — Stylized 3D Anime video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp" alt="Red Hoodie Skater: Stylized 3D Anime video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes....</summary>
+<summary><strong>Prompt</strong> - Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes....</summary>
 
 ~~~~text
 Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.
@@ -1071,11 +1071,11 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 ## 14. Arthurian Medieval Britain Historical Epic
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial...</summary>
+<summary><strong>Prompt</strong> - 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial...</summary>
 
 ~~~~text
 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial cuts. Escalating physical danger, human vulnerability and instinctive courage.
@@ -1126,7 +1126,7 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 
 </details>
 
-> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm)
 
@@ -1137,11 +1137,11 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 ## 15. Yuasa-Style Fisheye Orc Black Market Fight
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/video-547c71dfa6ea56e2.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/poster-f881d26bff97475d.webp" alt="Yuasa-Style Fisheye Orc Black Market Fight video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/poster-f881d26bff97475d.webp" alt="Yuasa-Style Fisheye Orc Black Market Fight video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 【影片定位与汤浅政明核心视觉美学】 45秒极具狂气与野性张力的动作对战动画长片（16:9宽银幕），严格从首帧中世纪兽人黑市的对峙画面无缝启程，全程深度融合日本动画导演汤浅政明式的极致运镜与视听美学：拒绝平庸稳定的常规机位，大量运用12mm极端鱼眼广角畸变、反重力自由旋转长镜头、充满弹性张力的动态形变与多重高速残影（Smear...</summary>
+<summary><strong>Prompt</strong> - 【影片定位与汤浅政明核心视觉美学】 45秒极具狂气与野性张力的动作对战动画长片（16:9宽银幕），严格从首帧中世纪兽人黑市的对峙画面无缝启程，全程深度融合日本动画导演汤浅政明式的极致运镜与视听美学：拒绝平庸稳定的常规机位，大量运用12mm极端鱼眼广角畸变、反重力自由旋转长镜头、充满弹性张力的动态形变与多重高速残影（Smear...</summary>
 
 ~~~~text
 【影片定位与汤浅政明核心视觉美学】
@@ -1193,11 +1193,11 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 ## 16. Decisive College Volleyball Rally Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid...</summary>
+<summary><strong>Prompt</strong> - Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid...</summary>
 
 ~~~~text
 Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid sakuga action, sharp tapered ink, expressive faces with sweat, rich cel shadows, warm sun shafts in dusty air, sparkling varnished maple, teal court perimeter. Original adult male athletes. Petrol teal team with cream diagonal shoulder stripe attacks from LEFT toward RIGHT, opponents in deep wine red beyond the net on RIGHT. One blue and yellow volleyball throughout. No titles, text, logos or overlays.
@@ -1222,11 +1222,11 @@ Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor 
 ## 17. TV Anime High-Speed Action Clash
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/video-44a77a05953bccef.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/poster-2a1e3b77a8be9ae3.webp" alt="TV Anime High-Speed Action Clash video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/poster-2a1e3b77a8be9ae3.webp" alt="TV Anime High-Speed Action Clash video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school...</summary>
+<summary><strong>Prompt</strong> - High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school...</summary>
 
 ~~~~text
 High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school girls in navy blazer school uniforms battle at full speed on a school rooftop at sunset, orange sky, chain-link fence and water tank in the background. Girl A: long golden-blonde hair whipping in the wind, bright confident grin, fights with fast powerful kicks, leaves trails of golden light. Girl B: short straight black hair with blunt bangs, cool calm expression, fights with lightning-fast palm strikes and dodges, leaves trails of blue light. They dash at each other and clash in the center; a shockwave ripples outward and the fence rattles. They exchange a flurry of blurred strikes too fast to follow, each hit flashing as a white impact frame. Girl B ducks under a spinning kick and counters; Girl A flips backward over her, lands on the fence, and launches off it again. The camera whips around them in a fast 360-degree orbit, then snaps to a low angle as both freeze mid-air, fists and foot meeting with a huge burst of gold and blue light. Fast cuts, motion blur, smears, debris and dust flying, hair and ribbons fluttering, intense dynamic motion, fluid animation.

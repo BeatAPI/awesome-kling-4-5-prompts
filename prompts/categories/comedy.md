@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — comedy
+# Kling 4.5 prompts - comedy
 
 [← Back to README](../../README.md) · [All 53 examples](../README.md)
 
-## 1. Late for School — Comedy Anime Short
+## 1. Late for School: Comedy Anime Short
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/video-a978219a909069b7.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/poster-68440423c27603f7.webp" alt="Late for School — Comedy Anime Short video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/poster-68440423c27603f7.webp" alt="Late for School: Comedy Anime Short video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — LATE FOR SCHOOL — COMEDY ANIME SHORT **Duration:** 45 seconds **Aspect Ratio:** 16:9 **Visual Style:** Premium hand-drawn 2D Japanese comedy anime, vibrant colors, expressive...</summary>
+<summary><strong>Prompt</strong> - LATE FOR SCHOOL — COMEDY ANIME SHORT **Duration:** 45 seconds **Aspect Ratio:** 16:9 **Visual Style:** Premium hand-drawn 2D Japanese comedy anime, vibrant colors, expressive...</summary>
 
 ~~~~text
 LATE FOR SCHOOL — COMEDY ANIME SHORT
@@ -118,7 +118,7 @@ No random actions, no teleportation, no character redesign, no distorted anatomy
 
 </details>
 
-> **API length note:** Verbatim creator prompt (5,442 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (5,442 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/late-for-school-comedy-anime-short/video-a978219a909069b7.webm)
 
@@ -129,11 +129,11 @@ No random actions, no teleportation, no character redesign, no distorted anatomy
 ## 2. Retro 3D Puppet Pier Slapstick Comedy
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/video-db5659c25c053126.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/poster-5720f22624def658.webp" alt="Retro 3D Puppet Pier Slapstick Comedy video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/poster-5720f22624def658.webp" alt="Retro 3D Puppet Pier Slapstick Comedy video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
+<summary><strong>Prompt</strong> - 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
 
 ~~~~text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -160,11 +160,11 @@ No random actions, no teleportation, no character redesign, no distorted anatomy
 ## 3. Christmas Kitchen Elf Turkey Heist (45s)
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-elf-turkey-heist-45s/video-b88b9fb48a8b9db7.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-elf-turkey-heist-45s/poster-ca617c8a27e35f48.webp" alt="Christmas Kitchen Elf Turkey Heist (45s) video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-elf-turkey-heist-45s/poster-ca617c8a27e35f48.webp" alt="Christmas Kitchen Elf Turkey Heist (45s) video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 45-second photorealistic slapstick Christmas comedy in a cozy home kitchen decorated with pine garland and warm fairy lights, vertical 9:16. Characters stay consistent throughout:...</summary>
+<summary><strong>Prompt</strong> - 45-second photorealistic slapstick Christmas comedy in a cozy home kitchen decorated with pine garland and warm fairy lights, vertical 9:16. Characters stay consistent throughout:...</summary>
 
 ~~~~text
 45-second photorealistic slapstick Christmas comedy in a cozy home kitchen decorated with pine garland and warm fairy lights, vertical 9:16. Characters stay consistent throughout: Chef Will in a cranberry-red chef jacket, tartan apron and tall white toque with candy-cane band; a tiny 12-inch elf with a salt-and-pepper beard, red-and-green jester hat with gold jingle bells, green tunic, striped tights and curly-toed shoes.
@@ -189,11 +189,11 @@ No random actions, no teleportation, no character redesign, no distorted anatomy
 ## 4. Christmas Kitchen Turkey Sneak (10s Beat)
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-turkey-sneak-10s/video-7e505765febeccf3.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-turkey-sneak-10s/poster-5d2c3e1492db1727.webp" alt="Christmas Kitchen Turkey Sneak (10s Beat) video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/christmas-kitchen-turkey-sneak-10s/poster-5d2c3e1492db1727.webp" alt="Christmas Kitchen Turkey Sneak (10s Beat) video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — What happens in the video: 0–3s: Will sets down the steaming turkey platter, does a chef's kiss and turns around to grab some rosemary. 3–6s: Tiny DB sneaks out from behind the...</summary>
+<summary><strong>Prompt</strong> - What happens in the video: 0–3s: Will sets down the steaming turkey platter, does a chef's kiss and turns around to grab some rosemary. 3–6s: Tiny DB sneaks out from behind the...</summary>
 
 ~~~~text
 What happens in the video:

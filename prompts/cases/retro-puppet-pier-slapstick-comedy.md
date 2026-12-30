@@ -2,7 +2,7 @@
 
 > 码头复古立体木偶 45 秒无对白荒诞闹剧
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/video-db5659c25c053126.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/poster-5720f22624def658.webp" alt="Retro 3D Puppet Pier Slapstick Comedy video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/video-db5659c25c053126.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/poster-5720f22624def658.webp" alt="Retro 3D Puppet Pier Slapstick Comedy video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/video-db5659c25c053126.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/video-db5659c25c053126.webm)**
 
@@ -33,4 +33,4 @@
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

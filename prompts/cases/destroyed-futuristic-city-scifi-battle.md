@@ -2,7 +2,7 @@
 
 > 废墟未来都市科幻动作大战
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm"><img src="../../assets/readme-previews/destroyed-futuristic-city-scifi-battle.webp" alt="Destroyed Futuristic City Sci-Fi Action video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm"><img src="../../assets/readme-previews/destroyed-futuristic-city-scifi-battle.webp" alt="Destroyed Futuristic City Sci-Fi Action video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm)**
 
@@ -44,4 +44,4 @@ AUDIO: Epic sci-fi orchestral music, mechanical locking sounds, hydraulic moveme
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

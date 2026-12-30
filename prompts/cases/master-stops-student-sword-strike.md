@@ -2,7 +2,7 @@
 
 > 师父纹丝不动化解徒弟全力一击
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/video-43118120c253b700.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/poster-9d8a5a8d5c3edc1a.webp" alt="Master Stops Student's Strongest Strike video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/video-43118120c253b700.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/poster-9d8a5a8d5c3edc1a.webp" alt="Master Stops Student's Strongest Strike video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/video-43118120c253b700.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/video-43118120c253b700.webm)**
 
@@ -23,4 +23,4 @@ High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrou
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

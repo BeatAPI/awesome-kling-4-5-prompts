@@ -2,7 +2,7 @@
 
 > 雪夜圣诞深蓝与金红光效动漫激战
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/video-a54eec0d9362906f.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/poster-dc22c47a04535daf.webp" alt="Snowy Christmas Night Anime Fight Edit video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/video-a54eec0d9362906f.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/poster-dc22c47a04535daf.webp" alt="Snowy Christmas Night Anime Fight Edit video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/video-a54eec0d9362906f.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/video-a54eec0d9362906f.webm)**
 
@@ -34,4 +34,4 @@ About 25 to 30 cuts in total. Mix wide shots, close-ups and extreme close-ups. S
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

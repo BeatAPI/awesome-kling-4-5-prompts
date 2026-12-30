@@ -2,7 +2,7 @@
 
 > 10 秒剧场版高校排球决胜回合动画
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm)**
 
@@ -31,4 +31,4 @@ Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor 
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

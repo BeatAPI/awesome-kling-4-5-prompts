@@ -1,8 +1,8 @@
-# Endless Train Doors — 45s Continuous Shot
+# Endless Train Doors: 45s Continuous Shot
 
 > 追赶驶离列车与无限门扉 45 秒一镜到底
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors — 45s Continuous Shot video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors: 45s Continuous Shot video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)**
 
@@ -51,8 +51,8 @@ SOUND: running shoes and hard breathing; six doors opening; a tree crashing, one
 EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, logos, lettering, signs, any cut or dissolve, a second woman in a red coat, people on the platform, lamps on the back of the train.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

@@ -1,8 +1,8 @@
-# The Golden Lane — 24-Shot Bowling Story
+# The Golden Lane: 24-Shot Bowling Story
 
 > 《黄金球道》24 镜头保龄球馆短片
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane — 24-Shot Bowling Story video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/poster-6bdc53c659a86831.webp" alt="The Golden Lane: 24-Shot Bowling Story video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/the-golden-lane-bowling-alley-short/video-efba966ba9d42dfc.webm)**
 
@@ -61,8 +61,8 @@ AUDIO
 No music in the generated scene. No dialogue, subtitles or narration. Keep the painted world close and physical. Give the sticker world crisp paper snaps, exaggerated air movement and sharply separated impacts. Stretch each bullet-time passage into muffled low thuds with brief whistles at different depths. Restore the natural room sound at the final flash. Leave the last two seconds entirely clear except for the fluorescent hum.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (13,125 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)

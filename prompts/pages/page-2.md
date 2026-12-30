@@ -1,15 +1,15 @@
-# Kling 4.5 Preview prompts — page 2
+# Kling 4.5 prompts - page 2
 
 [← Page 1](./page-1.md) · [All 53 prompts](../README.md) · [Page 3 →](./page-3.md)
 
-## 26. She Found Out His Secret — 35mm Thriller
+## 26. She Found Out His Secret: 35mm Thriller
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/video-2d36a168aedbb271.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret — 35mm Thriller video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/she-found-out-his-secret-thriller/poster-bcbf3770a4f80cc8.webp" alt="She Found Out His Secret: 35mm Thriller video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
+<summary><strong>Prompt</strong> - FORMAT Real human actors filmed with a real camera. This is live-action footage, NOT animation, NOT 3D, NOT a cartoon. Shot on a cinema camera with a 35 mm lens, natural film...</summary>
 
 ~~~~text
 FORMAT
@@ -56,14 +56,14 @@ No animation, no cartoon, no 3D render, no plastic skin, no blood, no injuries, 
 
 ---
 
-## 27. Fire Seeds — Painterly Forest Anime Duel
+## 27. Fire Seeds: Painterly Forest Anime Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/video-86a81737ba44482f.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds — Painterly Forest Anime Duel video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/fire-seeds-painterly-forest-duel/poster-da8c209fd2ba9489.webp" alt="Fire Seeds: Painterly Forest Anime Duel video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines,...</summary>
+<summary><strong>Prompt</strong> - Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines,...</summary>
 
 ~~~~text
 Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
@@ -92,14 +92,14 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 ---
 
-## 28. Endless Train Doors — 45s Continuous Shot
+## 28. Endless Train Doors: 45s Continuous Shot
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors — 45s Continuous Shot video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/poster-6264fe6a9729bdb8.webp" alt="Endless Train Doors: 45s Continuous Shot video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
+<summary><strong>Prompt</strong> - One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through...</summary>
 
 ~~~~text
 One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through opens onto a different place. The feeling of the whole: LENA starts out frightened that she is too late; each place tries to stop LENA and LENA gets through by a hair; in the desert LENA runs for her life; LENA reaches the train with nothing left, and the train takes LENA away into the dark. No words are spoken. Before THE GUESTS, LENA is the only person seen, and the red bus is the only vehicle.
@@ -137,7 +137,7 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 </details>
 
-> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (21,959 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/endless-train-doors-45s-one-take/video-679bee1e5b839e43.webm)
 
@@ -148,11 +148,11 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 ## 29. Anamorphic Handheld Action One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/video-4dcc3ed8e17dc6b1.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/poster-1c1f341b11f4b827.webp" alt="Anamorphic Handheld Action One-Take video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/anamorphic-handheld-action-choreography/poster-1c1f341b11f4b827.webp" alt="Anamorphic Handheld Action One-Take video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — STYLE: photoreal live-action action film, anamorphic lens, practical lighting, natural motion blur, fine grain. One continuous handheld shot, no cuts. Slow motion only for 0.3...</summary>
+<summary><strong>Prompt</strong> - STYLE: photoreal live-action action film, anamorphic lens, practical lighting, natural motion blur, fine grain. One continuous handheld shot, no cuts. Slow motion only for 0.3...</summary>
 
 ~~~~text
 STYLE: photoreal live-action action film, anamorphic lens, practical lighting, natural motion blur, fine grain. One continuous handheld shot, no cuts. Slow motion only for 0.3 seconds on the two biggest impacts.
@@ -177,14 +177,14 @@ KEEP OUT: cuts, blood, wounds, knives, guns, readable text, logos, real people o
 
 ---
 
-## 30. The Christmas Delivery — Blue Hour One-Take
+## 30. The Christmas Delivery: Blue Hour One-Take
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/video-ea9ed57788bf79ee.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery — Blue Hour One-Take video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-old-town-christmas-delivery/poster-94d85a31d98b1eb7.webp" alt="The Christmas Delivery: Blue Hour One-Take video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
+<summary><strong>Prompt</strong> - LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur. REFERENCES: none, text only. SETUP: Snowy old-town street at blue hour, shop...</summary>
 
 ~~~~text
 LOOK: photoreal cinematic image, natural color, soft contrast, fine grain, natural motion blur.
@@ -211,14 +211,14 @@ KEEP OUT: cuts, time jumps, readable signs or labels, logos, recognizable landma
 
 ---
 
-## 31. Red Hoodie Skater — Stylized 3D Anime
+## 31. Red Hoodie Skater: Stylized 3D Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/video-8197b24d93937771.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp" alt="Red Hoodie Skater — Stylized 3D Anime video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/red-hoodie-skater-stylized-3d-anime/poster-0633cbc24b587cd0.webp" alt="Red Hoodie Skater: Stylized 3D Anime video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes....</summary>
+<summary><strong>Prompt</strong> - Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes....</summary>
 
 ~~~~text
 Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.
@@ -252,14 +252,14 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 ---
 
-## 32. The Backyard Milk-Crate Launch — Handheld Clip
+## 32. The Backyard Milk-Crate Launch: Handheld Clip
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/video-50559a613b38c302.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/poster-763b41c3c5d6bbfe.webp" alt="The Backyard Milk-Crate Launch — Handheld Clip video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/backyard-milk-crate-launch-viral-fail/poster-763b41c3c5d6bbfe.webp" alt="The Backyard Milk-Crate Launch: Handheld Clip video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — title: The Backyard Milk-Crate Launch style: Raw Handheld Smartphone Video Freeze-Frame, Candid Viral Fail Clip, Unpolished Documentary Realism, Authentic Amateur Footage...</summary>
+<summary><strong>Prompt</strong> - title: The Backyard Milk-Crate Launch style: Raw Handheld Smartphone Video Freeze-Frame, Candid Viral Fail Clip, Unpolished Documentary Realism, Authentic Amateur Footage...</summary>
 
 ~~~~text
 title: The Backyard Milk-Crate Launch
@@ -282,14 +282,14 @@ title: The Backyard Milk-Crate Launch
 
 ---
 
-## 33. Sensitibu — 45s Japanese Hip-Hop Rap MV
+## 33. Sensitibu: 45s Japanese Hip-Hop Rap MV
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/video-b39ad6e9d3c9d25c.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/poster-73a0c94480c16181.webp" alt="Sensitibu — 45s Japanese Hip-Hop Rap MV video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/sensitibu-japanese-hiphop-rap-mv/poster-73a0c94480c16181.webp" alt="Sensitibu: 45s Japanese Hip-Hop Rap MV video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — あなたは世界で活躍するプロの映画監督兼MV監督です。『センシティ部』という部活動のラップグループによる、45秒間のヒップホップミュージックビデオを制作してください。メンバーは男性MC、女性MC、恰幅のいいDJの3人です。男性と女性のラップの掛け合い、エネルギッシュなヒップホップパフォーマンス、キレのあるダンス、DJの華麗なスクラッチパフォーマンスを、迫力のあ...</summary>
+<summary><strong>Prompt</strong> - あなたは世界で活躍するプロの映画監督兼MV監督です。『センシティ部』という部活動のラップグループによる、45秒間のヒップホップミュージックビデオを制作してください。メンバーは男性MC、女性MC、恰幅のいいDJの3人です。男性と女性のラップの掛け合い、エネルギッシュなヒップホップパフォーマンス、キレのあるダンス、DJの華麗なスクラッチパフォーマンスを、迫力のあ...</summary>
 
 ~~~~text
 あなたは世界で活躍するプロの映画監督兼MV監督です。『センシティ部』という部活動のラップグループによる、45秒間のヒップホップミュージックビデオを制作してください。メンバーは男性MC、女性MC、恰幅のいいDJの3人です。男性と女性のラップの掛け合い、エネルギッシュなヒップホップパフォーマンス、キレのあるダンス、DJの華麗なスクラッチパフォーマンスを、迫力のある映像で描いてください。
@@ -307,11 +307,11 @@ title: The Backyard Milk-Crate Launch
 ## 34. Master Stops Student's Strongest Strike
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/video-43118120c253b700.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/poster-9d8a5a8d5c3edc1a.webp" alt="Master Stops Student's Strongest Strike video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/master-stops-student-sword-strike/poster-9d8a5a8d5c3edc1a.webp" alt="Master Stops Student's Strongest Strike video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrounds, rich detail, smooth fluid animation, the same two characters in every shot. Characters: a...</summary>
+<summary><strong>Prompt</strong> - High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrounds, rich detail, smooth fluid animation, the same two characters in every shot. Characters: a...</summary>
 
 ~~~~text
 High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrounds, rich detail, smooth fluid animation, the same two characters in every shot. Characters: a young swordswoman with a silver-white bob haircut and pale silver eyes under a wide woven straw hat, a long flowing white haori with gold embroidery over black hakama, a katana in her hand; an old sword master with long silver hair tied back, a short grey beard, deep wrinkles and calm golden eyes, a plain dark brown kimono, a katana held low. Setting: a wet stone temple courtyard at sunset, crimson walls, red maple trees, leaves drifting in warm backlight, puddles reflecting the light. Shot 1 (0-4s): wide shot, she walks forward slowly, the tip of her katana scraping the wet stones and throwing small sparks, her white robes flowing in the wind. Shot 2 (4-7s): extreme close up under the hat brim, light slicing across her face, silver eyes, a faint confident smile. Shot 3 (7-11s): she bursts forward, golden energy explodes around her, maple leaves and stone fragments blasted into the air, speed lines and motion blur. Shot 4 (11-14s): medium shot of the master standing perfectly still, a maple leaf falling past his face, he barely blinks. Shot 5 (14-18s): tight two-shot, their faces inches apart, golden sparks crackling between them, her eyes widen as she realizes he read her move. Shot 6 (18-23s): she attacks again and again, glowing golden arcs from her blade, teeth clenched, golden lightning around her eyes, the master deflects each strike with small calm movements. Shot 7 (23-26s): one final clash, a ring-shaped shockwave tears across the courtyard, sparks and leaves everywhere, she is thrown back. Shot 8 (26-30s): she lands on her knees on the wet stones, white robes spreading around her, the hat tilted, the master stands at a distance with his sword lowered, red maple leaves falling slowly, he gives a small nod. Sound: wind, steel scraping stone, crackling energy, a deep impact, then silence and falling leaves.
@@ -325,14 +325,14 @@ High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrou
 
 ---
 
-## 35. She Came for Her Paycheck — Seinen Brawl
+## 35. She Came for Her Paycheck: Seinen Brawl
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/paycheck-collector-seinen-anime-brawl/video-bf49e65053ac86be.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/paycheck-collector-seinen-anime-brawl/poster-6e1ce338bf1b0e38.webp" alt="She Came for Her Paycheck — Seinen Brawl video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/paycheck-collector-seinen-anime-brawl/poster-6e1ce338bf1b0e38.webp" alt="She Came for Her Paycheck: Seinen Brawl video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Image (GPT-6.3 Astra): Original modern TV anime still, grounded seinen style, realistic proportions, clean linework, landscape 16:9, no text, no logo, light film grain. Location:...</summary>
+<summary><strong>Prompt</strong> - Image (GPT-6.3 Astra): Original modern TV anime still, grounded seinen style, realistic proportions, clean linework, landscape 16:9, no text, no logo, light film grain. Location:...</summary>
 
 ~~~~text
 Image (GPT-6.3 Astra):
@@ -358,11 +358,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 ## 36. Retro 3D Puppet Pier Slapstick Comedy
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/video-db5659c25c053126.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/poster-5720f22624def658.webp" alt="Retro 3D Puppet Pier Slapstick Comedy video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/retro-puppet-pier-slapstick-comedy/poster-5720f22624def658.webp" alt="Retro 3D Puppet Pier Slapstick Comedy video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
+<summary><strong>Prompt</strong> - 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
 
 ~~~~text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -389,11 +389,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 ## 37. Arthurian Medieval Britain Historical Epic
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/poster-00bd4c7e6ece7e69.webp" alt="Arthurian Medieval Britain Historical Epic video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial...</summary>
+<summary><strong>Prompt</strong> - 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial...</summary>
 
 ~~~~text
 15-second live-action cinematic sequence from a grounded, atmospheric Arthurian historical epic set in early medieval Britain. Five distinct shots connected by hard editorial cuts. Escalating physical danger, human vulnerability and instinctive courage.
@@ -444,7 +444,7 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 
 </details>
 
-> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (6,760 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/arthurian-medieval-britain-historical-epic/video-d0bd491b01d292c3.webm)
 
@@ -452,14 +452,14 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 
 ---
 
-## 38. Floating Stone Arena — Oriental Fantasy Duel
+## 38. Floating Stone Arena: Oriental Fantasy Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/video-933835aedc94dbbf.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/poster-6b8afc072ad5a4b7.webp" alt="Floating Stone Arena — Oriental Fantasy Duel video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/floating-stone-arena-drum-duel/poster-6b8afc072ad5a4b7.webp" alt="Floating Stone Arena: Oriental Fantasy Duel video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
+<summary><strong>Prompt</strong> - 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。...</summary>
 
 ~~~~text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -486,11 +486,11 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 ## 39. Splashed-Color Oriental Ink Martial Arts
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/video-8cdaa88ed70b92f3.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/poster-91239fffc67ea544.webp" alt="Splashed-Color Oriental Ink Martial Arts video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/splashed-color-ink-martial-arts-45s/poster-91239fffc67ea544.webp" alt="Splashed-Color Oriental Ink Martial Arts video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 【视频规格与全局视觉风格】 45秒连续武打动画，16:9横屏，电影级东方水墨泼彩美学，超高精度手绘动画，极致流畅的武打动作，充满想象力的动态色彩表现。 严格以参考图片作为视频第一帧和全片唯一视觉风格基准，完整继承原图人物五官、发型、服装、盔甲结构、身体比例、笔触质感、色彩关系、光影层次与构图气质。...</summary>
+<summary><strong>Prompt</strong> - 【视频规格与全局视觉风格】 45秒连续武打动画，16:9横屏，电影级东方水墨泼彩美学，超高精度手绘动画，极致流畅的武打动作，充满想象力的动态色彩表现。 严格以参考图片作为视频第一帧和全片唯一视觉风格基准，完整继承原图人物五官、发型、服装、盔甲结构、身体比例、笔触质感、色彩关系、光影层次与构图气质。...</summary>
 
 ~~~~text
 【视频规格与全局视觉风格】
@@ -517,11 +517,11 @@ Five distinct cinematic shots. Four clean hard cuts. No morphing transitions bet
 ## 40. Dark Supernatural Anime Climactic Battle
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/poster-c5cd704d3fdec353.webp" alt="Dark Supernatural Anime Climactic Battle video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/poster-c5cd704d3fdec353.webp" alt="Dark Supernatural Anime Climactic Battle video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 45 seconds. An original Japanese hand-drawn 2D anime fight sequence from the climactic episode of a dark supernatural action series. The animation quality of a theatrical anime...</summary>
+<summary><strong>Prompt</strong> - 45 seconds. An original Japanese hand-drawn 2D anime fight sequence from the climactic episode of a dark supernatural action series. The animation quality of a theatrical anime...</summary>
 
 ~~~~text
 45 seconds. An original Japanese hand-drawn 2D anime fight sequence from the climactic episode of a dark supernatural action series. The animation quality of a theatrical anime production with an exceptionally talented sakuga team. A devastatingly fast martial arts battle between a mysterious young woman and an ancient god who has never been touched by a human being.
@@ -731,7 +731,7 @@ The entire 45-second sequence should feel like the most memorable fight scene fr
 
 </details>
 
-> **API length note:** Verbatim creator prompt (12,207 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (12,207 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/dark-supernatural-anime-climax-battle/video-dd4ff9c27ddeb737.webm)
 
@@ -742,11 +742,11 @@ The entire 45-second sequence should feel like the most memorable fight scene fr
 ## 41. Snowy Christmas Night Anime Fight Edit
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/video-a54eec0d9362906f.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/poster-dc22c47a04535daf.webp" alt="Snowy Christmas Night Anime Fight Edit video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/snowy-christmas-night-anime-fight-edit/poster-dc22c47a04535daf.webp" alt="Snowy Christmas Night Anime Fight Edit video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — moody 2D anime fight edit set on a snowy Christmas night. Cinematic color grade in deep blues and blacks, broken by bright flashes of gold, green and red energy. Very fast cuts of...</summary>
+<summary><strong>Prompt</strong> - moody 2D anime fight edit set on a snowy Christmas night. Cinematic color grade in deep blues and blacks, broken by bright flashes of gold, green and red energy. Very fast cuts of...</summary>
 
 ~~~~text
 moody 2D anime fight edit set on a snowy Christmas night. Cinematic color grade in deep blues and blacks, broken by bright flashes of gold, green and red energy. Very fast cuts of half a second to two seconds, never holding one visual long. Impact frames, screen shake, speed ramps and white flash transitions on every big hit. Heavy electronic music with sleigh bells hidden in the beat, with cuts landing on the beat.
@@ -774,11 +774,11 @@ About 25 to 30 cuts in total. Mix wide shots, close-ups and extreme close-ups. S
 ## 42. Wu Song vs. the Tiger on Jingyang Ridge
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/video-71ae119a185a0f49.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/poster-5254465016075b1d.webp" alt="Wu Song vs. the Tiger on Jingyang Ridge video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wu-song-versus-tiger-jingyang-ridge/poster-5254465016075b1d.webp" alt="Wu Song vs. the Tiger on Jingyang Ridge video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Make a 45-second hand-drawn 2D action short from this opening frame. One Wu Song, one tiger, one continuous encounter at dusk. Keep Wu Song's short pointed beard, tousled black...</summary>
+<summary><strong>Prompt</strong> - Make a 45-second hand-drawn 2D action short from this opening frame. One Wu Song, one tiger, one continuous encounter at dusk. Keep Wu Song's short pointed beard, tousled black...</summary>
 
 ~~~~text
 Make a 45-second hand-drawn 2D action short from this opening frame. One Wu Song, one tiger, one continuous encounter at dusk. Keep Wu Song's short pointed beard, tousled black topknot, ivory robe with a wide patterned dark collar and black sash across cuts. The same tiger keeps its pale amber eyes, ochre fur and bold black brow stripes. Preserve the textured paper, tapered ink hatching, flat painted shadows and vermilion sky. Animate the figures pose by pose, with sudden bursts of speed, momentary holds and delayed movement in hair, sleeves and whiskers. A crooked pine stands behind the broad blue-gray slab. A dirt path runs just below its near edge. Let wide shots show footwork and changes of position. Cut close for the two faces and the two sounds on stone.
@@ -814,14 +814,14 @@ Use only synchronized sounds of the forest, breathing and physical contact. Let 
 
 ---
 
-## 43. Night Shift Diner Chef — Seinen Fight
+## 43. Night Shift Diner Chef: Seinen Fight
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/night-shift-diner-chef-anime-fight/video-1c32652bb3635031.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/night-shift-diner-chef-anime-fight/poster-a311d53cce1c88c7.webp" alt="Night Shift Diner Chef — Seinen Fight video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/night-shift-diner-chef-anime-fight/poster-a311d53cce1c88c7.webp" alt="Night Shift Diner Chef: Seinen Fight video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Image (GPT-6.3 Astra): Original modern TV anime still, grounded seinen style, realistic proportions, clean linework, landscape 16:9, no text, no logo, light film grain. Location:...</summary>
+<summary><strong>Prompt</strong> - Image (GPT-6.3 Astra): Original modern TV anime still, grounded seinen style, realistic proportions, clean linework, landscape 16:9, no text, no logo, light film grain. Location:...</summary>
 
 ~~~~text
 Image (GPT-6.3 Astra):
@@ -847,11 +847,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 ## 44. Yuasa-Style Fisheye Orc Black Market Fight
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/video-547c71dfa6ea56e2.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/poster-f881d26bff97475d.webp" alt="Yuasa-Style Fisheye Orc Black Market Fight video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/yuasa-style-orc-black-market-brawl/poster-f881d26bff97475d.webp" alt="Yuasa-Style Fisheye Orc Black Market Fight video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — 【影片定位与汤浅政明核心视觉美学】 45秒极具狂气与野性张力的动作对战动画长片（16:9宽银幕），严格从首帧中世纪兽人黑市的对峙画面无缝启程，全程深度融合日本动画导演汤浅政明式的极致运镜与视听美学：拒绝平庸稳定的常规机位，大量运用12mm极端鱼眼广角畸变、反重力自由旋转长镜头、充满弹性张力的动态形变与多重高速残影（Smear...</summary>
+<summary><strong>Prompt</strong> - 【影片定位与汤浅政明核心视觉美学】 45秒极具狂气与野性张力的动作对战动画长片（16:9宽银幕），严格从首帧中世纪兽人黑市的对峙画面无缝启程，全程深度融合日本动画导演汤浅政明式的极致运镜与视听美学：拒绝平庸稳定的常规机位，大量运用12mm极端鱼眼广角畸变、反重力自由旋转长镜头、充满弹性张力的动态形变与多重高速残影（Smear...</summary>
 
 ~~~~text
 【影片定位与汤浅政明核心视觉美学】
@@ -903,11 +903,11 @@ Video (Higgsfield Kling 4.5, start image, 45s, 1080p):
 ## 45. Pampas Field Dual Swordswomen Duel
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/poster-af27fc48a55811c2.webp" alt="Pampas Field Dual Swordswomen Duel video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/poster-af27fc48a55811c2.webp" alt="Pampas Field Dual Swordswomen Duel video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — [STORY] 45 seconds of non-stop hand-drawn 2D cel sword action, generated as one piece from the provided first frame to the provided last frame. There is no story, no dialogue and...</summary>
+<summary><strong>Prompt</strong> - [STORY] 45 seconds of non-stop hand-drawn 2D cel sword action, generated as one piece from the provided first frame to the provided last frame. There is no story, no dialogue and...</summary>
 
 ~~~~text
 [STORY]
@@ -978,7 +978,7 @@ Bright midday light in every shot. The film never slows down and never settles: 
 
 </details>
 
-> **API length note:** Verbatim creator prompt (13,373 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (13,373 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/pampas-field-dual-swordswomen-duel/video-14c1747855d5dfc7.webm)
 
@@ -989,11 +989,11 @@ Bright midday light in every shot. The film never slows down and never settles: 
 ## 46. Decisive College Volleyball Rally Anime
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/video-73defe2991f46b00.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/college-volleyball-decisive-rally-anime/poster-e5e1b0b46302f0eb.webp" alt="Decisive College Volleyball Rally Anime video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid...</summary>
+<summary><strong>Prompt</strong> - Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid...</summary>
 
 ~~~~text
 Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid sakuga action, sharp tapered ink, expressive faces with sweat, rich cel shadows, warm sun shafts in dusty air, sparkling varnished maple, teal court perimeter. Original adult male athletes. Petrol teal team with cream diagonal shoulder stripe attacks from LEFT toward RIGHT, opponents in deep wine red beyond the net on RIGHT. One blue and yellow volleyball throughout. No titles, text, logos or overlays.
@@ -1018,11 +1018,11 @@ Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor 
 ## 47. 2010 TV Wrestling Broadcast Comedy Bout
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/video-01db2955db69d105.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/poster-896776a15daeda48.webp" alt="2010 TV Wrestling Broadcast Comedy Bout video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/wwe-raw-2010-shaky-ringside-parody/poster-896776a15daeda48.webp" alt="2010 TV Wrestling Broadcast Comedy Bout video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — WWE Raw 2010 broadcast footage Shaky ringside cameras, blown-out arena lights, loud canvas thumps. Seagal is stone-faced in a black gi. Mr. Bean is in his tweed jacket and red...</summary>
+<summary><strong>Prompt</strong> - WWE Raw 2010 broadcast footage Shaky ringside cameras, blown-out arena lights, loud canvas thumps. Seagal is stone-faced in a black gi. Mr. Bean is in his tweed jacket and red...</summary>
 
 ~~~~text
 WWE Raw 2010 broadcast footage Shaky ringside cameras, blown-out arena lights, loud canvas thumps. Seagal is stone-faced in a black gi. Mr. Bean is in his tweed jacket and red tie, taking the whole thing very seriously.
@@ -1044,11 +1044,11 @@ Commentary. “HE’S TYING HIS SHOE! HE’S TYING HIS SHOE!” Then, over the b
 ## 48. TV Anime High-Speed Action Clash
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/video-44a77a05953bccef.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/poster-2a1e3b77a8be9ae3.webp" alt="TV Anime High-Speed Action Clash video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/tv-anime-high-speed-blade-clash/poster-2a1e3b77a8be9ae3.webp" alt="TV Anime High-Speed Action Clash video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school...</summary>
+<summary><strong>Prompt</strong> - High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school...</summary>
 
 ~~~~text
 High-energy 2D anime fight scene, modern Japanese action anime style with sharp line art, cel shading, speed lines, impact frames and dramatic camera work, 16:9. Two high school girls in navy blazer school uniforms battle at full speed on a school rooftop at sunset, orange sky, chain-link fence and water tank in the background. Girl A: long golden-blonde hair whipping in the wind, bright confident grin, fights with fast powerful kicks, leaves trails of golden light. Girl B: short straight black hair with blunt bangs, cool calm expression, fights with lightning-fast palm strikes and dodges, leaves trails of blue light. They dash at each other and clash in the center; a shockwave ripples outward and the fence rattles. They exchange a flurry of blurred strikes too fast to follow, each hit flashing as a white impact frame. Girl B ducks under a spinning kick and counters; Girl A flips backward over her, lands on the fence, and launches off it again. The camera whips around them in a fast 360-degree orbit, then snaps to a low angle as both freeze mid-air, fists and foot meeting with a huge burst of gold and blue light. Fast cuts, motion blur, smears, debris and dust flying, hair and ribbons fluttering, intense dynamic motion, fluid animation.
@@ -1062,14 +1062,14 @@ High-energy 2D anime fight scene, modern Japanese action anime style with sharp 
 
 ---
 
-## 49. Omaha Beach 1944 — Alternate History Mechs
+## 49. Omaha Beach 1944: Alternate History Mechs
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/video-4966f6f2e54f4097.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/poster-bae1a0f0afccf6a1.webp" alt="Omaha Beach 1944 — Alternate History Mechs video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/omaha-beach-1944-giant-mechs/poster-bae1a0f0afccf6a1.webp" alt="Omaha Beach 1944: Alternate History Mechs video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Omaha Beach, 1944, re-imagined. Allied soldiers charge from landing craft not towards bunkers, but towards colossal, walking German mechs with clanking piston legs and smokestacks...</summary>
+<summary><strong>Prompt</strong> - Omaha Beach, 1944, re-imagined. Allied soldiers charge from landing craft not towards bunkers, but towards colossal, walking German mechs with clanking piston legs and smokestacks...</summary>
 
 ~~~~text
 Omaha Beach, 1944, re-imagined. Allied soldiers charge from landing craft not towards bunkers, but towards colossal, walking German mechs with clanking piston legs and smokestacks belching soot. Hand-held 8mm camera effect, desaturated color.
@@ -1086,11 +1086,11 @@ Omaha Beach, 1944, re-imagined. Allied soldiers charge from landing craft not to
 ## 50. 45s Epic Photorealistic War Film
 
 <a href="https://media.beatapi.io/prompt-gallery/kling-4-5/epic-45s-photoreal-war-battlefield/video-44bf2390caed913a.webm">
-  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/epic-45s-photoreal-war-battlefield/poster-bda9ccca7e4ff4ac.webp" alt="45s Epic Photorealistic War Film video preview" width="700" />
+  <img src="https://media.beatapi.io/prompt-gallery/kling-4-5/epic-45s-photoreal-war-battlefield/poster-bda9ccca7e4ff4ac.webp" alt="45s Epic Photorealistic War Film video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — Epic cinematic war film, 45 seconds, photorealistic, massive scale, sharp and highly detailed, stable and consistent motion, anatomically correct soldiers with clear faces, solid...</summary>
+<summary><strong>Prompt</strong> - Epic cinematic war film, 45 seconds, photorealistic, massive scale, sharp and highly detailed, stable and consistent motion, anatomically correct soldiers with clear faces, solid...</summary>
 
 ~~~~text
 Epic cinematic war film, 45 seconds, photorealistic, massive scale, sharp and highly detailed, stable and consistent motion, anatomically correct soldiers with clear faces, solid realistic vehicles with correct proportions. Plain unmarked uniforms and vehicles. A modern total war on a vast open battlefield: rolling plains, a burning city skyline on the horizon, cratered earth, smoke columns rising everywhere. Overcast sky glowing orange from fires. Anamorphic lens, gritty desaturated color grade with intense fire highlights, film grain, dynamic handheld and sweeping aerial camera moves. Live-action movie look. Full synchronized sound design.

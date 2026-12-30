@@ -1,3 +1,9 @@
+/**
+ * [INPUT]: 读取提示词目录、媒体地址和作者署名。
+ * [OUTPUT]: 生成双语 README、案例页和索引。
+ * [POS]: 画廊文档构建入口。保留原始提示词与署名。
+ * [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
+ */
 import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 
 const readmeFile = new URL('../README.md', import.meta.url);
@@ -16,17 +22,17 @@ const endMarker = '<!-- GENERATED_VIDEO_GALLERY_END -->';
 const playButton = 'https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge';
 
 const enGalleryCardUrl =
-  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/kling-4-5-prompts';
 const zhGalleryCardUrl =
-  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/zh/kling-4-5-prompts';
 const enGalleryReadmeUrl =
-  'https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/kling-4-5-prompts';
 const zhGalleryReadmeUrl =
-  'https://beatapi.io/zh/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/zh/kling-4-5-prompts';
 const enApiReadmeUrl =
-  'https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/kling-4.5-api';
 const zhApiReadmeUrl =
-  'https://beatapi.io/zh/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts';
+  'https://beatapi.io/zh/kling-4.5-api';
 
 const animatedPreviewOrder = [
   'destroyed-futuristic-city-scifi-battle',
@@ -80,7 +86,7 @@ function escapeHtml(value) {
 }
 
 function titleFor(entry) {
-  return typeof entry.title === 'string' ? entry.title : entry.title.en;
+  return (typeof entry.title === 'string' ? entry.title : entry.title.en).replaceAll(' — ', ': ');
 }
 
 function titleZhFor(entry) {
@@ -115,17 +121,17 @@ function renderEntry(entry, index, heading = '###', assetPrefix = '.') {
   const modeLabel = entry.mode === 'image-to-video' ? 'image-to-video (reference image)' : 'text-to-video';
   const lengthNote =
     entry.prompt.length > 5000
-      ? `\n\n> **API length note:** Verbatim creator prompt (${entry.prompt.length.toLocaleString()} chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.`
+      ? `\n\n> **API length note:** Verbatim creator prompt (${entry.prompt.length.toLocaleString()} chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.`
       : '';
 
   return `${heading} ${index + 1}. ${title}
 
 <a href="${entry.media.video}">
-  <img src="${preview}" alt="${escapeHtml(title)} video preview" width="700" />
+  <img src="${preview}" alt="${escapeHtml(title)} video thumbnail" width="700" />
 </a>
 
 <details>
-<summary><strong>Prompt</strong> — ${promptPreview(entry.prompt)}</summary>
+<summary><strong>Prompt</strong> - ${promptPreview(entry.prompt)}</summary>
 
 ~~~~text
 ${entry.prompt.trim()}
@@ -154,7 +160,7 @@ function renderCasePage(entry) {
   }
 
   lines.push(
-    `<a href="${entry.media.video}"><img src="${preview}" alt="${escapeHtml(titleEn)} video preview" width="720" /></a>`,
+    `<a href="${entry.media.video}"><img src="${preview}" alt="${escapeHtml(titleEn)} video thumbnail" width="720" /></a>`,
     '',
     `[![Play video](${playButton})](${entry.media.video}) · **[Play Video (WebM)](${entry.media.video})**`,
     '',
@@ -177,7 +183,7 @@ function renderCasePage(entry) {
 
   if (entry.prompt.length > 5000) {
     lines.push(
-      `> **API length note:** Verbatim creator prompt (${entry.prompt.length.toLocaleString()} chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.`,
+      `> **API length note:** Verbatim creator prompt (${entry.prompt.length.toLocaleString()} chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.`,
       '',
     );
   }
@@ -185,7 +191,7 @@ function renderCasePage(entry) {
   lines.push(
     '---',
     '',
-    `[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)`,
+    `[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)`,
     '',
   );
 
@@ -287,9 +293,9 @@ for (const entry of entries) {
 // 1. Write 5 use-case subpages
 for (const uc of useCases) {
   const ucEntries = entries.filter((e) => uc.categories.includes(e.category));
-  const body = `# Kling 4.5 Preview prompts — ${uc.label}
+  const body = `# Kling 4.5 prompts - ${uc.label}
 
-[← Back to README](../../README.md) · [All ${entries.length} examples](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts)
+[← Back to README](../../README.md) · [All ${entries.length} examples](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts)
 
 ${ucEntries.map((entry, idx) => renderEntry(entry, idx, '##', '../..')).join('\n\n')}
 `;
@@ -300,7 +306,7 @@ ${ucEntries.map((entry, idx) => renderEntry(entry, idx, '##', '../..')).join('\n
 for (const cat of categoryNames) {
   const catEntries = entries.filter((e) => e.category === cat);
   const label = cat.replaceAll('-', ' ');
-  const body = `# Kling 4.5 Preview prompts — ${label}
+  const body = `# Kling 4.5 prompts - ${label}
 
 [← Back to README](../../README.md) · [All ${entries.length} examples](../README.md)
 
@@ -319,7 +325,7 @@ for (let pageIndex = 0; pageIndex < pageCount; pageIndex++) {
   nav.push(`[All ${entries.length} prompts](../README.md)`);
   if (pageIndex + 1 < pageCount) nav.push(`[Page ${pageIndex + 2} →](./page-${pageIndex + 2}.md)`);
 
-  const body = `# Kling 4.5 Preview prompts — page ${pageIndex + 1}
+  const body = `# Kling 4.5 prompts - page ${pageIndex + 1}
 
 ${nav.join(' · ')}
 
@@ -341,9 +347,9 @@ const indexRows = entries.map((e, i) => {
 });
 await writeFile(
   catalogIndexFile,
-  `# All ${entries.length} Kling 4.5 Preview Prompts
+  `# All ${entries.length} Kling 4.5 Prompts
 
-[← Back to README](../README.md) · [Browse live gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api)
+[← Back to README](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)
 
 **Browse by use case:** ${useCaseLinks}
 
@@ -365,7 +371,7 @@ const galleryMarkdown = [
   '',
   renderCardGrid(featuredEntries, 'en'),
   '',
-  `**Want more?** Browse all ${entries.length} playable Kling 4.5 Preview examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or open the [live BeatAPI gallery](${enGalleryReadmeUrl}).`,
+  `**Want more?** Browse all ${entries.length} playable Kling 4.5 examples in the [complete index](./prompts/README.md) (${Array.from({ length: pageCount }, (_, i) => `[Page ${i + 1}](./prompts/pages/page-${i + 1}.md)`).join(' · ')}) or open the [Kling 4.5 video examples and prompts](${enGalleryReadmeUrl}).`,
 ].join('\n');
 
 const startIdx = readme.indexOf(startMarker);
@@ -393,13 +399,17 @@ await writeFile(
   zhReadmeFile,
   `<p align="center">
   <a href="${zhGalleryReadmeUrl}">
-    <img src="./assets/readme-hero.webp" alt="Kling 4.5 Preview 提示词画廊 · BeatAPI" width="100%" />
+    <img src="./assets/readme-hero.webp" alt="Kling 4.5 提示词画廊" width="100%" />
   </a>
 </p>
 
 # Awesome Kling 4.5 Prompts（中文说明）
 
-由 [BeatAPI](https://beatapi.io) 维护的 **Kling 4.5 Preview** 开源视频提示词目录。全部 ${entries.length} 条案例均来自纯 Kling 4.5 Preview 创作者原帖，保留完整中/英/日原词与原片音轨 WebM 视频。
+Kling 4.5 是快手（Kuaishou）的视频生成模型，支持 4–45 秒视频、同步立体声和首尾帧控制。
+
+全部 ${entries.length} 条案例均保留创作者署名、原始提示词和带原声的 WebM 视频。
+
+[Kling 4.5 API](https://beatapi.io/kling-4.5-api) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [API pricing](https://beatapi.io/pricing) · [Kling 4.5 API reference](https://beatapi.io/docs/api-reference/video-api/kling-v4-5-preview)
 
 **[打开 Kling 4.5 提示词画廊](${zhGalleryReadmeUrl})** ·
 **[通过 API 调用 Kling 4.5](${zhApiReadmeUrl})** ·
@@ -414,17 +424,17 @@ ${renderCardGrid(featuredEntries, 'zh')}
 
 ## 核心亮点与使用建议
 
-- **45 秒单次连续多镜**：支持最长 45 秒一镜到底与多镜头分镜脚本；
-- **480p Draft Mode 降本迭代**：在 BeatAPI 上先用 480p 草稿模式（8 秒 \`$0.392\`）低成本试节奏与运镜，满意后再一键升级同镜头至 1080p 成片（8 秒 \`$1.2608\`）；
-- **原生多语音频与口型同步**：支持 18+ 种语言的配乐、拟音与对白，本仓库保留每条原片音轨；
-- **API 5,000 字符上限提示**：仓库在各详情页完整保留原作者超长脚本供拆解学习；**Kling 4.5 Preview API 单次 prompt 上限为 5,000 字符**，直接调用前请精简或按镜头分段。
+- **45 秒单次连续多镜**：支持最长 45 秒一镜到底与多镜头分镜脚本。
+- **480p Draft Mode 降本迭代**：在 BeatAPI 上先用 480p 草稿模式（8 秒 \`$0.392\`）低成本试节奏与运镜，满意后再一键升级同镜头至 1080p 成片（8 秒 \`$1.2608\`）。
+- **原生多语音频与口型同步**：支持 18+ 种语言的配乐、拟音与对白，本仓库保留每条原片音轨。
+- **API 5,000 字符上限提示**：仓库在各详情页完整保留原作者超长脚本供拆解学习。**Kling 4.5 API 单次 prompt 上限为 5,000 字符**，直接调用前请精简或按镜头分段。
 
-延伸阅读：[Kling 4.5 Preview 全面评测与定价指南](https://beatapi.io/blog/what-is-kling-4-5-preview) · [Kling 4.5 Preview vs HappyWan 深度对比](https://beatapi.io/blog/kling-4-5-preview-vs-happywan) · [Kling 4.5 API 文档与价格](${zhApiReadmeUrl})
+延伸阅读：[Kling 4.5 全面评测与定价指南](https://beatapi.io/blog/what-is-kling-4-5-preview) · [Kling 4.5 vs HappyWan 深度对比](https://beatapi.io/blog/kling-4-5-preview-vs-happywan) · [Kling 4.5 API 文档与价格](${zhApiReadmeUrl})
 
 ## 完整目录（共 ${entries.length} 条）
 
 <details>
-<summary>展开查看全部 ${entries.length} 条 Kling 4.5 Preview 提示词与原片视频索引表</summary>
+<summary>展开查看全部 ${entries.length} 条 Kling 4.5 提示词与原片视频索引表</summary>
 
 | # | 案例 | 原作者 | 时长 | 画幅 | 视频 |
 | --- | --- | --- | --- | --- | --- |
@@ -432,9 +442,15 @@ ${zhRows.join('\n')}
 
 </details>
 
-## BeatAPI Kling 4.5 开源生态
+## 配套仓库
 
-- [kling-4-5-api](https://github.com/BeatAPI/kling-4-5-api) · [kling-4-5-mcp](https://github.com/BeatAPI/kling-4-5-mcp) · [kling-4-5-comfyui](https://github.com/BeatAPI/kling-4-5-comfyui) · [n8n-nodes-kling-4-5](https://github.com/BeatAPI/n8n-nodes-kling-4-5)
+| 仓库 | 用途 |
+| --- | --- |
+| [kling-4-5-api](https://github.com/BeatAPI/kling-4-5-api) | Python 客户端与多语言调用示例 |
+| [kling-4-5-mcp](https://github.com/BeatAPI/kling-4-5-mcp) | 智能体工具与任务查询 |
+| [n8n-nodes-kling-4-5](https://github.com/BeatAPI/n8n-nodes-kling-4-5) | n8n 自动化工作流 |
+| [kling-4-5-comfyui](https://github.com/BeatAPI/kling-4-5-comfyui) | ComfyUI 节点与工作流 |
+| [awesome-kling-4-5-prompts](https://github.com/BeatAPI/awesome-kling-4-5-prompts) | 提示词、作品与作者署名 |
 `,
 );
 

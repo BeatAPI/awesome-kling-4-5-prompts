@@ -1,8 +1,8 @@
-# Nami Prism Fujita — The Sunlight Weaver
+# Nami Prism Fujita: The Sunlight Weaver
 
 > 夏日盛光 3D 动漫《光棱织路者》
 
-<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/poster-6afaeb1f094eb8af.webp" alt="Nami Prism Fujita — The Sunlight Weaver video preview" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm"><img src="https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/poster-6afaeb1f094eb8af.webp" alt="Nami Prism Fujita: The Sunlight Weaver video thumbnail" width="720" /></a>
 
 [![Play video](https://img.shields.io/badge/PLAY_VIDEO-3158E8?style=for-the-badge)](https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm) · **[Play Video (WebM)](https://media.beatapi.io/prompt-gallery/kling-4-5/nami-prism-fujita-sunlight-weaver/video-5558a421de814693.webm)**
 
@@ -37,8 +37,8 @@ SOUND BED, whole piece: roaring coastal train wheels on steel, rushing sea wind,
 [38-45s] Cut to a low wide shot that pushes in slowly and settles on the end frame: the cream-and-crimson train resting safely on the sunlit cliffside tracks beside the sparkling turquoise sea, the giant rainbow-gold light bridge dissolving into shimmering mist across the gap behind them, Ren sitting slumped on the roof laughing softly, Nami perched gracefully on the front nose swinging one boot in the warm breeze. ACTING: Ren shakes his head with a relieved grin; Nami tilts her head in a calm, teasing smile. Nami, teasing: "Relax—we brought our own track." SFX: gentle ocean surf, gulls crying far off, soft prism tinkling fading.
 ~~~~
 
-> **API length note:** Verbatim creator prompt (6,319 chars). Kling 4.5 Preview API accepts up to 5,000 characters per call — trim or split by shot before sending.
+> **API length note:** Verbatim creator prompt (6,319 chars). Kling 4.5 API accepts up to 5,000 characters per call - trim or split by shot before sending.
 
 ---
 
-[← Back to README](../../README.md) · [All Prompts](../README.md) · [Live Kling 4.5 Gallery on BeatAPI](https://beatapi.io/kling-4-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts) · [Use Kling 4.5 API](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-4-5-prompts)
+[← Back to README](../../README.md) · [All Prompts](../README.md) · [Kling 4.5 video examples and prompts](https://beatapi.io/kling-4-5-prompts) · [Kling 4.5 API](https://beatapi.io/kling-4.5-api)
